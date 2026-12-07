@@ -1,0 +1,6 @@
+.catalog { scroll-margin-top:130px; }
+.pagination { display:flex; justify-content:center; flex-wrap:wrap; align-items:center; gap:8px; margin-top:44px; }
+.pagination[hidden] { display:none; }
+.pagination button { min-width:44px; min-height:44px; padding:10px 14px; border:1px solid #454348; background:transparent; color:var(--paper); font:inherit; font-size:13px; cursor:pointer; }
+.pagination button:hover:not(:disabled),.pagination button[aria-current="page"] { background:var(--red); border-color:var(--red); color:#fff; }
+.pagination button:disabled { opacity:.35; cursor:default; }

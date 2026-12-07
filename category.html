@@ -110,6 +110,7 @@
     @media (max-width:850px) { .topbar { display:block; padding:0; } .nav-actions { border-top:1px solid rgba(255,255,255,.06); } .home { display:block; padding:18px 20px 14px; border-bottom:1px solid rgba(255,255,255,.06); } .category-nav { flex:1; justify-content:flex-start; gap:24px; padding:0 0 0 20px; } .category-nav a { padding:17px 0 15px; } .cart-trigger { margin-right:20px; } .hero { padding:76px 20px 58px; } .catalog { padding:48px 20px 78px; } .toolbar { align-items:flex-start; flex-direction:column; } .search { width:100%; } .products { grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 12px; } .source-link { opacity:1; } footer { padding:28px 20px; display:block; line-height:1.8; } }
     @media (max-width:460px) { h1 { font-size:50px; } .products { grid-template-columns:1fr; } .category-nav { gap:18px; } .category-nav a { font-size:9px; } .cart-trigger { padding:0 9px; } .form-grid { grid-template-columns:1fr; } .field.full { grid-column:auto; } }
   </style>
+  <link rel="stylesheet" href="pagination.css">
 </head>
 <body>
   <header class="topbar">
@@ -134,6 +135,7 @@
       <p><a href="search.html">Search all collections →</a></p>
       <div class="toolbar"><input class="search" id="productSearch" type="search" placeholder="Search model kits" aria-label="Search model kits"><label class="stock-filter"><input id="stockOnly" type="checkbox"> In stock only</label></div>
       <div class="products" id="productGrid"></div>
+      <nav class="pagination" id="pagination" aria-label="Product pages" hidden></nav>
     </section>
   </main>
   <footer><span>Hikarmory Toy Shop · Bacolod City</span><span>Imported from Japan · Authentic only</span></footer>
@@ -177,6 +179,7 @@
       </div>
     </section>
   </div>
+  <script src="pagination.js"></script>
   <script>
     const catalogs = {
       gunpla: {
@@ -276,12 +279,14 @@
       selectedRestockProduct = null;
       if (restockTrigger) restockTrigger.focus();
     };
+    const pagination = createProductPagination(document.querySelector('#pagination'), () => render());
     const render = () => {
       const term = search.value.trim().toLocaleLowerCase();
       const visible = products.filter(product => (current.showStock === false || !stockOnly.checked || product.stock > 0) && (!term || `${product.name} ${product.japaneseName || ''} ${product.series || ''} ${product.sku || ''}`.toLocaleLowerCase().includes(term)));
-      count.textContent = `${visible.length} of ${products.length} products`;
+      const paged = pagination.render(visible);
+      count.textContent = visible.length ? `${paged.start}–${paged.end} of ${visible.length} products` : '0 products';
       if (!visible.length) { grid.innerHTML = `<div class="empty"><div><div class="empty-mark">◇</div><h2>${current.emptyTitle}</h2><p>Try a different search term or show sold-out products.</p></div></div>`; return; }
-      grid.innerHTML = visible.map(product => {
+      grid.innerHTML = paged.items.map(product => {
         const hasStock = current.showStock !== false;
         const stockText = product.stock > 1 ? `${product.stock} units available` : product.stock === 1 ? '1 unit available' : 'Sold out';
         const stockClass = product.stock === 0 ? 'sold' : product.stock <= 2 ? 'low' : '';
@@ -290,8 +295,19 @@
         return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.image)}?v=20261123c" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div><span class="price">${price}</span>${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
       }).join('');
     };
-    search.addEventListener('input', render);
-    stockOnly.addEventListener('change', render);
+    stockOnly.checked = new URLSearchParams(location.search).get('stock') === '1';
+    const filterChanged = () => {
+      pagination.reset();
+      const url = new URL(location.href);
+      if (search.value.trim()) url.searchParams.set('q', search.value.trim());
+      else url.searchParams.delete('q');
+      if (stockOnly.checked) url.searchParams.set('stock', '1');
+      else url.searchParams.delete('stock');
+      history.replaceState(null, '', url);
+      render();
+    };
+    search.addEventListener('input', filterChanged);
+    stockOnly.addEventListener('change', filterChanged);
     grid.addEventListener('click', event => {
       const restockButton = event.target.closest('[data-restock-request]');
       if (restockButton) { restockTrigger = restockButton; const product = products.find(item => item.id === restockButton.dataset.restockRequest); if (product) openRestock(product); return; }
