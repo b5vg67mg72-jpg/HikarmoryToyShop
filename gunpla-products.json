@@ -71,63 +71,6 @@
     "image": "assets/products/1-144-best-mecha-collection-no-9.webp"
   },
   {
-    "id": "30mm-armored-core-fires-of-rubicon-nightfall-raven",
-    "name": "30MM ARMORED CORE Ⅵ FIRES OF RUBICON NIGHTFALL / Raven",
-    "japaneseName": "30MM アーマード・コア ナイトフォール",
-    "series": "30 MINUTES MISSIONS",
-    "sku": "ED-6031-090526-6",
-    "price": 2200,
-    "stock": 1,
-    "sourceRows": [
-      819,
-      1448
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=30MM+ARMORED+CORE+%E2%85%A5+FIRES+OF+RUBICON+NIGHTFALL+%2F+Raven+plastic+model+kit+product+image",
-    "image": "assets/products/30mm-armored-core-fires-of-rubicon-nightfall-raven.webp"
-  },
-  {
-    "id": "aoshima-1-24-terrano",
-    "name": "AOSHIMA 1/24 TERRANO",
-    "japaneseName": "AOSHIMA 1/24 ニッサン D21 テラノ V6-3000 R3M ‘91",
-    "series": "Japanese plastic model kit",
-    "sku": "JS-6111-091026-2",
-    "price": 1900,
-    "stock": 1,
-    "sourceRows": [
-      1506
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=AOSHIMA+1%2F24+TERRANO+plastic+model+kit+product+image",
-    "image": "assets/products/aoshima-1-24-terrano.webp"
-  },
-  {
-    "id": "aoshima-1-32-snap-kit-suzuki-ja11-jimny-custom-wheel-olive-green",
-    "name": "AOSHIMA 1/32 SNAP KIT SUZUKI JA11 Jimny Custom Wheel（Olive Green）",
-    "japaneseName": "AOSHIMA 1/32 楽プラ スナップキット スズキ JA11 ジムニー カスタムホイール（オリーブグリーン）",
-    "series": "Japanese plastic model kit",
-    "sku": "JS-6111-091026-1",
-    "price": 1380,
-    "stock": 1,
-    "sourceRows": [
-      1505
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=AOSHIMA+1%2F32+SNAP+KIT+SUZUKI+JA11+Jimny+Custom+Wheel%EF%BC%88Olive+Green%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/aoshima-1-32-snap-kit-suzuki-ja11-jimny-custom-wheel-olive-green.webp"
-  },
-  {
-    "id": "bandai-30mf-liber-priest",
-    "name": "BANDAI 30MF LIBER PRIEST",
-    "japaneseName": "バンダイ 30MF リーベルプリースト",
-    "series": "30 MINUTES FANTASY",
-    "sku": "JS-6151-012426-7",
-    "price": 1480,
-    "stock": 1,
-    "sourceRows": [
-      162
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=BANDAI+30MF+LIBER+PRIEST+plastic+model+kit+product+image",
-    "image": "assets/products/bandai-30mf-liber-priest.webp"
-  },
-  {
     "id": "bandai-syokugan-mobility-joint-gundam-vol-7-06-immortal-justice-gundam",
     "name": "BANDAI SYOKUGAN MOBILITY JOINT GUNDAM Vol.7 06. IMMORTAL JUSTICE GUNDAM",
     "japaneseName": "バンダイ 食玩 モビリティ・ジョイント・ガンダム Vol.7 06.イモータルジャスティスガンダム用EXパーツ",
@@ -156,20 +99,6 @@
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4992/",
     "image": "assets/products/eg-1-144-lah-gundam.webp",
     "officialName": "ENTRY GRADE 1/144 LAH GUNDAM"
-  },
-  {
-    "id": "hasegawa-hobby-kits-1-72-f-14a-tomcat-atlantic-fleet-squadrons-u-s-navy-carrier-borne-fighter",
-    "name": "HASEGAWA Hobby kits 1/72 F-14A TOMCAT Atlantic Fleet Squadrons（U.S. NAVY CARRIER-BORNE FIGHTER）",
-    "japaneseName": "HASEGAWA Hobby kits 1/72 F-14A トムキャット 大西洋空母航空団（アメリカ海軍 艦上戦闘機）",
-    "series": "Japanese plastic model kit",
-    "sku": "ED-6031-091326-4",
-    "price": 1900,
-    "stock": 1,
-    "sourceRows": [
-      1531
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=HASEGAWA+Hobby+kits+1%2F72+F-14A+TOMCAT+Atlantic+Fleet+Squadrons%EF%BC%88U.S.+NAVY+CARRIER-BORNE+FIGHTER%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hasegawa-hobby-kits-1-72-f-14a-tomcat-atlantic-fleet-squadrons-u-s-navy-carrier-borne-fighter.webp"
   },
   {
     "id": "hg-1-144-598-s-monkey-rodi-monkey-crab-rodi",

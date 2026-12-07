@@ -22,7 +22,7 @@
   const updateURL = () => { pagination.reset(); const url = new URL(location.href); if(input.value.trim()) url.searchParams.set('q',input.value.trim()); else url.searchParams.delete('q'); history.replaceState(null,'',url); };
   document.querySelector('#searchForm').addEventListener('submit', event => {event.preventDefault();updateURL();render();});
   input.addEventListener('input', () => {updateURL();render();});
-  Promise.allSettled(catalogs.map(async category => {const response = await fetch(`${category.key}-products.json?v=tamiya1`);if(!response.ok) throw new Error(category.label);return (await response.json()).map(p => ({...p,category}));})).then(results => {
+  Promise.allSettled(catalogs.map(async category => {const response = await fetch(`${category.key}-products.json?v=others2`);if(!response.ok) throw new Error(category.label);return (await response.json()).map(p => ({...p,category}));})).then(results => {
     products = results.flatMap(r => r.status === 'fulfilled' ? r.value : []);
     const missing = results.flatMap((r,i) => r.status === 'rejected' ? [catalogs[i].label] : []);
     document.querySelector('#searchNotice').textContent = missing.length ? `Could not load ${missing.join(', ')}. Please refresh to try again.` : '';
