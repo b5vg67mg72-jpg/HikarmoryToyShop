@@ -1,6 +1,6 @@
 (() => {
   window.createProductPagination = (nav, onChange) => {
-    const pageSize = 12;
+    const pageSize = 16;
     const requested = Number(new URLSearchParams(location.search).get('page'));
     let page = Number.isSafeInteger(requested) && requested > 0 ? requested : 1;
     let pages = 1;
