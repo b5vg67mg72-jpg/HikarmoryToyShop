@@ -1,5 +1,5 @@
 (() => {
-  const catalogs = [{key:'gunpla',label:'Gunpla Kits'},{key:'tamiya',label:'Tamiya'},{key:'figure',label:'Figures'},{key:'beyblade',label:'Beyblade'}];
+  const catalogs = [{key:'gunpla',label:'Gunpla Kits'},{key:'tamiya',label:'Tamiya'},{key:'figure',label:'Figures'},{key:'beyblade',label:'Beyblade'},{key:'others',label:'Others'}];
   const input = document.querySelector('#query');
   const grid = document.querySelector('#results');
   const count = document.querySelector('#resultCount');

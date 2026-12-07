@@ -121,6 +121,7 @@
         <a id="figureNav" href="category.html?catalog=figure">Figure</a>
         <a id="tamiyaNav" href="category.html?catalog=tamiya">Tamiya</a>
         <a id="beybladeNav" href="category.html?catalog=beyblade">Beyblade</a>
+        <a id="othersNav" href="category.html?catalog=others">Others</a>
       </nav>
       <button class="cart-trigger" id="cartTrigger" type="button" aria-haspopup="dialog">Cart <span class="cart-count" id="cartCount">0</span></button>
     </div>
@@ -210,6 +211,16 @@
         searchLabel:'Search figures',
         emptyTitle:'No matching figures.'
       },
+      others: {
+        title:'Others',
+        intro:'More collectibles from Hikarmory.',
+        heading:'Other Collectibles',
+        data:'others-products.json',
+        searchPlaceholder:'Search other collectibles',
+        searchLabel:'Search other collectibles',
+        emptyTitle:'No products here yet.',
+        emptyMessage:'Check back for more collectibles.'
+      },
       beyblade: {
         title:'Beyblade',
         intro:'Authentic Takara Tomy Beyblade X releases across the Unique, Basic and Custom Lines. Prices are shown in USD.',
@@ -295,7 +306,7 @@
       const visible = products.filter(product => (current.showStock === false || !stockOnly.checked || product.stock > 0) && (!term || `${product.name} ${product.japaneseName || ''} ${product.series || ''} ${product.sku || ''}`.toLocaleLowerCase().includes(term)));
       const paged = pagination.render(visible);
       count.textContent = visible.length ? `${paged.start}–${paged.end} of ${visible.length} products` : '0 products';
-      if (!visible.length) { grid.innerHTML = `<div class="empty"><div><div class="empty-mark">◇</div><h2>${current.emptyTitle}</h2><p>Try a different search term or show sold-out products.</p></div></div>`; return; }
+      if (!visible.length) { grid.innerHTML = `<div class="empty"><div><div class="empty-mark">◇</div><h2>${current.emptyTitle}</h2><p>${current.emptyMessage || 'Try a different search term or show sold-out products.'}</p></div></div>`; return; }
       grid.innerHTML = paged.items.map(product => {
         const hasStock = current.showStock !== false;
         const stockText = product.stock > 1 ? `${product.stock} units available` : product.stock === 1 ? '1 unit available' : 'Sold out';
