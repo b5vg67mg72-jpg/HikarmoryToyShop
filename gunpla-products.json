@@ -1325,48 +1325,6 @@
     "image": "assets/products/rg-1-144-gundam-gpo1fb-full-burnern-e-f-s-f-prototype-multipurpose-mobile-suit.webp"
   },
   {
-    "id": "tamiya-1-35-m1a1-abrams-with-mine-plow",
-    "name": "TAMIYA 1/35 M1A1 ABRAMS with MINE PLOW",
-    "japaneseName": "タミヤ 1/35 アメリカM1A1戦車マインプラウ",
-    "series": "タミヤ",
-    "sku": "JS-6111-081726-7",
-    "price": 2300,
-    "stock": 1,
-    "sourceRows": [
-      1274
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=TAMIYA+1%2F35+M1A1+ABRAMS+with+MINE+PLOW+plastic+model+kit+product+image",
-    "image": "assets/products/tamiya-1-35-m1a1-abrams-with-mine-plow.webp"
-  },
-  {
-    "id": "tamiya-1-72-lockheed-martin-f-35a",
-    "name": "TAMIYA 1/72 LOCKHEED MARTIN F-35A",
-    "japaneseName": "タミヤ 1/72 ロッキード マーチン F-35A ライトニングⅡ",
-    "series": "タミヤ",
-    "sku": "ED-6031-090526-5",
-    "price": 2200,
-    "stock": 1,
-    "sourceRows": [
-      1447
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=TAMIYA+1%2F72+LOCKHEED+MARTIN+F-35A+plastic+model+kit+product+image",
-    "image": "assets/products/tamiya-1-72-lockheed-martin-f-35a.webp"
-  },
-  {
-    "id": "tamiya-1-72-war-bird-collection-lockheed-martin-f-16cj-block50-fighting-falcon",
-    "name": "TAMIYA 1/72 WAR BIRD COLLECTION LOCKHEED MARTIN F-16CJ BLOCK50 FIGHTING FALCON",
-    "japaneseName": "TAMIYA 1/72 ウォーバードコレクション ロッキード マーチン F-16CJ ブロック50 ファイティング ファルコン",
-    "series": "Japanese plastic model kit",
-    "sku": "ED-6031-091326-5",
-    "price": 1800,
-    "stock": 1,
-    "sourceRows": [
-      1532
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=TAMIYA+1%2F72+WAR+BIRD+COLLECTION+LOCKHEED+MARTIN+F-16CJ+BLOCK50+FIGHTING+FALCON+plastic+model+kit+product+image",
-    "image": "assets/products/tamiya-1-72-war-bird-collection-lockheed-martin-f-16cj-block50-fighting-falcon.webp"
-  },
-  {
     "id": "1-144-best-mecha-collection-no-10",
     "name": "1/144 Best Mecha Collection No.10",
     "japaneseName": "1/144 ベストメカコレクション No.10 ジオン軍モビルスーツ水陸両用 ズゴック",
@@ -1731,19 +1689,5 @@
     ],
     "imageSource": "https://www.bing.com/images/search?q=RG+1%2F144+MSM-07S+Z%E2%80%99GOK+PRINCIPALITY+OF+ZEON+CHAR+AZNABLE%E2%80%99S+USE+MOBILE+SUIT+plastic+model+kit+product+image",
     "image": "assets/products/rg-1-144-msm-07s-z-gok-principality-of-zeon-char-aznable-s-use-mobile-suit.webp"
-  },
-  {
-    "id": "tamiya-1-100-jet-series-no-20-kawasaki-boeing-vertol-kv-107-airliner",
-    "name": "TAMIYA 1/100 JET SERIES No.20 KAWASAKI-BOEING VERTOL KV-107-Ⅱ AIRLINER",
-    "japaneseName": "タミヤ 1/100 川崎 バートル KV-107-Ⅱ（民間型）",
-    "series": "タミヤ",
-    "sku": "TF-2600-042526-13",
-    "price": 1300,
-    "stock": 0,
-    "sourceRows": [
-      498
-    ],
-    "imageSource": "https://www.bing.com/images/search?q=TAMIYA+1%2F100+JET+SERIES+No.20+KAWASAKI-BOEING+VERTOL+KV-107-%E2%85%A1+AIRLINER+plastic+model+kit+product+image",
-    "image": "assets/products/tamiya-1-100-jet-series-no-20-kawasaki-boeing-vertol-kv-107-airliner.webp"
   }
 ]
