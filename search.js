@@ -10,7 +10,7 @@
   const pagination = createProductPagination(document.querySelector('#pagination'), () => render());
   const render = () => {
     const words = normalize(input.value).trim().split(/\s+/).filter(Boolean);
-    const found = products.filter(p => words.every(word => normalize([p.name,p.japaneseName,p.series,p.sku,p.id,p.category.label].join(' ')).includes(word)));
+    const found = products.filter(p => words.every(word => normalize([p.name,p.japaneseName,p.series,p.japaneseSeries,p.sku,p.id,p.category.label].join(' ')).includes(word)));
     const paged = pagination.render(found);
     count.textContent = found.length ? `${paged.start}–${paged.end} of ${found.length} products` : '0 products';
     grid.innerHTML = found.length ? paged.items.map(p => {

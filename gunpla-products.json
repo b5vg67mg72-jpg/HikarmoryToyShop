@@ -3,7 +3,7 @@
     "id": "1-144",
     "name": "1/144",
     "japaneseName": "1/144 連邦軍重機甲型モビルスーツ ガンタンク",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "TF-8822-040526-7",
     "price": 1380,
     "stock": 2,
@@ -12,13 +12,14 @@
       394
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+%E9%80%A3%E9%82%A6%E8%BB%8D%E9%87%8D%E6%A9%9F%E7%94%B2%E5%9E%8B%E3%83%A2%E3%83%93%E3%83%AB%E3%82%B9%E3%83%BC%E3%83%84+%E3%82%AC%E3%83%B3%E3%82%BF%E3%83%B3%E3%82%AF+plastic+model+kit+product+image",
-    "image": "assets/products/1-144.webp"
+    "image": "assets/products/1-144.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "1-144-best-mecha-collection-no-11",
     "name": "1/144 Best Mecha Collection No.11",
     "japaneseName": "1/144 ベストメカコレクション No.11 ジオン軍モビルスーツ量産型ザク",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "TF-8822-040526-4",
     "price": 900,
     "stock": 1,
@@ -26,13 +27,14 @@
       391
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+%E3%83%99%E3%82%B9%E3%83%88%E3%83%A1%E3%82%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+No.11+%E3%82%B8%E3%82%AA%E3%83%B3%E8%BB%8D%E3%83%A2%E3%83%93%E3%83%AB%E3%82%B9%E3%83%BC%E3%83%84%E9%87%8F%E7%94%A3%E5%9E%8B%E3%82%B6%E3%82%AF+plastic+model+kit+product+image",
-    "image": "assets/products/1-144-best-mecha-collection-no-11.webp"
+    "image": "assets/products/1-144-best-mecha-collection-no-11.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "1-144-best-mecha-collection-no-18",
     "name": "1/144 Best Mecha Collection No.18",
     "japaneseName": "1/144 ベストメカコレクション No.18 連邦軍試作型モビルスーツ ガンキャノン",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "TF-8822-040526-2",
     "price": 900,
     "stock": 1,
@@ -40,13 +42,14 @@
       389
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+%E3%83%99%E3%82%B9%E3%83%88%E3%83%A1%E3%82%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+No.18+%E9%80%A3%E9%82%A6%E8%BB%8D%E8%A9%A6%E4%BD%9C%E5%9E%8B%E3%83%A2%E3%83%93%E3%83%AB%E3%82%B9%E3%83%BC%E3%83%84+%E3%82%AC%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%8E%E3%83%B3+plastic+model+kit+product+image",
-    "image": "assets/products/1-144-best-mecha-collection-no-18.webp"
+    "image": "assets/products/1-144-best-mecha-collection-no-18.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "1-144-best-mecha-collection-no-22",
     "name": "1/144 Best Mecha Collection No.22",
     "japaneseName": "1/144 ベストメカコレクション No.22 ジオン軍モビルスーツ 水陸両用タイプ MSM-04 アッガイ",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "TF-8822-040526-5",
     "price": 900,
     "stock": 1,
@@ -54,13 +57,14 @@
       392
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+%E3%83%99%E3%82%B9%E3%83%88%E3%83%A1%E3%82%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+No.22+%E3%82%B8%E3%82%AA%E3%83%B3%E8%BB%8D%E3%83%A2%E3%83%93%E3%83%AB%E3%82%B9%E3%83%BC%E3%83%84+%E6%B0%B4%E9%99%B8%E4%B8%A1%E7%94%A8%E3%82%BF%E3%82%A4%E3%83%97+MSM-04+%E3%82%A2%E3%83%83%E3%82%AC%E3%82%A4+plastic+model+kit+product+image",
-    "image": "assets/products/1-144-best-mecha-collection-no-22.webp"
+    "image": "assets/products/1-144-best-mecha-collection-no-22.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "1-144-best-mecha-collection-no-9",
     "name": "1/144 Best Mecha Collection No.9",
     "japaneseName": "1/144 ベストメカコレクション No.9 ジオン軍モビルスーツ 改良強化新型 グフ",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "TF-8822-040526-1",
     "price": 900,
     "stock": 1,
@@ -68,7 +72,8 @@
       388
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+%E3%83%99%E3%82%B9%E3%83%88%E3%83%A1%E3%82%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+No.9+%E3%82%B8%E3%82%AA%E3%83%B3%E8%BB%8D%E3%83%A2%E3%83%93%E3%83%AB%E3%82%B9%E3%83%BC%E3%83%84+%E6%94%B9%E8%89%AF%E5%BC%B7%E5%8C%96%E6%96%B0%E5%9E%8B+%E3%82%B0%E3%83%95+plastic+model+kit+product+image",
-    "image": "assets/products/1-144-best-mecha-collection-no-9.webp"
+    "image": "assets/products/1-144-best-mecha-collection-no-9.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "bandai-syokugan-mobility-joint-gundam-vol-7-06-immortal-justice-gundam",
@@ -89,7 +94,7 @@
     "id": "eg-1-144-lah-gundam",
     "name": "EG 1/144 LAH GUNDAM",
     "japaneseName": "EG 1/144 ラーガンダム",
-    "series": "ガンダムビルドメタバース",
+    "series": "Gundam Build Metaverse",
     "sku": "F1-2145-020826-1",
     "price": 1500,
     "stock": 1,
@@ -98,13 +103,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4992/",
     "image": "assets/products/eg-1-144-lah-gundam.webp",
-    "officialName": "ENTRY GRADE 1/144 LAH GUNDAM"
+    "officialName": "ENTRY GRADE 1/144 LAH GUNDAM",
+    "japaneseSeries": "ガンダムビルドメタバース"
   },
   {
     "id": "hg-1-144-598-s-monkey-rodi-monkey-crab-rodi",
     "name": "HG 1/144 598’s MONKEY RODI / MONKEY CRAB RODI",
     "japaneseName": "HG 1/144 モンキーロディ（598機）/ モンキークラブロディ",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-2145-051726-3",
     "price": 1400,
     "stock": 1,
@@ -113,13 +119,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_6763/",
     "image": "assets/products/hg-1-144-598-s-monkey-rodi-monkey-crab-rodi.webp",
-    "officialName": "HG 1/144 598’S MONKEY RODI / MONKEY CRAB RODI"
+    "officialName": "HG 1/144 598’S MONKEY RODI / MONKEY CRAB RODI",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-alus-earthree-gundam",
     "name": "HG 1/144 ALUS EARTHREE GUNDAM",
     "japaneseName": "HG 1/144 アルスアースリィガンダム",
-    "series": "ガンダムビルドダイバーズ RE:RISE",
+    "series": "Gundam Build Divers Re:RISE",
     "sku": "F1-2145-051226-16",
     "price": 1600,
     "stock": 1,
@@ -127,13 +134,14 @@
       691
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+ALUS+EARTHREE+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-alus-earthree-gundam.webp"
+    "image": "assets/products/hg-1-144-alus-earthree-gundam.webp",
+    "japaneseSeries": "ガンダムビルドダイバーズ RE:RISE"
   },
   {
     "id": "hg-1-144-beguir-pente",
     "name": "HG 1/144 BEGUIR-PENTE",
     "japaneseName": "HG 1/144 ベギルペンデ",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "BO-4530-010326-4",
     "price": 1400,
     "stock": 1,
@@ -142,13 +150,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4290/",
     "image": "assets/products/hg-1-144-beguir-pente.webp",
-    "officialName": "HG 1/144 BEGUIR-PENTE"
+    "officialName": "HG 1/144 BEGUIR-PENTE",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-build-burning-gundam",
     "name": "HG 1/144 BUILD BURNING GUNDAM",
     "japaneseName": "HG 1/144 ビルドバーニングガンダム",
-    "series": "ガンダムビルドファイターズ",
+    "series": "Gundam Build Fighters",
     "sku": "F1-2145-101826-3",
     "price": 1300,
     "stock": 1,
@@ -156,13 +165,14 @@
       1590
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+BUILD+BURNING+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-build-burning-gundam.webp"
+    "image": "assets/products/hg-1-144-build-burning-gundam.webp",
+    "japaneseSeries": "ガンダムビルドファイターズ"
   },
   {
     "id": "hg-1-144-earthree-gundam-hiroto-s-mobile-suit",
     "name": "HG 1/144 EARTHREE GUNDAM HIROTO’S MOBILE SUIT",
     "japaneseName": "HG 1/144 アースリィガンダム",
-    "series": "ガンダムビルドダイバーズ RE:RISE",
+    "series": "Gundam Build Divers Re:RISE",
     "sku": "F1-2145-101826-4",
     "price": 1800,
     "stock": 2,
@@ -171,13 +181,14 @@
       1591
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+EARTHREE+GUNDAM+HIROTO%E2%80%99S+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-earthree-gundam-hiroto-s-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-earthree-gundam-hiroto-s-mobile-suit.webp",
+    "japaneseSeries": "ガンダムビルドダイバーズ RE:RISE"
   },
   {
     "id": "hg-1-144-gf13-017nj-burning-gundam-neo-japan-mobile-fighter",
     "name": "HG 1/144 GF13-017NJⅡ BURNING GUNDAM NEO JAPAN MOBILE FIGHTER",
     "japaneseName": "HG 1/144 GF13-017NJⅡ ゴッドガンダム",
-    "series": "機動武闘伝Gガンダム",
+    "series": "Mobile Fighter G Gundam",
     "sku": "ED-6031-091326-2",
     "price": 1500,
     "stock": 2,
@@ -186,13 +197,14 @@
       1529
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GF13-017NJ%E2%85%A1+BURNING+GUNDAM+NEO+JAPAN+MOBILE+FIGHTER+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gf13-017nj-burning-gundam-neo-japan-mobile-fighter.webp"
+    "image": "assets/products/hg-1-144-gf13-017nj-burning-gundam-neo-japan-mobile-fighter.webp",
+    "japaneseSeries": "機動武闘伝Gガンダム"
   },
   {
     "id": "hg-1-144-gms-k-gfred",
     "name": "HG 1/144 gMS-K GfreD",
     "japaneseName": "HG 1/144 gMS-K ジフレド",
-    "series": "機動戦士ガンダムジークアクス",
+    "series": "Mobile Suit Gundam GQuuuuuuX",
     "sku": "F1-2145-040326-7",
     "price": 1500,
     "stock": 2,
@@ -202,13 +214,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_5961/",
     "image": "assets/products/hg-1-144-gms-k-gfred.webp",
-    "officialName": "HG 1/144 GFreD"
+    "officialName": "HG 1/144 GFreD",
+    "japaneseSeries": "機動戦士ガンダムジークアクス"
   },
   {
     "id": "hg-1-144-gms-gquuuuuux",
-    "name": "HG 1/144 gMS-Ω GquuuuuuX",
+    "name": "HG 1/144 gMS-Ω GQuuuuuuX",
     "japaneseName": "HG 1/144 gMS-Ω GquuuuuuX",
-    "series": "機動戦士ガンダムジークアクス",
+    "series": "Mobile Suit Gundam GQuuuuuuX",
     "sku": "F1-3261-031426-1",
     "price": 1500,
     "stock": 1,
@@ -216,14 +229,14 @@
       285,
       300
     ],
-    "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+gMS-%CE%A9+GquuuuuuX+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gms-gquuuuuux.webp"
+    "image": "assets/products/hg-1-144-gms-gquuuuuux-20261215.webp",
+    "japaneseSeries": "機動戦士ガンダムジークアクス"
   },
   {
     "id": "hg-1-144-gms-gquuuuuux-endymion-unit-awakened",
     "name": "HG 1/144 gMS-Ω GquuuuuuX（Endymion Unit Awakened）",
     "japaneseName": "HG 1/144 gMS-Ω GquuuuuuX（エンディミオン・ユニット覚醒時）",
-    "series": "機動戦士ガンダムジークアクス",
+    "series": "Mobile Suit Gundam GQuuuuuuX",
     "sku": "F1-5658-103126-9",
     "price": 1600,
     "stock": 3,
@@ -235,13 +248,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_6865/",
     "image": "assets/products/hg-1-144-gms-gquuuuuux-endymion-unit-awakened.webp",
-    "officialName": "HG 1/144 GQuuuuuuX (Endymion Unit Awakened)"
+    "officialName": "HG 1/144 GQuuuuuuX (Endymion Unit Awakened)",
+    "japaneseSeries": "機動戦士ガンダムジークアクス"
   },
   {
     "id": "hg-1-144-gn-0000-oo-gundam",
     "name": "HG 1/144 GN-0000 OO GUNDAM",
     "japaneseName": "HG 1/144 GN-0000 ダブルオーガンダム",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "F1-2145-051226-15",
     "price": 1500,
     "stock": 1,
@@ -249,13 +263,14 @@
       690
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GN-0000+OO+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gn-0000-oo-gundam.webp"
+    "image": "assets/products/hg-1-144-gn-0000-oo-gundam.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "hg-1-144-gn-001-gundam-exia",
     "name": "HG 1/144 GN-001 GUNDAM EXIA",
     "japaneseName": "HG 1/144 GN-001 ガンダムエクシア",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "F1-3261-110326-2",
     "price": 1300,
     "stock": 2,
@@ -265,13 +280,14 @@
       1696
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GN-001+GUNDAM+EXIA+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gn-001-gundam-exia.webp"
+    "image": "assets/products/hg-1-144-gn-001-gundam-exia.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "hg-1-144-gundam-aerial",
-    "name": "HG 1/144 GUNDAM AERIAL",
-    "japaneseName": "HG 1/144 ガンダムエアリアル",
-    "series": "機動戦士ガンダム水星の魔女",
+    "name": "HG 1/144 GUNDAM AERIAL (PERMET SCORE SIX)",
+    "japaneseName": "HG 1/144 ガンダムエアリアル（パーメットスコア・シックス）",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "F1-3261-090526-23",
     "price": 1400,
     "stock": 4,
@@ -285,14 +301,14 @@
       1309,
       1433
     ],
-    "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+AERIAL+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-aerial.webp"
+    "image": "assets/products/hg-1-144-gundam-aerial-20261215.webp",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-aerial-rebuild",
     "name": "HG 1/144 GUNDAM AERIAL REBUILD",
     "japaneseName": "HG 1/144 ガンダムエアリアル（改修型）",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "BO-4530-110226-3",
     "price": 1400,
     "stock": 2,
@@ -304,27 +320,28 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4327/",
     "image": "assets/products/hg-1-144-gundam-aerial-rebuild.webp",
-    "officialName": "HG 1/144 GUNDAM AERIAL REBUILD"
+    "officialName": "HG 1/144 GUNDAM AERIAL REBUILD",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-aerial-solid-clear",
     "name": "HG 1/144 GUNDAM AERIAL SOLID CLEAR",
     "japaneseName": "一番くじ HG 1/144 C賞 ガンダムエアリアル ソリッドクリア",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "F1-2145-110126-1",
     "price": 1300,
     "stock": 1,
     "sourceRows": [
       1653
     ],
-    "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+AERIAL+SOLID+CLEAR+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-aerial-solid-clear.webp"
+    "image": "assets/products/hg-1-144-gundam-aerial-solid-clear-20261215.webp",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-age-fx",
     "name": "HG 1/144 GUNDAM AGE-FX",
     "japaneseName": "HG 1/144 ガンダムAGE-FX",
-    "series": "機動戦士ガンダムAGE",
+    "series": "Mobile Suit Gundam AGE",
     "sku": "F1-8830-101926-7",
     "price": 1300,
     "stock": 1,
@@ -332,13 +349,14 @@
       1610
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+AGE-FX+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-age-fx.webp"
+    "image": "assets/products/hg-1-144-gundam-age-fx.webp",
+    "japaneseSeries": "機動戦士ガンダムAGE"
   },
   {
     "id": "hg-1-144-gundam-astaroth",
     "name": "HG 1/144 GUNDAM ASTAROTH",
     "japaneseName": "HG 1/144 ガンダムアスタロト",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-5658-080826-1",
     "price": 1580,
     "stock": 1,
@@ -346,13 +364,14 @@
       1265
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+ASTAROTH+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-astaroth.webp"
+    "image": "assets/products/hg-1-144-gundam-astaroth.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-gundam-astray-red-frame",
     "name": "HG 1/144 GUNDAM ASTRAY RED FRAME",
     "japaneseName": "HG 1/144 MBF-P02 ガンダムアストレイレッドフレーム",
-    "series": "機動戦士ガンダムシードアストレイ",
+    "series": "Mobile Suit Gundam SEED Astray",
     "sku": "F1-3261-110326-6",
     "price": 1500,
     "stock": 1,
@@ -360,13 +379,14 @@
       1700
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+ASTRAY+RED+FRAME+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-astray-red-frame.webp"
+    "image": "assets/products/hg-1-144-gundam-astray-red-frame.webp",
+    "japaneseSeries": "機動戦士ガンダムシードアストレイ"
   },
   {
     "id": "hg-1-144-gundam-bael",
     "name": "HG 1/144 GUNDAM BAEL",
     "japaneseName": "HG 1/144 ガンダムバエル",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-2145-101826-2",
     "price": 1800,
     "stock": 1,
@@ -374,13 +394,14 @@
       1589
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+BAEL+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-bael.webp"
+    "image": "assets/products/hg-1-144-gundam-bael.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-gundam-calibarn",
     "name": "HG 1/144 GUNDAM CALIBARN",
     "japaneseName": "HG 1/144 ガンダムキャリバーン",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "BO-4530-101926-4",
     "price": 1500,
     "stock": 7,
@@ -402,13 +423,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4633/",
     "image": "assets/products/hg-1-144-gundam-calibarn.webp",
-    "officialName": "HG 1/144 GUNDAM CALIBARN"
+    "officialName": "HG 1/144 GUNDAM CALIBARN",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-exia-repair",
     "name": "HG 1/144 GUNDAM EXIA REPAIRⅡ",
     "japaneseName": "HG 1/144 ガンダムエクシア リペアⅡ",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "F1-8830-101926-10",
     "price": 1280,
     "stock": 1,
@@ -416,13 +438,14 @@
       1613
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+EXIA+REPAIR%E2%85%A1+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-exia-repair.webp"
+    "image": "assets/products/hg-1-144-gundam-exia-repair.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "hg-1-144-gundam-f91-e-f-s-f-prototype-attack-use-mobile-suit",
     "name": "HG 1/144 GUNDAM F91 E.F.S.F. PROTOTYPE ATTACK USE MOBILE SUIT",
     "japaneseName": "HG 1/144 ガンダムF91",
-    "series": "機動戦士ガンダムF91",
+    "series": "Mobile Suit Gundam F91",
     "sku": "ED-6031-051726-2",
     "price": 1350,
     "stock": 1,
@@ -430,13 +453,14 @@
       694
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+F91+E.F.S.F.+PROTOTYPE+ATTACK+USE+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-f91-e-f-s-f-prototype-attack-use-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-gundam-f91-e-f-s-f-prototype-attack-use-mobile-suit.webp",
+    "japaneseSeries": "機動戦士ガンダムF91"
   },
   {
     "id": "hg-1-144-gundam-g-self-perfect-pack",
     "name": "HG 1/144 GUNDAM G-SELF PERFECT PACK",
     "japaneseName": "HG 1/144 ガンダム G-セルフ（パーフェクトパック装備型）",
-    "series": "ガンダム Gのレコンギスタ",
+    "series": "Gundam Reconguista in G",
     "sku": "BO-4530-110226-1",
     "price": 1900,
     "stock": 1,
@@ -444,13 +468,14 @@
       1657
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+G-SELF+PERFECT+PACK+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-g-self-perfect-pack.webp"
+    "image": "assets/products/hg-1-144-gundam-g-self-perfect-pack.webp",
+    "japaneseSeries": "ガンダム Gのレコンギスタ"
   },
   {
     "id": "hg-1-144-gundam-lfrith",
     "name": "HG 1/144 GUNDAM LFRITH",
     "japaneseName": "HG 1/144 ガンダムルブリス",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "F1-3261-110326-5",
     "price": 1400,
     "stock": 3,
@@ -461,13 +486,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4243/",
     "image": "assets/products/hg-1-144-gundam-lfrith.webp",
-    "officialName": "HG 1/144 GUNDAM LFRITH"
+    "officialName": "HG 1/144 GUNDAM LFRITH",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-lfrith-thorn",
     "name": "HG 1/144 GUNDAM LFRITH THORN",
     "japaneseName": "HG 1/144 ガンダムルブリスソーン",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "BO-4530-010326-3",
     "price": 1400,
     "stock": 1,
@@ -476,13 +502,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4326/",
     "image": "assets/products/hg-1-144-gundam-lfrith-thorn.webp",
-    "officialName": "HG 1/144 GUNDAM LFRITH THORN"
+    "officialName": "HG 1/144 GUNDAM LFRITH THORN",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-lfrith-ur",
     "name": "HG 1/144 GUNDAM LFRITH UR",
     "japaneseName": "HG 1/144 ガンダムルブリスウル",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "BO-4530-110226-4",
     "price": 1600,
     "stock": 3,
@@ -494,7 +521,8 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4325/",
     "image": "assets/products/hg-1-144-gundam-lfrith-ur.webp",
-    "officialName": "HG 1/144 GUNDAM LFRITH UR"
+    "officialName": "HG 1/144 GUNDAM LFRITH UR",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-nt1",
@@ -514,7 +542,7 @@
     "id": "hg-1-144-gundam-pharact",
     "name": "HG 1/144 GUNDAM PHARACT",
     "japaneseName": "HG 1/144 ガンダムファラクト",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "F1-2145-010226-3",
     "price": 1700,
     "stock": 1,
@@ -523,13 +551,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4265/",
     "image": "assets/products/hg-1-144-gundam-pharact.webp",
-    "officialName": "HG 1/144 GUNDAM PHARACT"
+    "officialName": "HG 1/144 GUNDAM PHARACT",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-gundam-sandrock",
     "name": "HG 1/144 GUNDAM SANDROCK",
     "japaneseName": "HG 1/144 ガンダムサンドロック",
-    "series": "新機動戦記ガンダムW",
+    "series": "Mobile Suit Gundam Wing",
     "sku": "F1-3261-110326-1",
     "price": 1500,
     "stock": 1,
@@ -537,13 +566,14 @@
       1695
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+SANDROCK+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-sandrock.webp"
+    "image": "assets/products/hg-1-144-gundam-sandrock.webp",
+    "japaneseSeries": "新機動戦記ガンダムW"
   },
   {
     "id": "hg-1-144-gundam-zagan",
     "name": "HG 1/144 GUNDAM ZAGAN",
     "japaneseName": "HG 1/144 ガンダムザガン",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-5658-101726-2",
     "price": 2200,
     "stock": 1,
@@ -552,13 +582,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_6773/",
     "image": "assets/products/hg-1-144-gundam-zagan.webp",
-    "officialName": "HG 1/144 GUNDAM ZAGAN"
+    "officialName": "HG 1/144 GUNDAM ZAGAN",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-hekija",
     "name": "HG 1/144 HEKIJA",
     "japaneseName": "HG 1/144 辟邪（ヘキジャ）",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-3261-090526-19",
     "price": 1700,
     "stock": 1,
@@ -566,13 +597,14 @@
       1429
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+HEKIJA+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-hekija.webp"
+    "image": "assets/products/hg-1-144-hekija.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit",
     "name": "HG 1/144 KAMIKI BURNING GUNDAM TEAM TRY FIGHTERS: SEKAI KAMIKI’S MOBILE SUIT",
     "japaneseName": "HG 1/144 カミキバーニングガンダム",
-    "series": "ガンダムビルドファイターズ トライ",
+    "series": "Gundam Build Fighters Try",
     "sku": "F1-9595-083126-21",
     "price": 1700,
     "stock": 1,
@@ -581,13 +613,14 @@
       1382
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+KAMIKI+BURNING+GUNDAM+TEAM+TRY+FIGHTERS%3A+SEKAI+KAMIKI%E2%80%99S+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp",
+    "japaneseSeries": "ガンダムビルドファイターズ トライ"
   },
   {
     "id": "hg-1-144-messer-type-m01-gawman-use",
     "name": "HG 1/144 MESSER TYPE-M01（GAWMAN USE）",
     "japaneseName": "HG 1/144 メッサーM01型（ガウマン機）",
-    "series": "機動戦士ガンダム閃光のハサウェイ",
+    "series": "Mobile Suit Gundam Hathaway",
     "sku": "JS-6111-081726-3",
     "price": 2300,
     "stock": 1,
@@ -595,13 +628,14 @@
       1270
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+MESSER+TYPE-M01%EF%BC%88GAWMAN+USE%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-messer-type-m01-gawman-use.webp"
+    "image": "assets/products/hg-1-144-messer-type-m01-gawman-use.webp",
+    "japaneseSeries": "機動戦士ガンダム閃光のハサウェイ"
   },
   {
     "id": "hg-1-144-ms-06-zaku-gq",
     "name": "HG 1/144 MS-06 ZAKU（GQ）",
     "japaneseName": "HG 1/144 MS-06 ザク（GQ）",
-    "series": "機動戦士ガンダムジークアクス",
+    "series": "Mobile Suit Gundam GQuuuuuuX",
     "sku": "F1-5658-103126-8",
     "price": 1600,
     "stock": 3,
@@ -614,13 +648,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_6772/",
     "image": "assets/products/hg-1-144-ms-06-zaku-gq.webp",
-    "officialName": "HG 1/144 ZAKU(GQ)"
+    "officialName": "HG 1/144 ZAKU(GQ)",
+    "japaneseSeries": "機動戦士ガンダムジークアクス"
   },
   {
     "id": "hg-1-144-ms-06-ssp-police-zaku",
     "name": "HG 1/144 MS-06-SSP POLICE ZAKU",
     "japaneseName": "HG 1/144 軍警ザク",
-    "series": "機動戦士ガンダムジークアクス",
+    "series": "Mobile Suit Gundam GQuuuuuuX",
     "sku": "F1-8830-101926-4",
     "price": 1600,
     "stock": 2,
@@ -631,13 +666,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_5931/",
     "image": "assets/products/hg-1-144-ms-06-ssp-police-zaku.webp",
-    "officialName": "HG 1/144 POLICE ZAKU"
+    "officialName": "HG 1/144 POLICE ZAKU",
+    "japaneseSeries": "機動戦士ガンダムジークアクス"
   },
   {
     "id": "hg-1-144-ms-06s-char-s-zaku-gq",
     "name": "HG 1/144 MS-06S CHAR’S ZAKU（GQ）",
     "japaneseName": "HG 1/144 MS-06S シャア専用ザク（GQ）",
-    "series": "機動戦士ガンダムジークアクス",
+    "series": "Mobile Suit Gundam GQuuuuuuX",
     "sku": "F1-9595-083126-18",
     "price": 1680,
     "stock": 2,
@@ -646,13 +682,14 @@
       1379
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+MS-06S+CHAR%E2%80%99S+ZAKU%EF%BC%88GQ%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-ms-06s-char-s-zaku-gq.webp"
+    "image": "assets/products/hg-1-144-ms-06s-char-s-zaku-gq.webp",
+    "japaneseSeries": "機動戦士ガンダムジークアクス"
   },
   {
     "id": "hg-1-144-ms-09-challia-s-rick-dom-gq",
     "name": "HG 1/144 MS-09 CHALLIA’S RICK DOM（GQ）",
     "japaneseName": "HG 1/144 シャリア専用リック・ドム（GQ）",
-    "series": "機動戦士ガンダムジークアクス",
+    "series": "Mobile Suit Gundam GQuuuuuuX",
     "sku": "JS-6111-081726-2",
     "price": 2200,
     "stock": 1,
@@ -662,13 +699,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_6872/",
     "image": "assets/products/hg-1-144-ms-09-challia-s-rick-dom-gq.webp",
-    "officialName": "HG 1/144 CHALLIA’S RICK DOM(GQ)"
+    "officialName": "HG 1/144 CHALLIA’S RICK DOM(GQ)",
+    "japaneseSeries": "機動戦士ガンダムジークアクス"
   },
   {
     "id": "hg-1-144-msn-06s-sinanju",
     "name": "HG 1/144 MSN-06S SINANJU",
     "japaneseName": "HG 1/144 MSN-06S シナンジュ",
-    "series": "機動戦士ガンダムユニコーン",
+    "series": "Mobile Suit Gundam Unicorn",
     "sku": "F1-3261-090526-14",
     "price": 1900,
     "stock": 2,
@@ -678,13 +716,14 @@
     ],
     "imageSource": "https://global.bandai-hobby.net/en-us/item/01_5676/",
     "image": "assets/products/hg-1-144-msn-06s-sinanju.webp",
-    "officialName": "HGUC 1/144 SINANJU"
+    "officialName": "HGUC 1/144 SINANJU",
+    "japaneseSeries": "機動戦士ガンダムユニコーン"
   },
   {
     "id": "hg-1-144-ogre-gn-x",
     "name": "HG 1/144 OGRE GN-X",
     "japaneseName": "HG 1/144 オーガ刃-X",
-    "series": "ガンダムビルドダイバーズ",
+    "series": "Gundam Build Divers",
     "sku": "F1-3261-090526-16",
     "price": 2000,
     "stock": 1,
@@ -692,13 +731,14 @@
       1426
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+OGRE+GN-X+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-ogre-gn-x.webp"
+    "image": "assets/products/hg-1-144-ogre-gn-x.webp",
+    "japaneseSeries": "ガンダムビルドダイバーズ"
   },
   {
     "id": "hg-1-144-oo-qan-t-quanta",
     "name": "HG 1/144 OO QAN[T]（Quanta）",
     "japaneseName": "HG 1/144 ダブルオークアンタ",
-    "series": "劇場版 機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00 the Movie: A Wakening of the Trailblazer",
     "sku": "F1-3261-090526-17",
     "price": 1580,
     "stock": 2,
@@ -707,13 +747,14 @@
       1427
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+OO+QAN%5BT%5D%EF%BC%88Quanta%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-oo-qan-t-quanta.webp"
+    "image": "assets/products/hg-1-144-oo-qan-t-quanta.webp",
+    "japaneseSeries": "劇場版 機動戦士ガンダムダブルオー"
   },
   {
     "id": "hg-1-144-prize-c-gundam-barbatos-solid-clear",
     "name": "HG 1/144 Prize C. GUNDAM BARBATOS SOLID CLEAR",
     "japaneseName": "HG 1/144 C賞 ガンダムバルバトス ソリッドクリア",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-2145-051726-2",
     "price": 1500,
     "stock": 1,
@@ -722,13 +763,14 @@
       710
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+Prize+C.+GUNDAM+BARBATOS+SOLID+CLEAR+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-prize-c-gundam-barbatos-solid-clear.webp"
+    "image": "assets/products/hg-1-144-prize-c-gundam-barbatos-solid-clear.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-prize-d-gundam-barbatos-lupus-rex-solid-clear",
     "name": "HG 1/144 Prize D. GUNDAM BARBATOS LUPUS REX SOLID CLEAR",
     "japaneseName": "HG 1/144 D賞 ガンダムバルバトスルプスレクス ソリッドクリア",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-2145-101826-1",
     "price": 1600,
     "stock": 3,
@@ -738,13 +780,14 @@
       1588
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+Prize+D.+GUNDAM+BARBATOS+LUPUS+REX+SOLID+CLEAR+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-prize-d-gundam-barbatos-lupus-rex-solid-clear.webp"
+    "image": "assets/products/hg-1-144-prize-d-gundam-barbatos-lupus-rex-solid-clear.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-prize-d-gundam-lfrith-solid-clear",
     "name": "HG 1/144 PRIZE D. GUNDAM LFRITH SOLID CLEAR",
     "japaneseName": "HG 1/144 D賞 ガンダムルブリス ソリッドクリア",
-    "series": "機動戦士ガンダム水星の魔女",
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
     "sku": "F1-2145-040326-4",
     "price": 1400,
     "stock": 1,
@@ -752,13 +795,14 @@
       383
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+PRIZE+D.+GUNDAM+LFRITH+SOLID+CLEAR+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-prize-d-gundam-lfrith-solid-clear.webp"
+    "image": "assets/products/hg-1-144-prize-d-gundam-lfrith-solid-clear.webp",
+    "japaneseSeries": "機動戦士ガンダム水星の魔女"
   },
   {
     "id": "hg-1-144-prize-f-build-burning-gundam-solid-clear",
     "name": "HG 1/144 PRIZE F. BUILD BURNING GUNDAM SOLID CLEAR",
     "japaneseName": "HG 1/144 F賞 ビルドバーニングガンダム ソリッドクリア",
-    "series": "ガンダムビルドファイターズ",
+    "series": "Gundam Build Fighters",
     "sku": "F1-2145-020826-2",
     "price": 1800,
     "stock": 1,
@@ -766,27 +810,28 @@
       222
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+PRIZE+F.+BUILD+BURNING+GUNDAM+SOLID+CLEAR+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-prize-f-build-burning-gundam-solid-clear.webp"
+    "image": "assets/products/hg-1-144-prize-f-build-burning-gundam-solid-clear.webp",
+    "japaneseSeries": "ガンダムビルドファイターズ"
   },
   {
     "id": "hg-1-144-reborns-gundam",
     "name": "HG 1/144 REBORNS GUNDAM",
     "japaneseName": "HG 1/144 リボーンズガンダム",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "F1-2145-101826-5",
     "price": 1700,
     "stock": 1,
     "sourceRows": [
       1592
     ],
-    "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+REBORNS+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-reborns-gundam.webp"
+    "image": "assets/products/hg-1-144-reborns-gundam-20261215.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "hg-1-144-rx-0-n-unicorn-gundam-02-banshee-norn-destroy-mode",
     "name": "HG 1/144 RX-0[N] UNICORN GUNDAM 02 BANSHEE NORN（DESTROY MODE）",
     "japaneseName": "HG 1/144 RX-0[N] ユニコーンガンダム2号機 バンシィ・ノルン（デストロイモード）",
-    "series": "機動戦士ガンダムユニコーン",
+    "series": "Mobile Suit Gundam Unicorn",
     "sku": "F1-7520-052626-10",
     "price": 1500,
     "stock": 1,
@@ -794,13 +839,14 @@
       808
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+RX-0%5BN%5D+UNICORN+GUNDAM+02+BANSHEE+NORN%EF%BC%88DESTROY+MODE%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-rx-0-n-unicorn-gundam-02-banshee-norn-destroy-mode.webp"
+    "image": "assets/products/hg-1-144-rx-0-n-unicorn-gundam-02-banshee-norn-destroy-mode.webp",
+    "japaneseSeries": "機動戦士ガンダムユニコーン"
   },
   {
     "id": "hg-1-144-rx-178-gundam-mk-a-e-u-g",
     "name": "HG 1/144 RX-178 GUNDAM Mk-Ⅱ [A.E.U.G.]",
     "japaneseName": "HG 1/144 RX-178 ガンダムMk-Ⅱ（エゥーゴ仕様）",
-    "series": "機動戦士Zガンダム",
+    "series": "Mobile Suit Zeta Gundam",
     "sku": "F1-2145-051726-7",
     "price": 1450,
     "stock": 1,
@@ -808,27 +854,28 @@
       715
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+RX-178+GUNDAM+Mk-%E2%85%A1+%5BA.E.U.G.%5D+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-rx-178-gundam-mk-a-e-u-g.webp"
+    "image": "assets/products/hg-1-144-rx-178-gundam-mk-a-e-u-g.webp",
+    "japaneseSeries": "機動戦士Zガンダム"
   },
   {
     "id": "hg-1-144-rx-75-guntank",
     "name": "HG 1/144 RX-75 GUNTANK",
     "japaneseName": "HG 1/144 RX-75 ガンタンク",
-    "series": "Japanese plastic model kit",
+    "series": "Mobile Suit Gundam",
     "sku": "F1-5658-103126-10",
     "price": 1200,
     "stock": 1,
     "sourceRows": [
       1647
     ],
-    "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+RX-75+GUNTANK+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-rx-75-guntank.webp"
+    "image": "assets/products/hg-1-144-rx-75-guntank-20261215.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "hg-1-144-shenlong-gundam",
     "name": "HG 1/144 SHENLONG GUNDAM",
     "japaneseName": "HG 1/144 シェンロンガンダム",
-    "series": "新機動戦記ガンダムW",
+    "series": "Mobile Suit Gundam Wing",
     "sku": "F1-3261-110326-3",
     "price": 1580,
     "stock": 2,
@@ -836,15 +883,15 @@
       992,
       1697
     ],
-    "imageSource": "https://global.bandai-hobby.net/en-us/item/01_4179/",
-    "image": "assets/products/hg-1-144-shenlong-gundam.webp",
-    "officialName": "HG 1/144 SHENLONG GUNDAM"
+    "image": "assets/products/hg-1-144-shenlong-gundam-20261215.webp",
+    "officialName": "HG 1/144 SHENLONG GUNDAM",
+    "japaneseSeries": "新機動戦記ガンダムW"
   },
   {
     "id": "hg-1-144-shin-burning-gundam",
     "name": "HG 1/144 SHIN BURNING GUNDAM",
     "japaneseName": "HG 1/144 神バーニングガンダム",
-    "series": "ガンダムビルドメタバース",
+    "series": "Gundam Build Metaverse",
     "sku": "F1-2145-041126-1",
     "price": 1800,
     "stock": 1,
@@ -853,27 +900,28 @@
       448
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+SHIN+BURNING+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-shin-burning-gundam.webp"
+    "image": "assets/products/hg-1-144-shin-burning-gundam.webp",
+    "japaneseSeries": "ガンダムビルドメタバース"
   },
   {
     "id": "hg-1-144-sinanju-stein-narrative-ver",
-    "name": "HG 1/144 SINANJU STEIN（NARRATIVE Ver.）",
+    "name": "HG 1/144 SINANJU STEIN (NARRATIVE Ver.)",
     "japaneseName": "HG 1/144 シナンジュ・スタイン（ナラティブVer.）",
-    "series": "機動戦士ガンダムナラティブ",
+    "series": "Mobile Suit Gundam Narrative",
     "sku": "ED-6031-081726-10",
     "price": 1880,
     "stock": 1,
     "sourceRows": [
       1296
     ],
-    "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+SINANJU+STEIN%EF%BC%88NARRATIVE+Ver.%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-sinanju-stein-narrative-ver.webp"
+    "image": "assets/products/hg-1-144-sinanju-stein-narrative-ver-20261215.webp",
+    "japaneseSeries": "機動戦士ガンダムナラティブ"
   },
   {
     "id": "hg-1-144-star-burning-gundam-sei-iori-s-mobile-suit",
     "name": "HG 1/144 STAR BURNING GUNDAM SEI IORI’S MOBILE SUIT",
     "japaneseName": "HG 1/144 スターバーニングガンダム",
-    "series": "ガンダムビルドファイターズ",
+    "series": "Gundam Build Fighters",
     "sku": "HO-5667-041126-1",
     "price": 1500,
     "stock": 1,
@@ -881,13 +929,14 @@
       437
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+STAR+BURNING+GUNDAM+SEI+IORI%E2%80%99S+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-star-burning-gundam-sei-iori-s-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-star-burning-gundam-sei-iori-s-mobile-suit.webp",
+    "japaneseSeries": "ガンダムビルドファイターズ"
   },
   {
     "id": "hg-1-144-susanowo",
     "name": "HG 1/144 SUSANOWO",
     "japaneseName": "HG 1/144 スサノオ",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "F1-3261-090526-21",
     "price": 1750,
     "stock": 1,
@@ -895,13 +944,14 @@
       1431
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+SUSANOWO+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-susanowo.webp"
+    "image": "assets/products/hg-1-144-susanowo.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "hg-1-144-transient-gundam-glacier",
     "name": "HG 1/144 TRANSIENT GUNDAM GLACIER",
     "japaneseName": "HG 1/144 トランジェントガンダムグレイシャー",
-    "series": "ガンダムビルドファイターズ",
+    "series": "Gundam Build Fighters",
     "sku": "F1-9595-083126-20",
     "price": 2000,
     "stock": 1,
@@ -909,13 +959,14 @@
       1381
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+TRANSIENT+GUNDAM+GLACIER+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-transient-gundam-glacier.webp"
+    "image": "assets/products/hg-1-144-transient-gundam-glacier.webp",
+    "japaneseSeries": "ガンダムビルドファイターズ"
   },
   {
     "id": "hg-1-144-uraven-gundam",
     "name": "HG 1/144 URAVEN GUNDAM",
     "japaneseName": "HG 1/144 ユーラヴェンガンダム",
-    "series": "ガンダムビルドダイバーズ RE:RISE",
+    "series": "Gundam Build Divers Re:RISE",
     "sku": "F1-3261-090526-15",
     "price": 2000,
     "stock": 1,
@@ -923,13 +974,14 @@
       1425
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+URAVEN+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-uraven-gundam.webp"
+    "image": "assets/products/hg-1-144-uraven-gundam.webp",
+    "japaneseSeries": "ガンダムビルドダイバーズ RE:RISE"
   },
   {
     "id": "hg-1-144-wing-gundam-zero-honoo",
     "name": "HG 1/144 WING GUNDAM ZERO HONOO",
     "japaneseName": "HG 1/144 ウイングガンダムゼロ炎",
-    "series": "ガンダムビルドファイターズ",
+    "series": "Gundam Build Fighters",
     "sku": "F1-2145-101826-6",
     "price": 1800,
     "stock": 1,
@@ -937,13 +989,14 @@
       1593
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+WING+GUNDAM+ZERO+HONOO+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-wing-gundam-zero-honoo.webp"
+    "image": "assets/products/hg-1-144-wing-gundam-zero-honoo.webp",
+    "japaneseSeries": "ガンダムビルドファイターズ"
   },
   {
     "id": "hg-1-144-xi-gundam-mobile-suit-gundam-hathaway-the-sorcery-of-nymph-circe",
     "name": "HG 1/144 XI GUNDAM（MOBILE SUIT GUNDAM HATHAWAY THE SORCERY OF NYMPH CIRCE）",
     "japaneseName": "HG 1/144 クスィーガンダム（機動戦士ガンダム 閃光のハサウェイ キルケーの魔女）",
-    "series": "機動戦士ガンダム閃光のハサウェイ",
+    "series": "Mobile Suit Gundam Hathaway",
     "sku": "ED-6031-081726-1",
     "price": 4200,
     "stock": 1,
@@ -951,13 +1004,14 @@
       1287
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+XI+GUNDAM%EF%BC%88MOBILE+SUIT+GUNDAM+HATHAWAY+THE+SORCERY+OF+NYMPH+CIRCE%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-xi-gundam-mobile-suit-gundam-hathaway-the-sorcery-of-nymph-circe.webp"
+    "image": "assets/products/hg-1-144-xi-gundam-mobile-suit-gundam-hathaway-the-sorcery-of-nymph-circe.webp",
+    "japaneseSeries": "機動戦士ガンダム閃光のハサウェイ"
   },
   {
     "id": "hg-1-144-xxxg-01h-gundam-heavyarms-colonies-liberation-organization-mobile-suit",
     "name": "HG 1/144 XXXG-01H GUNDAM HEAVYARMS COLONIES LIBERATION ORGANIZATION MOBILE SUIT",
     "japaneseName": "HG 1/144 ガンダムヘビーアームズ",
-    "series": "新機動戦記ガンダムW",
+    "series": "Mobile Suit Gundam Wing",
     "sku": "JS-6151-110326-8",
     "price": 1900,
     "stock": 2,
@@ -966,13 +1020,14 @@
       1693
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+XXXG-01H+GUNDAM+HEAVYARMS+COLONIES+LIBERATION+ORGANIZATION+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-xxxg-01h-gundam-heavyarms-colonies-liberation-organization-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-xxxg-01h-gundam-heavyarms-colonies-liberation-organization-mobile-suit.webp",
+    "japaneseSeries": "新機動戦記ガンダムW"
   },
   {
     "id": "hg-1-72-brady-hound-brad-exclusive",
     "name": "HG 1/72 BRADY HOUND（BRAD EXCLUSIVE）",
     "japaneseName": "HG 1/72 ブレイディハウンド（ブラッド専用機）",
-    "series": "境界戦機",
+    "series": "AMAIM Warrior at the Borderline",
     "sku": "HO-5667-041126-3",
     "price": 1300,
     "stock": 1,
@@ -980,13 +1035,14 @@
       439
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F72+BRADY+HOUND%EF%BC%88BRAD+EXCLUSIVE%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-72-brady-hound-brad-exclusive.webp"
+    "image": "assets/products/hg-1-72-brady-hound-brad-exclusive.webp",
+    "japaneseSeries": "境界戦機"
   },
   {
     "id": "hg-1-72-nyuren",
     "name": "HG 1/72 NYUREN",
     "japaneseName": "HG 1/72 ニュウレン",
-    "series": "境界戦機",
+    "series": "AMAIM Warrior at the Borderline",
     "sku": "HO-5667-041126-2",
     "price": 1300,
     "stock": 1,
@@ -994,7 +1050,8 @@
       438
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F72+NYUREN+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-72-nyuren.webp"
+    "image": "assets/products/hg-1-72-nyuren.webp",
+    "japaneseSeries": "境界戦機"
   },
   {
     "id": "mg-1-100-burning-gundam-neo-japan-mobile-fighter",
@@ -1014,7 +1071,7 @@
     "id": "mg-1-100-earth-federation-forces-mobile-suit-gundam-age-2-double-bullet",
     "name": "MG 1/100 EARTH FEDERATION FORCES MOBILE SUIT GUNDAM AGE-2 DOUBLE BULLET",
     "japaneseName": "MG 1/100 ガンダムAGE-2 ダブルバレット",
-    "series": "機動戦士ガンダムAGE",
+    "series": "Mobile Suit Gundam AGE",
     "sku": "HK-2284-011526-1",
     "price": 6900,
     "stock": 1,
@@ -1022,13 +1079,14 @@
       97
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+EARTH+FEDERATION+FORCES+MOBILE+SUIT+GUNDAM+AGE-2+DOUBLE+BULLET+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-earth-federation-forces-mobile-suit-gundam-age-2-double-bullet.webp"
+    "image": "assets/products/mg-1-100-earth-federation-forces-mobile-suit-gundam-age-2-double-bullet.webp",
+    "japaneseSeries": "機動戦士ガンダムAGE"
   },
   {
     "id": "mg-1-100-eclipse-gundam",
     "name": "MG 1/100 ECLIPSE GUNDAM",
     "japaneseName": "MG 1/100 エクリプスガンダム",
-    "series": "機動戦士ガンダムシード エクリプス",
+    "series": "Mobile Suit Gundam SEED Eclipse",
     "sku": "F1-8830-101926-12",
     "price": 3700,
     "stock": 1,
@@ -1036,13 +1094,14 @@
       1615
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+ECLIPSE+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-eclipse-gundam.webp"
+    "image": "assets/products/mg-1-100-eclipse-gundam.webp",
+    "japaneseSeries": "機動戦士ガンダムシード エクリプス"
   },
   {
     "id": "mg-1-100-gn-001-gundam-exia-celestial-being-mobile-suit-gn-001",
     "name": "MG 1/100 GN-001 GUNDAM EXIA CELESTIAL BEING MOBILE SUIT GN-001",
     "japaneseName": "MG 1/100 GN-001 ガンダムエクシア ソレスタルビーイング 格闘戦用モビルスーツ",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "F1-8830-101926-9",
     "price": 3500,
     "stock": 1,
@@ -1050,13 +1109,14 @@
       1612
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+GN-001+GUNDAM+EXIA+CELESTIAL+BEING+MOBILE+SUIT+GN-001+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-gn-001-gundam-exia-celestial-being-mobile-suit-gn-001.webp"
+    "image": "assets/products/mg-1-100-gn-001-gundam-exia-celestial-being-mobile-suit-gn-001.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "mg-1-100-gn-003-gundam-kyrios",
     "name": "MG 1/100 GN-003 GUNDAM KYRIOS",
     "japaneseName": "MG 1/100 GN-003 ガンダムキュリオス",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "BO-4530-110226-2",
     "price": 4600,
     "stock": 1,
@@ -1064,13 +1124,14 @@
       1658
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+GN-003+GUNDAM+KYRIOS+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-gn-003-gundam-kyrios.webp"
+    "image": "assets/products/mg-1-100-gn-003-gundam-kyrios.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "mg-1-100-gundam-age-1-normal",
     "name": "MG 1/100 GUNDAM AGE-1 NORMAL",
     "japaneseName": "MG 1/100 ガンダムAGE-1 ノーマル",
-    "series": "機動戦士ガンダムAGE",
+    "series": "Mobile Suit Gundam AGE",
     "sku": "F1-8830-101926-5",
     "price": 3200,
     "stock": 1,
@@ -1078,13 +1139,14 @@
       1608
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+GUNDAM+AGE-1+NORMAL+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-gundam-age-1-normal.webp"
+    "image": "assets/products/mg-1-100-gundam-age-1-normal.webp",
+    "japaneseSeries": "機動戦士ガンダムAGE"
   },
   {
     "id": "mg-1-100-gundam-epyon-ew",
     "name": "MG 1/100 GUNDAM EPYON EW",
     "japaneseName": "MG 1/100 ガンダムエピオン EW",
-    "series": "新機動戦記ガンダムW Endless Waltz 敗者たちの栄光",
+    "series": "Mobile Suit Gundam Wing Endless Waltz: Glory of the Losers",
     "sku": "F1-2145-101826-8",
     "price": 3600,
     "stock": 2,
@@ -1093,13 +1155,14 @@
       1595
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+GUNDAM+EPYON+EW+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-gundam-epyon-ew.webp"
+    "image": "assets/products/mg-1-100-gundam-epyon-ew.webp",
+    "japaneseSeries": "新機動戦記ガンダムW Endless Waltz 敗者たちの栄光"
   },
   {
     "id": "mg-1-100-gundam-oo-qan-t",
     "name": "MG 1/100 GUNDAM OO QAN[T]",
     "japaneseName": "MG 1/100 ガンダムOO QAN[T]",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "F1-3261-110326-4",
     "price": 3700,
     "stock": 1,
@@ -1108,7 +1171,8 @@
       1698
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+GUNDAM+OO+QAN%5BT%5D+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-gundam-oo-qan-t.webp"
+    "image": "assets/products/mg-1-100-gundam-oo-qan-t.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "mg-1-100-ms-06s-zaku-principalty-of-zeon-char-aznable-s-customize-mobile-suit",
@@ -1142,7 +1206,7 @@
     "id": "mg-1-100-msa-003-nemo-a-e-u-g-mass-productive-mobile-suit",
     "name": "MG 1/100 MSA-003 NEMO A.E.U.G MASS-PRODUCTIVE MOBILE SUIT",
     "japaneseName": "MG 1/100 反地球連邦政府組織（エゥーゴ）量産モビルスーツ MSA-003 ネモ",
-    "series": "機動戦士Zガンダム",
+    "series": "Mobile Suit Zeta Gundam",
     "sku": "F1-2145-010226-5",
     "price": 3800,
     "stock": 1,
@@ -1150,13 +1214,14 @@
       55
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+MSA-003+NEMO+A.E.U.G+MASS-PRODUCTIVE+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-msa-003-nemo-a-e-u-g-mass-productive-mobile-suit.webp"
+    "image": "assets/products/mg-1-100-msa-003-nemo-a-e-u-g-mass-productive-mobile-suit.webp",
+    "japaneseSeries": "機動戦士Zガンダム"
   },
   {
     "id": "mg-1-100-rx-78-2-gundam-ver-3-0",
     "name": "MG 1/100 RX-78-2 GUNDAM Ver.3.0",
     "japaneseName": "MG 1/100 RX-78-2 ガンダム Ver.3.0",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "F1-8830-101926-11",
     "price": 3700,
     "stock": 1,
@@ -1165,7 +1230,8 @@
       1614
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+RX-78-2+GUNDAM+Ver.3.0+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-rx-78-2-gundam-ver-3-0.webp"
+    "image": "assets/products/mg-1-100-rx-78-2-gundam-ver-3-0.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "mg-1-100-unicorn-gundam-02-banshee-ver-ka",
@@ -1185,7 +1251,7 @@
     "id": "mg-1-100-xxxg-01w-wing-gundam",
     "name": "MG 1/100 XXXG-01W WING GUNDAM",
     "japaneseName": "MG 1/100 XXXG-01W ウイングガンダム",
-    "series": "新機動戦記ガンダムW",
+    "series": "Mobile Suit Gundam Wing",
     "sku": "F1-8830-101926-8",
     "price": 3200,
     "stock": 2,
@@ -1194,7 +1260,8 @@
       1611
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+XXXG-01W+WING+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-xxxg-01w-wing-gundam.webp"
+    "image": "assets/products/mg-1-100-xxxg-01w-wing-gundam.webp",
+    "japaneseSeries": "新機動戦記ガンダムW"
   },
   {
     "id": "mg-1-100-xxxg-01w-wing-gundam-ver-ka",
@@ -1214,7 +1281,7 @@
     "id": "mg-1-100-z-a-f-t-mobile-suit-zgmf-x42s-destiny-gundam",
     "name": "MG 1/100 Z.A.F.T. MOBILE SUIT ZGMF-X42S DESTINY GUNDAM",
     "japaneseName": "MG 1/100 ザフト製新型モビルスーツ ZGMF-X42S デスティニーガンダム",
-    "series": "機動戦士ガンダムシード エクリプス",
+    "series": "Mobile Suit Gundam SEED Eclipse",
     "sku": "JS-6151-102026-20",
     "price": 3600,
     "stock": 1,
@@ -1222,7 +1289,8 @@
       1636
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+Z.A.F.T.+MOBILE+SUIT+ZGMF-X42S+DESTINY+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-z-a-f-t-mobile-suit-zgmf-x42s-destiny-gundam.webp"
+    "image": "assets/products/mg-1-100-z-a-f-t-mobile-suit-zgmf-x42s-destiny-gundam.webp",
+    "japaneseSeries": "機動戦士ガンダムシード エクリプス"
   },
   {
     "id": "mg-1-100-zeta-gundam-ver-ka",
@@ -1257,7 +1325,7 @@
     "id": "1-144-best-mecha-collection-no-10",
     "name": "1/144 Best Mecha Collection No.10",
     "japaneseName": "1/144 ベストメカコレクション No.10 ジオン軍モビルスーツ水陸両用 ズゴック",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "TF-8822-040526-3",
     "price": 900,
     "stock": 0,
@@ -1265,13 +1333,14 @@
       390
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+%E3%83%99%E3%82%B9%E3%83%88%E3%83%A1%E3%82%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+No.10+%E3%82%B8%E3%82%AA%E3%83%B3%E8%BB%8D%E3%83%A2%E3%83%93%E3%83%AB%E3%82%B9%E3%83%BC%E3%83%84%E6%B0%B4%E9%99%B8%E4%B8%A1%E7%94%A8+%E3%82%BA%E3%82%B4%E3%83%83%E3%82%AF+plastic+model+kit+product+image",
-    "image": "assets/products/1-144-best-mecha-collection-no-10.webp"
+    "image": "assets/products/1-144-best-mecha-collection-no-10.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "1-144-xxxg-01w-wing-gundam",
     "name": "1/144 XXXG-01W WING GUNDAM",
     "japaneseName": "HGAC 1/144 ウイングガンダム",
-    "series": "新機動戦記ガンダムW",
+    "series": "Mobile Suit Gundam Wing",
     "sku": "F1-3261-052326-2",
     "price": 1500,
     "stock": 0,
@@ -1279,7 +1348,8 @@
       748
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+XXXG-01W+WING+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/1-144-xxxg-01w-wing-gundam.webp"
+    "image": "assets/products/1-144-xxxg-01w-wing-gundam.webp",
+    "japaneseSeries": "新機動戦記ガンダムW"
   },
   {
     "id": "bandai-30mf-liber-knight",
@@ -1357,7 +1427,7 @@
     "id": "hg-1-144-gn-009-seraphim-gundam",
     "name": "HG 1/144 GN-009 SERAPHIM GUNDAM",
     "japaneseName": "HG 1/144 GN-009 セラフィムガンダム",
-    "series": "機動戦士ガンダムダブルオー",
+    "series": "Mobile Suit Gundam 00",
     "sku": "ED-6031-081726-2",
     "price": 1280,
     "stock": 0,
@@ -1365,13 +1435,14 @@
       1288
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GN-009+SERAPHIM+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gn-009-seraphim-gundam.webp"
+    "image": "assets/products/hg-1-144-gn-009-seraphim-gundam.webp",
+    "japaneseSeries": "機動戦士ガンダムダブルオー"
   },
   {
     "id": "hg-1-144-gundam-barbatos-lupus-rex",
     "name": "HG 1/144 GUNDAM BARBATOS LUPUS REX",
     "japaneseName": "HG 1/144 ガンダムバルバトスルプスレクス",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-2145-051226-14",
     "price": 1500,
     "stock": 0,
@@ -1379,13 +1450,14 @@
       689
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+BARBATOS+LUPUS+REX+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-barbatos-lupus-rex.webp"
+    "image": "assets/products/hg-1-144-gundam-barbatos-lupus-rex.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-gundam-kimaris-vidar",
     "name": "HG 1/144 GUNDAM KIMARIS VIDAR",
     "japaneseName": "HG 1/144 ガンダムキマリスヴィダール",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "ED-6031-011026-2",
     "price": 1400,
     "stock": 0,
@@ -1393,13 +1465,14 @@
       81
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+KIMARIS+VIDAR+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-kimaris-vidar.webp"
+    "image": "assets/products/hg-1-144-gundam-kimaris-vidar.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "hg-1-144-gundam-oo-diver-riku-s-mobile-suit",
     "name": "HG 1/144 GUNDAM OO DIVER RIKU’S MOBILE SUIT",
     "japaneseName": "HG 1/144 ガンダムダブルオーダイバー",
-    "series": "ガンダムビルドダイバーズ RE:RISE",
+    "series": "Gundam Build Divers Re:RISE",
     "sku": "HO-5667-020726-2",
     "price": 1800,
     "stock": 0,
@@ -1407,13 +1480,14 @@
       209
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+GUNDAM+OO+DIVER+RIKU%E2%80%99S+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-gundam-oo-diver-riku-s-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-gundam-oo-diver-riku-s-mobile-suit.webp",
+    "japaneseSeries": "ガンダムビルドダイバーズ RE:RISE"
   },
   {
     "id": "hg-1-144-hyaku-shiki",
     "name": "HG 1/144 HYAKU-SHIKI",
     "japaneseName": "HG 1/144 百式",
-    "series": "機動戦士Zガンダム",
+    "series": "Mobile Suit Zeta Gundam",
     "sku": "ED-6031-072026-2",
     "price": 1500,
     "stock": 0,
@@ -1421,13 +1495,14 @@
       993
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+HYAKU-SHIKI+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-hyaku-shiki.webp"
+    "image": "assets/products/hg-1-144-hyaku-shiki.webp",
+    "japaneseSeries": "機動戦士Zガンダム"
   },
   {
     "id": "hg-1-144-ms-06s-zaku-principality-of-zeon-char-aznable-s-mobile-suit",
     "name": "HG 1/144 MS-06S ZAKU Ⅱ PRINCIPALITY OF ZEON CHAR AZNABLE’S MOBILE SUIT",
     "japaneseName": "HG 1/144 シャア専用ザクⅡ MS-06S ZAKUⅡ",
-    "series": "機動戦士ガンダム",
+    "series": "Mobile Suit Gundam",
     "sku": "F1-2145-051226-13",
     "price": 1500,
     "stock": 0,
@@ -1435,13 +1510,14 @@
       688
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+MS-06S+ZAKU+%E2%85%A1+PRINCIPALITY+OF+ZEON+CHAR+AZNABLE%E2%80%99S+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-ms-06s-zaku-principality-of-zeon-char-aznable-s-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-ms-06s-zaku-principality-of-zeon-char-aznable-s-mobile-suit.webp",
+    "japaneseSeries": "機動戦士ガンダム"
   },
   {
     "id": "hg-1-144-pmx-003-the-o",
     "name": "HG 1/144 PMX-003 THE-O",
     "japaneseName": "HG 1/144 PMX-003 ジ・オ",
-    "series": "機動戦士Zガンダム",
+    "series": "Mobile Suit Zeta Gundam",
     "sku": "MC-6685-082526-1",
     "price": 2900,
     "stock": 0,
@@ -1449,13 +1525,14 @@
       1332
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+PMX-003+THE-O+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-pmx-003-the-o.webp"
+    "image": "assets/products/hg-1-144-pmx-003-the-o.webp",
+    "japaneseSeries": "機動戦士Zガンダム"
   },
   {
     "id": "hg-1-144-rx-79-g-ez-8-gundam-ez8-e-f-g-f-first-production-mobile-suit-custom-type",
     "name": "HG 1/144 RX-79[G] Ez-8 GUNDAM Ez8 E.F.G.F FIRST PRODUCTION MOBILE SUIT CUSTOM TYPE",
     "japaneseName": "HG 1/144 RX-79[G] Ez-8 ガンダムイージーエイト",
-    "series": "機動戦士ガンダム 第08MS小隊",
+    "series": "Mobile Suit Gundam: The 08th MS Team",
     "sku": "F1-2145-051726-6",
     "price": 1450,
     "stock": 0,
@@ -1463,13 +1540,14 @@
       714
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+RX-79%5BG%5D+Ez-8+GUNDAM+Ez8+E.F.G.F+FIRST+PRODUCTION+MOBILE+SUIT+CUSTOM+TYPE+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-rx-79-g-ez-8-gundam-ez8-e-f-g-f-first-production-mobile-suit-custom-type.webp"
+    "image": "assets/products/hg-1-144-rx-79-g-ez-8-gundam-ez8-e-f-g-f-first-production-mobile-suit-custom-type.webp",
+    "japaneseSeries": "機動戦士ガンダム 第08MS小隊"
   },
   {
     "id": "hg-1-144-sengoku-astray-gundam-build-fighter-nils-nielsen-custom-made-mobile-suit",
     "name": "HG 1/144 SENGOKU ASTRAY GUNDAM BUILD FIGHTER NILS NIELSEN CUSTOM MADE MOBILE SUIT",
     "japaneseName": "HG 1/144 戦国アストレイ頑駄無",
-    "series": "ガンダムビルドファイターズ",
+    "series": "Gundam Build Fighters",
     "sku": "F1-3261-020126-13",
     "price": 1500,
     "stock": 0,
@@ -1477,13 +1555,14 @@
       197
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+SENGOKU+ASTRAY+GUNDAM+BUILD+FIGHTER+NILS+NIELSEN+CUSTOM+MADE+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-sengoku-astray-gundam-build-fighter-nils-nielsen-custom-made-mobile-suit.webp"
+    "image": "assets/products/hg-1-144-sengoku-astray-gundam-build-fighter-nils-nielsen-custom-made-mobile-suit.webp",
+    "japaneseSeries": "ガンダムビルドファイターズ"
   },
   {
     "id": "hg-1-144-zgmf-x13a-providence-gundam",
     "name": "HG 1/144 ZGMF-X13A PROVIDENCE GUNDAM",
     "japaneseName": "HG 1/144 ZGMF-X13A プロヴィデンスガンダム",
-    "series": "機動戦士ガンダムシード",
+    "series": "Mobile Suit Gundam SEED",
     "sku": "HK-2284-011526-4",
     "price": 1400,
     "stock": 0,
@@ -1491,13 +1570,14 @@
       100
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+ZGMF-X13A+PROVIDENCE+GUNDAM+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-zgmf-x13a-providence-gundam.webp"
+    "image": "assets/products/hg-1-144-zgmf-x13a-providence-gundam.webp",
+    "japaneseSeries": "機動戦士ガンダムシード"
   },
   {
     "id": "mg-1-100-asw-g-xx-gundam-vidar",
     "name": "MG 1/100 ASW-G-XX GUNDAM VIDAR",
     "japaneseName": "MG 1/100 ASW-G-XX ガンダム・ヴィダール",
-    "series": "機動戦士ガンダム鉄血のオルフェンズ",
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
     "sku": "F1-2145-010226-4",
     "price": 4800,
     "stock": 0,
@@ -1505,7 +1585,8 @@
       54
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+ASW-G-XX+GUNDAM+VIDAR+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-asw-g-xx-gundam-vidar.webp"
+    "image": "assets/products/mg-1-100-asw-g-xx-gundam-vidar.webp",
+    "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ"
   },
   {
     "id": "mg-1-100-axis-prototype-mobile-suit-for-newtype-amx-004-qubeley",
@@ -1525,7 +1606,7 @@
     "id": "mg-1-100-blaze-zaku-phantom-blaze-zaku-warrior-z-a-f-t-mobile-suit",
     "name": "MG 1/100 BLAZE ZAKU PHANTOM / BLAZE ZAKU WARRIOR Z.A.F.T. MOBILE SUIT",
     "japaneseName": "MG 1/100 ブレイズザクファントム / ブレイズザクウォーリア",
-    "series": "機動戦士ガンダムシードデスティニー",
+    "series": "Mobile Suit Gundam SEED Destiny",
     "sku": "F1-2145-010226-9",
     "price": 5300,
     "stock": 0,
@@ -1533,13 +1614,14 @@
       59
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+BLAZE+ZAKU+PHANTOM+%2F+BLAZE+ZAKU+WARRIOR+Z.A.F.T.+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-blaze-zaku-phantom-blaze-zaku-warrior-z-a-f-t-mobile-suit.webp"
+    "image": "assets/products/mg-1-100-blaze-zaku-phantom-blaze-zaku-warrior-z-a-f-t-mobile-suit.webp",
+    "japaneseSeries": "機動戦士ガンダムシードデスティニー"
   },
   {
     "id": "mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02",
     "name": "MG 1/100 GUNDAM ASTRAY RED DRAGON LOWE GUNELE’S USE MOBILE SUIT MBF-P02",
     "japaneseName": "MG 1/100 ガンダムアストレイ レッドドラゴン LOWE GUNELE’S USE MOBILE SUIT MBF-P02",
-    "series": "機動戦士ガンダムシードデスティニー",
+    "series": "Mobile Suit Gundam SEED Destiny",
     "sku": "F1-2145-010226-2",
     "price": 6800,
     "stock": 0,
@@ -1547,7 +1629,8 @@
       52
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+GUNDAM+ASTRAY+RED+DRAGON+LOWE+GUNELE%E2%80%99S+USE+MOBILE+SUIT+MBF-P02+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp"
+    "image": "assets/products/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp",
+    "japaneseSeries": "機動戦士ガンダムシードデスティニー"
   },
   {
     "id": "mg-1-100-mobile-suit-rx-93-amuro-ray-s-customize-mobile-suit-for-new-type-u-c-0093-e-f-s-f-londo-bel",
@@ -1567,7 +1650,7 @@
     "id": "mg-1-100-the-gundam-base-limited-aile-strike-gundam-ver-rm-clear-color",
     "name": "MG 1/100 THE GUNDAM BASE LIMITED AILE STRIKE GUNDAM Ver.RM（CLEAR COLOR）",
     "japaneseName": "MG 1/100 ガンダムベース限定 エールストライクガンダム Ver.RM（クリアカラー）",
-    "series": "機動戦士ガンダムシード",
+    "series": "Mobile Suit Gundam SEED",
     "sku": "F1-2145-010226-8",
     "price": 4600,
     "stock": 0,
@@ -1575,7 +1658,8 @@
       58
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+THE+GUNDAM+BASE+LIMITED+AILE+STRIKE+GUNDAM+Ver.RM%EF%BC%88CLEAR+COLOR%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-the-gundam-base-limited-aile-strike-gundam-ver-rm-clear-color.webp"
+    "image": "assets/products/mg-1-100-the-gundam-base-limited-aile-strike-gundam-ver-rm-clear-color.webp",
+    "japaneseSeries": "機動戦士ガンダムシード"
   },
   {
     "id": "mg-1-100-wing-gundam-zero",
@@ -1595,7 +1679,7 @@
     "id": "pokemon-plamo-no-37",
     "name": "Pokemon PLAMO No.37",
     "japaneseName": "ポケプラNo.37 ポケモンプラモコレクション メガバシャーモ",
-    "series": "ポケモン",
+    "series": "Pokémon",
     "sku": "F1-3261-031426-5",
     "price": 800,
     "stock": 0,
@@ -1603,7 +1687,8 @@
       304
     ],
     "imageSource": "https://www.bing.com/images/search?q=Pokemon+PLAMO+No.37+plastic+model+kit+product+image",
-    "image": "assets/products/pokemon-plamo-no-37.webp"
+    "image": "assets/products/pokemon-plamo-no-37.webp",
+    "japaneseSeries": "ポケモン"
   },
   {
     "id": "rg-1-144-msm-07s-z-gok-principality-of-zeon-char-aznable-s-use-mobile-suit",
