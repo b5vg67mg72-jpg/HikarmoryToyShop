@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 from PIL import Image, ImageOps
 
-# Originals stay untouched; only the catalog thumbnails are trimmed and cropped.
+# Originals stay untouched; only the catalog thumbnails are trimmed and centered without cropping.
 root = Path('.')
 count = 0
 for catalog in root.glob('*-products.json'):
@@ -19,7 +19,9 @@ for catalog in root.glob('*-products.json'):
             bounds = mask.getbbox()
             if bounds:
                 image = image.crop(bounds)
-            thumbnail = ImageOps.fit(image, (600, 600), method=Image.Resampling.LANCZOS)
+            fitted = ImageOps.contain(image, (500, 500), method=Image.Resampling.LANCZOS)
+            thumbnail = Image.new('RGB', (600, 600), (247, 245, 244))
+            thumbnail.paste(fitted, ((600 - fitted.width) // 2, (600 - fitted.height) // 2))
             target = Path('assets/thumbnails') / source.relative_to('assets')
             target.parent.mkdir(parents=True, exist_ok=True)
             thumbnail.save(target, 'WEBP', quality=88)
