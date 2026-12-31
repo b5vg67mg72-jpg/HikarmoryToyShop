@@ -54,33 +54,6 @@
     "rotate": 0
   },
   {
-    "source": "assets/products/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp",
-    "target": "assets/flattened/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp",
-    "quad": [
-      [
-        53,
-        151
-      ],
-      [
-        548,
-        150
-      ],
-      [
-        528,
-        446
-      ],
-      [
-        80,
-        447
-      ]
-    ],
-    "size": [
-      900,
-      550
-    ],
-    "rotate": 0
-  },
-  {
     "source": "assets/products/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp",
     "target": "assets/flattened/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp",
     "quad": [
