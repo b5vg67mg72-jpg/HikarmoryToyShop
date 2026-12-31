@@ -1,0 +1,191 @@
+[
+  {
+    "source": "assets/products/1-144-best-mecha-collection-no-9.webp",
+    "target": "assets/flattened/1-144-best-mecha-collection-no-9.webp",
+    "quad": [
+      [
+        132,
+        106
+      ],
+      [
+        347,
+        105
+      ],
+      [
+        477,
+        391
+      ],
+      [
+        184,
+        432
+      ]
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "rotate": 0
+  },
+  {
+    "source": "assets/products/hg-1-144-hekija.webp",
+    "target": "assets/flattened/hg-1-144-hekija.webp",
+    "quad": [
+      [
+        62,
+        172
+      ],
+      [
+        522,
+        116
+      ],
+      [
+        524,
+        485
+      ],
+      [
+        65,
+        438
+      ]
+    ],
+    "size": [
+      900,
+      600
+    ],
+    "rotate": 0
+  },
+  {
+    "source": "assets/products/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp",
+    "target": "assets/flattened/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp",
+    "quad": [
+      [
+        53,
+        151
+      ],
+      [
+        548,
+        150
+      ],
+      [
+        528,
+        446
+      ],
+      [
+        80,
+        447
+      ]
+    ],
+    "size": [
+      900,
+      550
+    ],
+    "rotate": 0
+  },
+  {
+    "source": "assets/products/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp",
+    "target": "assets/flattened/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp",
+    "quad": [
+      [
+        140,
+        141
+      ],
+      [
+        477,
+        140
+      ],
+      [
+        546,
+        299
+      ],
+      [
+        64,
+        300
+      ]
+    ],
+    "size": [
+      900,
+      700
+    ],
+    "rotate": 270
+  },
+  {
+    "source": "assets/products/bandai-syokugan-mobility-joint-gundam-vol-8-04.webp",
+    "target": "assets/flattened/bandai-syokugan-mobility-joint-gundam-vol-8-04.webp",
+    "quad": [
+      [
+        237,
+        147
+      ],
+      [
+        495,
+        219
+      ],
+      [
+        449,
+        366
+      ],
+      [
+        151,
+        276
+      ]
+    ],
+    "size": [
+      900,
+      550
+    ],
+    "rotate": 270
+  },
+  {
+    "source": "assets/products/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp",
+    "target": "assets/flattened/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp",
+    "quad": [
+      [
+        128,
+        144
+      ],
+      [
+        478,
+        139
+      ],
+      [
+        546,
+        424
+      ],
+      [
+        56,
+        422
+      ]
+    ],
+    "size": [
+      900,
+      650
+    ],
+    "rotate": 0
+  },
+  {
+    "source": "assets/products/pokemon-plamo-no-37.webp",
+    "target": "assets/flattened/pokemon-plamo-no-37.webp",
+    "quad": [
+      [
+        56,
+        133
+      ],
+      [
+        529,
+        177
+      ],
+      [
+        510,
+        482
+      ],
+      [
+        80,
+        410
+      ]
+    ],
+    "size": [
+      900,
+      600
+    ],
+    "rotate": 0
+  }
+]

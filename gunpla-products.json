@@ -76,9 +76,9 @@
       388
     ],
     "imageSource": "https://www.bing.com/images/search?q=1%2F144+%E3%83%99%E3%82%B9%E3%83%88%E3%83%A1%E3%82%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3+No.9+%E3%82%B8%E3%82%AA%E3%83%B3%E8%BB%8D%E3%83%A2%E3%83%93%E3%83%AB%E3%82%B9%E3%83%BC%E3%83%84+%E6%94%B9%E8%89%AF%E5%BC%B7%E5%8C%96%E6%96%B0%E5%9E%8B+%E3%82%B0%E3%83%95+plastic+model+kit+product+image",
-    "image": "assets/products/1-144-best-mecha-collection-no-9.webp",
+    "image": "assets/flattened/1-144-best-mecha-collection-no-9.webp",
     "japaneseSeries": "機動戦士ガンダム",
-    "thumbnail": "assets/thumbnails/products/1-144-best-mecha-collection-no-9.webp"
+    "thumbnail": "assets/thumbnails/flattened/1-144-best-mecha-collection-no-9.webp"
   },
   {
     "id": "bandai-syokugan-mobility-joint-gundam-vol-7-06-immortal-justice-gundam",
@@ -633,9 +633,9 @@
       1429
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+HEKIJA+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-hekija.webp",
+    "image": "assets/flattened/hg-1-144-hekija.webp",
     "japaneseSeries": "機動戦士ガンダム鉄血のオルフェンズ",
-    "thumbnail": "assets/thumbnails/products/hg-1-144-hekija.webp"
+    "thumbnail": "assets/thumbnails/flattened/hg-1-144-hekija.webp"
   },
   {
     "id": "hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit",
@@ -650,9 +650,9 @@
       1382
     ],
     "imageSource": "https://www.bing.com/images/search?q=HG+1%2F144+KAMIKI+BURNING+GUNDAM+TEAM+TRY+FIGHTERS%3A+SEKAI+KAMIKI%E2%80%99S+MOBILE+SUIT+plastic+model+kit+product+image",
-    "image": "assets/products/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp",
+    "image": "assets/flattened/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp",
     "japaneseSeries": "ガンダムビルドファイターズ トライ",
-    "thumbnail": "assets/thumbnails/products/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp"
+    "thumbnail": "assets/thumbnails/flattened/hg-1-144-kamiki-burning-gundam-team-try-fighters-sekai-kamiki-s-mobile-suit.webp"
   },
   {
     "id": "hg-1-144-messer-type-m01-gawman-use",
@@ -1323,8 +1323,8 @@
       1500
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+UNICORN+GUNDAM+02+BANSHEE+Ver.Ka+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp",
-    "thumbnail": "assets/thumbnails/products/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp"
+    "image": "assets/flattened/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp",
+    "thumbnail": "assets/thumbnails/flattened/mg-1-100-unicorn-gundam-02-banshee-ver-ka.webp"
   },
   {
     "id": "mg-1-100-xxxg-01w-wing-gundam",
@@ -1511,8 +1511,8 @@
       574
     ],
     "imageSource": "https://www.bing.com/images/search?q=%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4+%E9%A3%9F%E7%8E%A9+%E3%83%A2%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BB%E3%82%B8%E3%83%A7%E3%82%A4%E3%83%B3%E3%83%88%E3%83%BB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0+Vol.8+04.%E3%82%B2%E3%83%AB%E3%82%B0%E3%82%B0%E3%83%A1%E3%83%8A%E3%83%BC%E3%82%B9%EF%BC%88%E4%B8%80%E8%88%AC%E6%A9%9F%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/bandai-syokugan-mobility-joint-gundam-vol-8-04.webp",
-    "thumbnail": "assets/thumbnails/products/bandai-syokugan-mobility-joint-gundam-vol-8-04.webp"
+    "image": "assets/flattened/bandai-syokugan-mobility-joint-gundam-vol-8-04.webp",
+    "thumbnail": "assets/thumbnails/flattened/bandai-syokugan-mobility-joint-gundam-vol-8-04.webp"
   },
   {
     "id": "hg-1-144-gn-009-seraphim-gundam",
@@ -1733,9 +1733,9 @@
       52
     ],
     "imageSource": "https://www.bing.com/images/search?q=MG+1%2F100+GUNDAM+ASTRAY+RED+DRAGON+LOWE+GUNELE%E2%80%99S+USE+MOBILE+SUIT+MBF-P02+plastic+model+kit+product+image",
-    "image": "assets/products/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp",
+    "image": "assets/flattened/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp",
     "japaneseSeries": "機動戦士ガンダムシードデスティニー",
-    "thumbnail": "assets/thumbnails/products/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp"
+    "thumbnail": "assets/thumbnails/flattened/mg-1-100-gundam-astray-red-dragon-lowe-gunele-s-use-mobile-suit-mbf-p02.webp"
   },
   {
     "id": "mg-1-100-mobile-suit-rx-93-amuro-ray-s-customize-mobile-suit-for-new-type-u-c-0093-e-f-s-f-londo-bel",
@@ -1795,9 +1795,9 @@
       304
     ],
     "imageSource": "https://www.bing.com/images/search?q=Pokemon+PLAMO+No.37+plastic+model+kit+product+image",
-    "image": "assets/products/pokemon-plamo-no-37.webp",
+    "image": "assets/flattened/pokemon-plamo-no-37.webp",
     "japaneseSeries": "ポケモン",
-    "thumbnail": "assets/thumbnails/products/pokemon-plamo-no-37.webp"
+    "thumbnail": "assets/thumbnails/flattened/pokemon-plamo-no-37.webp"
   },
   {
     "id": "rg-1-144-msm-07s-z-gok-principality-of-zeon-char-aznable-s-use-mobile-suit",
