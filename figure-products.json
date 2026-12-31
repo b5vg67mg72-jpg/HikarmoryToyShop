@@ -11,7 +11,8 @@
       1373
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88+%E3%82%B4%E3%82%B8%E3%83%A9-1.0+%E9%8E%AE%E5%BA%A7%E7%8D%A3+%E3%82%B4%E3%82%B8%E3%83%A9%EF%BC%882023%EF%BC%89%E3%83%8A%E3%83%A0%E3%82%B3%E9%99%90%E5%AE%9Aver.+%E3%82%B4%E3%82%B8%E3%83%A9+%E9%8A%80%E5%BA%A7%E4%B8%8A%E9%99%B8%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%AB%E3%83%A9%E3%83%BCver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/babpresto.webp"
+    "image": "assets/figures/babpresto.webp",
+    "thumbnail": "assets/thumbnails/figures/babpresto.webp"
   },
   {
     "id": "bandai",
@@ -25,7 +26,8 @@
       1295
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4+%E3%82%B4%E3%82%B8%E3%83%A9%E7%9C%9F%E6%92%83%E5%A4%A7%E5%85%A8+%E6%96%B0%E3%81%9F%E3%81%AA%E3%82%8B%E6%9D%A5%E8%A8%AA%E8%80%85+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%22+official+collectible+figure+product+image",
-    "image": "assets/figures/bandai.webp"
+    "image": "assets/figures/bandai.webp",
+    "thumbnail": "assets/thumbnails/figures/bandai.webp"
   },
   {
     "id": "bandai-sanrio-characters-sofmallow-hello-kitty",
@@ -39,7 +41,8 @@
       571
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANDAI+Sanrio+Characters+SOFMALLOW+Hello+Kitty%22+official+collectible+figure+product+image",
-    "image": "assets/figures/bandai-sanrio-characters-sofmallow-hello-kitty.webp"
+    "image": "assets/figures/bandai-sanrio-characters-sofmallow-hello-kitty.webp",
+    "thumbnail": "assets/thumbnails/figures/bandai-sanrio-characters-sofmallow-hello-kitty.webp"
   },
   {
     "id": "bandai-sanrio-characters-sofmallow-kuromi",
@@ -53,7 +56,8 @@
       567
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANDAI+Sanrio+Characters+SOFMALLOW+Kuromi%22+official+collectible+figure+product+image",
-    "image": "assets/figures/bandai-sanrio-characters-sofmallow-kuromi.webp"
+    "image": "assets/figures/bandai-sanrio-characters-sofmallow-kuromi.webp",
+    "thumbnail": "assets/thumbnails/figures/bandai-sanrio-characters-sofmallow-kuromi.webp"
   },
   {
     "id": "bandai-sanrio-characters-sofmallow-my-melody",
@@ -67,7 +71,8 @@
       570
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANDAI+Sanrio+Characters+SOFMALLOW+My+Melody%22+official+collectible+figure+product+image",
-    "image": "assets/figures/bandai-sanrio-characters-sofmallow-my-melody.webp"
+    "image": "assets/figures/bandai-sanrio-characters-sofmallow-my-melody.webp",
+    "thumbnail": "assets/thumbnails/figures/bandai-sanrio-characters-sofmallow-my-melody.webp"
   },
   {
     "id": "bandai-sanrio-characters-sofmallow-pompompurin",
@@ -81,7 +86,8 @@
       568
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANDAI+Sanrio+Characters+SOFMALLOW+Pompompurin%22+official+collectible+figure+product+image",
-    "image": "assets/figures/bandai-sanrio-characters-sofmallow-pompompurin.webp"
+    "image": "assets/figures/bandai-sanrio-characters-sofmallow-pompompurin.webp",
+    "thumbnail": "assets/thumbnails/figures/bandai-sanrio-characters-sofmallow-pompompurin.webp"
   },
   {
     "id": "banpresto",
@@ -95,7 +101,8 @@
       1346
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88+%E7%94%98%E7%A5%9E%E3%81%95%E3%82%93%E3%81%A1%E3%81%AE%E7%B8%81%E7%B5%90%E3%81%B3+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E3%83%90%E3%83%8B%E3%83%BCVer.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto.webp"
+    "image": "assets/figures/banpresto.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto.webp"
   },
   {
     "id": "banpresto-anniversary-special-project",
@@ -109,7 +116,8 @@
       1366
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88+%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A045%E5%91%A8%E5%B9%B4%C3%97%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E3%82%B7%E3%83%A3%E3%82%A2%E3%82%B6%E3%82%AF%E3%81%90%E3%82%8B%E3%81%BF%EF%BC%88%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AFVer.%EF%BC%89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-anniversary-special-project.webp"
+    "image": "assets/figures/banpresto-anniversary-special-project.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-anniversary-special-project.webp"
   },
   {
     "id": "banpresto-art-vignette-mothra-figure",
@@ -123,7 +131,8 @@
       1502
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ART+VIGNETTE+MOTHRA+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-art-vignette-mothra-figure.webp"
+    "image": "assets/figures/banpresto-art-vignette-mothra-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-art-vignette-mothra-figure.webp"
   },
   {
     "id": "banpresto-boruto-naruto-next-generations-uzumaki-boruto",
@@ -137,7 +146,8 @@
       723
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+BORUTO%EF%BC%9ANARUTO+NEXT+GENERATIONS+UZUMAKI+BORUTO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-boruto-naruto-next-generations-uzumaki-boruto.webp"
+    "image": "assets/figures/banpresto-boruto-naruto-next-generations-uzumaki-boruto.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-boruto-naruto-next-generations-uzumaki-boruto.webp"
   },
   {
     "id": "banpresto-chainsaw-man-chain-spirits-vol-3-makima-figure",
@@ -151,7 +161,8 @@
       281
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+CHAINSAW+MAN+CHAIN+SPIRITS+vol.3+Makima+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-chainsaw-man-chain-spirits-vol-3-makima-figure.webp"
+    "image": "assets/figures/banpresto-chainsaw-man-chain-spirits-vol-3-makima-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-chainsaw-man-chain-spirits-vol-3-makima-figure.webp"
   },
   {
     "id": "banpresto-code-geass-lelouch-of-the-rebellion-r2-kallen-kozuki-in-wonderland-7-dx-figure-volume-1",
@@ -165,7 +176,8 @@
       258
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Banpresto+Code+Geass%3A+Lelouch+of+The+Rebellion+R2+Kallen+Kozuki+in+Wonderland+7+DX+Figure+Volume+%231%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-code-geass-lelouch-of-the-rebellion-r2-kallen-kozuki-in-wonderland-7-dx-figure-volume-1.webp"
+    "image": "assets/figures/banpresto-code-geass-lelouch-of-the-rebellion-r2-kallen-kozuki-in-wonderland-7-dx-figure-volume-1.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-code-geass-lelouch-of-the-rebellion-r2-kallen-kozuki-in-wonderland-7-dx-figure-volume-1.webp"
   },
   {
     "id": "banpresto-crayon-shin-chan-sofvimates",
@@ -179,7 +191,8 @@
       278
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Crayon+Shin-chan+SOFVIMATES%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-crayon-shin-chan-sofvimates.webp"
+    "image": "assets/figures/banpresto-crayon-shin-chan-sofvimates.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-crayon-shin-chan-sofvimates.webp"
   },
   {
     "id": "banpresto-demon-slayer-kamado-nezuko-figure",
@@ -193,7 +206,8 @@
       119
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+KAMADO+NEZUKO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-kamado-nezuko-figure.webp"
+    "image": "assets/figures/banpresto-demon-slayer-kamado-nezuko-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-kamado-nezuko-figure.webp"
   },
   {
     "id": "banpresto-demon-slayer-muzan-kibutsuji-figure",
@@ -207,7 +221,8 @@
       120
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+Muzan+Kibutsuji+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-muzan-kibutsuji-figure.webp"
+    "image": "assets/figures/banpresto-demon-slayer-muzan-kibutsuji-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-muzan-kibutsuji-figure.webp"
   },
   {
     "id": "banpresto-demon-slayer-nezuko-kamado-figure",
@@ -221,7 +236,8 @@
       70
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+NEZUKO+KAMADO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-nezuko-kamado-figure.webp"
+    "image": "assets/figures/banpresto-demon-slayer-nezuko-kamado-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-nezuko-kamado-figure.webp"
   },
   {
     "id": "banpresto-demon-slayer-q-posket-akaza",
@@ -235,7 +251,8 @@
       121
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+Q+posket+AKAZA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-q-posket-akaza.webp"
+    "image": "assets/figures/banpresto-demon-slayer-q-posket-akaza.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-q-posket-akaza.webp"
   },
   {
     "id": "banpresto-demon-slayer-q-posket-inosuke-hashibira",
@@ -249,7 +266,8 @@
       122
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+Q+posket+INOSUKE+HASHIBIRA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-q-posket-inosuke-hashibira.webp"
+    "image": "assets/figures/banpresto-demon-slayer-q-posket-inosuke-hashibira.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-q-posket-inosuke-hashibira.webp"
   },
   {
     "id": "banpresto-dragon-ball-z-grandista-son-goku",
@@ -263,7 +281,8 @@
       610
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+Z+Grandista+SON+GOKU%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-z-grandista-son-goku.webp"
+    "image": "assets/figures/banpresto-dragon-ball-z-grandista-son-goku.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-z-grandista-son-goku.webp"
   },
   {
     "id": "banpresto-dragon-ball-z-match-makers-janemba",
@@ -277,7 +296,8 @@
       611
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+Z+MATCH+MAKERS+JANEMBA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-janemba.webp"
+    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-janemba.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-z-match-makers-janemba.webp"
   },
   {
     "id": "banpresto-dragon-ball-z-match-makers-son-goku-vs-uub",
@@ -291,7 +311,8 @@
       443
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+Z+MATCH+MAKERS+SON+GOKU%EF%BC%88VS+UUB%EF%BC%89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-son-goku-vs-uub.webp"
+    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-son-goku-vs-uub.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-z-match-makers-son-goku-vs-uub.webp"
   },
   {
     "id": "banpresto-dragon-ball-z-match-makers-super-saiyan-son-gohan-vs-dabura-figure",
@@ -305,7 +326,8 @@
       727
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+Z+MATCH+MAKERS+SUPER+SAIYAN+SON+GOHAN%EF%BC%88VS+Dabura%EF%BC%89Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-super-saiyan-son-gohan-vs-dabura-figure.webp"
+    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-super-saiyan-son-gohan-vs-dabura-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-z-match-makers-super-saiyan-son-gohan-vs-dabura-figure.webp"
   },
   {
     "id": "banpresto-dragon-ball-z-match-makers-ultimate-gohan-vs-majin-buu",
@@ -319,7 +341,8 @@
       444
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+Z+MATCH+MAKERS+ULTIMATE+GOHAN%EF%BC%88VS+MAJIN+BUU%EF%BC%89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-ultimate-gohan-vs-majin-buu.webp"
+    "image": "assets/figures/banpresto-dragon-ball-z-match-makers-ultimate-gohan-vs-majin-buu.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-z-match-makers-ultimate-gohan-vs-majin-buu.webp"
   },
   {
     "id": "banpresto-dragon-ball-z-solid-edge-works-the-cooler-figure",
@@ -333,7 +356,8 @@
       442
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+Z+SOLID+EDGE+WORKS+THE+%E5%87%BA%E9%99%A3+Cooler+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-z-solid-edge-works-the-cooler-figure.webp"
+    "image": "assets/figures/banpresto-dragon-ball-z-solid-edge-works-the-cooler-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-z-solid-edge-works-the-cooler-figure.webp"
   },
   {
     "id": "banpresto-dxf-my-hero-academia-izuku-midoriya-figure",
@@ -347,7 +371,8 @@
       1261
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DXF+MY+HERO+ACADEMIA+IZUKU+MIDORIYA+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dxf-my-hero-academia-izuku-midoriya-figure.webp"
+    "image": "assets/figures/banpresto-dxf-my-hero-academia-izuku-midoriya-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dxf-my-hero-academia-izuku-midoriya-figure.webp"
   },
   {
     "id": "banpresto-figure-colosseum-sabo",
@@ -361,7 +386,8 @@
       508
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+FIGURE+COLOSSEUM+SABO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-figure-colosseum-sabo.webp"
+    "image": "assets/figures/banpresto-figure-colosseum-sabo.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-figure-colosseum-sabo.webp"
   },
   {
     "id": "banpresto-fist-of-the-north-star-grandista-kenshiro",
@@ -375,7 +401,8 @@
       1330
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+FIST+OF+THE+NORTH+STAR+Grandista+KENSHIRO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-fist-of-the-north-star-grandista-kenshiro.webp"
+    "image": "assets/figures/banpresto-fist-of-the-north-star-grandista-kenshiro.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-fist-of-the-north-star-grandista-kenshiro.webp"
   },
   {
     "id": "banpresto-fist-of-the-north-star-grandista-rei",
@@ -389,7 +416,8 @@
       1318
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+FIST+OF+THE+NORTH+STAR+Grandista+REI%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-fist-of-the-north-star-grandista-rei.webp"
+    "image": "assets/figures/banpresto-fist-of-the-north-star-grandista-rei.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-fist-of-the-north-star-grandista-rei.webp"
   },
   {
     "id": "banpresto-fluffy-puffy-bond-forger-figure",
@@ -403,7 +431,8 @@
       621
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Fluffy+Puffy+BOND+FORGER+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-fluffy-puffy-bond-forger-figure.webp"
+    "image": "assets/figures/banpresto-fluffy-puffy-bond-forger-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-fluffy-puffy-bond-forger-figure.webp"
   },
   {
     "id": "banpresto-fluffy-puffy-chopper-figure",
@@ -417,7 +446,8 @@
       503
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Fluffy+Puffy+CHOPPER+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-fluffy-puffy-chopper-figure.webp"
+    "image": "assets/figures/banpresto-fluffy-puffy-chopper-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-fluffy-puffy-chopper-figure.webp"
   },
   {
     "id": "banpresto-frieren-beyond-journey-s-frieren",
@@ -431,7 +461,8 @@
       1258
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Frieren%3A+Beyond+Journey%E2%80%99s+Frieren%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-frieren-beyond-journey-s-frieren.webp"
+    "image": "assets/figures/banpresto-frieren-beyond-journey-s-frieren.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-frieren-beyond-journey-s-frieren.webp"
   },
   {
     "id": "banpresto-godzilla-kong",
@@ -447,7 +478,8 @@
       1654
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+GODZILLA+KONG%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-godzilla-kong.webp"
+    "image": "assets/figures/banpresto-godzilla-kong.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-godzilla-kong.webp"
   },
   {
     "id": "banpresto-godzilla-1-0-art-vignette-godzilla-2023-figure",
@@ -462,7 +494,8 @@
       1501
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Godzilla-1.0+ART+VIGNETTE+Godzilla+2023+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-godzilla-1-0-art-vignette-godzilla-2023-figure.webp"
+    "image": "assets/figures/banpresto-godzilla-1-0-art-vignette-godzilla-2023-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-godzilla-1-0-art-vignette-godzilla-2023-figure.webp"
   },
   {
     "id": "banpresto-grandista-okkotsu-yuta-figure",
@@ -476,7 +509,8 @@
       1675
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Grandista+OKKOTSU+YUTA+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-grandista-okkotsu-yuta-figure.webp"
+    "image": "assets/figures/banpresto-grandista-okkotsu-yuta-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-grandista-okkotsu-yuta-figure.webp"
   },
   {
     "id": "banpresto-gundam-miku-anniversary-special-project-collaboration-figure",
@@ -490,7 +524,8 @@
       1256
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Gundam+%C3%97+MIKU+Anniversary+Special+project+Collaboration+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-gundam-miku-anniversary-special-project-collaboration-figure.webp"
+    "image": "assets/figures/banpresto-gundam-miku-anniversary-special-project-collaboration-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-gundam-miku-anniversary-special-project-collaboration-figure.webp"
   },
   {
     "id": "banpresto-hololive-relax-time-figure",
@@ -504,7 +539,8 @@
       1351
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+hololive+Relax+time+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-hololive-relax-time-figure.webp"
+    "image": "assets/figures/banpresto-hololive-relax-time-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-hololive-relax-time-figure.webp"
   },
   {
     "id": "banpresto-hololive-relax-time-takane-lui-figure",
@@ -518,7 +554,8 @@
       803
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+hololive+Relax+time+Takane+Lui+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-hololive-relax-time-takane-lui-figure.webp"
+    "image": "assets/figures/banpresto-hololive-relax-time-takane-lui-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-hololive-relax-time-takane-lui-figure.webp"
   },
   {
     "id": "banpresto-hunter-hunter",
@@ -532,7 +569,8 @@
       1352
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+HUNTER%C3%97HUNTER%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-hunter-hunter.webp"
+    "image": "assets/figures/banpresto-hunter-hunter.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-hunter-hunter.webp"
   },
   {
     "id": "banpresto-jellyfish-can-t-swim-in-the-night-yamanouchi-kano",
@@ -546,7 +584,8 @@
       1669
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jellyfish+Can%27t+Swim+in+the+Night%EF%BC%9AYamanouchi+Kano%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jellyfish-can-t-swim-in-the-night-yamanouchi-kano.webp"
+    "image": "assets/figures/banpresto-jellyfish-can-t-swim-in-the-night-yamanouchi-kano.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jellyfish-can-t-swim-in-the-night-yamanouchi-kano.webp"
   },
   {
     "id": "banpresto-jojo-s-bizarre-adventure",
@@ -561,7 +600,8 @@
       1423
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+JOJO%E2%80%99s+Bizarre+Adventure%EF%BC%9A%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure.webp"
+    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jojo-s-bizarre-adventure.webp"
   },
   {
     "id": "banpresto-jojo-s-bizarre-adventure-steel-ball-run-gyro-zeppeli-figure",
@@ -575,7 +615,8 @@
       1655
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+JOJO%E2%80%99s+Bizarre+Adventure%EF%BC%9ASTEEL+BALL+RUN+Gyro+Zeppeli+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-steel-ball-run-gyro-zeppeli-figure.webp"
+    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-steel-ball-run-gyro-zeppeli-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jojo-s-bizarre-adventure-steel-ball-run-gyro-zeppeli-figure.webp"
   },
   {
     "id": "banpresto-jojo-s-bizarre-adventure-steel-ball-run-johnny-joestar-figure",
@@ -589,7 +630,8 @@
       940
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+JOJO%E2%80%99s+Bizarre+Adventure%EF%BC%9ASTEEL+BALL+RUN+Johnny+Joestar+figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-steel-ball-run-johnny-joestar-figure.webp"
+    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-steel-ball-run-johnny-joestar-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jojo-s-bizarre-adventure-steel-ball-run-johnny-joestar-figure.webp"
   },
   {
     "id": "banpresto-jojo-s-bizarre-adventure-stone-ocean-enrico-p-figure",
@@ -603,7 +645,8 @@
       1702
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+JOJO%E2%80%99s+Bizarre+Adventure%EF%BC%9AStone+Ocean+Enrico.P+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-stone-ocean-enrico-p-figure.webp"
+    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-stone-ocean-enrico-p-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jojo-s-bizarre-adventure-stone-ocean-enrico-p-figure.webp"
   },
   {
     "id": "banpresto-jojo-s-bizarre-adventure-yoshikage-kira-figure",
@@ -617,7 +660,8 @@
       1365
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+JOJO%E2%80%99s+Bizarre+Adventure%EF%BC%9AYoshikage+Kira+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-yoshikage-kira-figure.webp"
+    "image": "assets/figures/banpresto-jojo-s-bizarre-adventure-yoshikage-kira-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jojo-s-bizarre-adventure-yoshikage-kira-figure.webp"
   },
   {
     "id": "banpresto-jujutsu-kaisen-king-of-artist-the-megumi-fushiguro-figure",
@@ -631,7 +675,8 @@
       496
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jujutsu+Kaisen+KING+OF+ARTIST+THE+Megumi+Fushiguro+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jujutsu-kaisen-king-of-artist-the-megumi-fushiguro-figure.webp"
+    "image": "assets/figures/banpresto-jujutsu-kaisen-king-of-artist-the-megumi-fushiguro-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jujutsu-kaisen-king-of-artist-the-megumi-fushiguro-figure.webp"
   },
   {
     "id": "banpresto-jujutsu-kaisen-king-of-artist-the-yuji-itadori",
@@ -645,7 +690,8 @@
       445
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jujutsu+Kaisen+KING+OF+ARTIST+THE+YUJI+ITADORI%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jujutsu-kaisen-king-of-artist-the-yuji-itadori.webp"
+    "image": "assets/figures/banpresto-jujutsu-kaisen-king-of-artist-the-yuji-itadori.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jujutsu-kaisen-king-of-artist-the-yuji-itadori.webp"
   },
   {
     "id": "banpresto-jujutsu-kaisen-maxmatic-satoru-gojo",
@@ -659,7 +705,8 @@
       284
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jujutsu+Kaisen+MAXMATIC+SATORU+GOJO+%E2%85%A1%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jujutsu-kaisen-maxmatic-satoru-gojo.webp"
+    "image": "assets/figures/banpresto-jujutsu-kaisen-maxmatic-satoru-gojo.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jujutsu-kaisen-maxmatic-satoru-gojo.webp"
   },
   {
     "id": "banpresto-jujutsu-kaisen-maxmatic-yuji-itadori",
@@ -673,7 +720,8 @@
       725
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jujutsu+Kaisen+MAXMATIC+YUJI+ITADORI%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jujutsu-kaisen-maxmatic-yuji-itadori.webp"
+    "image": "assets/figures/banpresto-jujutsu-kaisen-maxmatic-yuji-itadori.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jujutsu-kaisen-maxmatic-yuji-itadori.webp"
   },
   {
     "id": "banpresto-jujutsu-kaisen-nobara-kugisaki-figure",
@@ -687,7 +735,8 @@
       440
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jujutsu+Kaisen+Nobara+Kugisaki+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jujutsu-kaisen-nobara-kugisaki-figure.webp"
+    "image": "assets/figures/banpresto-jujutsu-kaisen-nobara-kugisaki-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jujutsu-kaisen-nobara-kugisaki-figure.webp"
   },
   {
     "id": "banpresto-jujutsu-kaisen-yuji-itadori-figure",
@@ -701,7 +750,8 @@
       403
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jujutsu+Kaisen+YUJI+ITADORI+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jujutsu-kaisen-yuji-itadori-figure.webp"
+    "image": "assets/figures/banpresto-jujutsu-kaisen-yuji-itadori-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jujutsu-kaisen-yuji-itadori-figure.webp"
   },
   {
     "id": "banpresto-lovelive-sunshine-exq-figure-kanan-matsuura",
@@ -715,7 +765,8 @@
       127
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+LOVELIVE%EF%BC%81SUNSHINE%E2%80%BC+EXQ+FIGURE+KANAN+MATSUURA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-lovelive-sunshine-exq-figure-kanan-matsuura.webp"
+    "image": "assets/figures/banpresto-lovelive-sunshine-exq-figure-kanan-matsuura.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-lovelive-sunshine-exq-figure-kanan-matsuura.webp"
   },
   {
     "id": "banpresto-mobile-suit-gundam-the-witch-from-mercury-miorine-rembran-figure-season2-ending-ver",
@@ -729,7 +780,8 @@
       134
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0+%E6%B0%B4%E6%98%9F%E3%81%AE%E9%AD%94%E5%A5%B3+%E3%83%9F%E3%82%AA%E3%83%AA%E3%83%8D%E3%83%BB%E3%83%AC%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+Season2+%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0+ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-mobile-suit-gundam-the-witch-from-mercury-miorine-rembran-figure-season2-ending-ver.webp"
+    "image": "assets/figures/banpresto-mobile-suit-gundam-the-witch-from-mercury-miorine-rembran-figure-season2-ending-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-mobile-suit-gundam-the-witch-from-mercury-miorine-rembran-figure-season2-ending-ver.webp"
   },
   {
     "id": "banpresto-mobile-suit-gundam-the-witch-from-mercury-suletta-mercury-figure",
@@ -743,7 +795,8 @@
       152
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Mobile+Suit+Gundam+THE+WITCH+FROM+MERCURY+SULETTA+MERCURY+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-mobile-suit-gundam-the-witch-from-mercury-suletta-mercury-figure.webp"
+    "image": "assets/figures/banpresto-mobile-suit-gundam-the-witch-from-mercury-suletta-mercury-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-mobile-suit-gundam-the-witch-from-mercury-suletta-mercury-figure.webp"
   },
   {
     "id": "banpresto-mobile-suit-gundam-the-witch-from-suletta-mercury-figure-season2-ending-ver",
@@ -757,7 +810,8 @@
       174
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0+%E6%B0%B4%E6%98%9F%E3%81%AE%E9%AD%94%E5%A5%B3+%E3%82%B9%E3%83%AC%E3%83%83%E3%82%BF%E3%83%BB%E3%83%9E%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%BC+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+Season2+%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0+ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-mobile-suit-gundam-the-witch-from-suletta-mercury-figure-season2-ending-ver.webp"
+    "image": "assets/figures/banpresto-mobile-suit-gundam-the-witch-from-suletta-mercury-figure-season2-ending-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-mobile-suit-gundam-the-witch-from-suletta-mercury-figure-season2-ending-ver.webp"
   },
   {
     "id": "banpresto-mobile-suit-gundam-char-s-counterattack-quess-paraya-figure",
@@ -771,7 +825,8 @@
       257
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Banpresto+Mobile+Suit+Gundam%3A+Char%27s+Counterattack+Quess+Paraya+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-mobile-suit-gundam-char-s-counterattack-quess-paraya-figure.webp"
+    "image": "assets/figures/banpresto-mobile-suit-gundam-char-s-counterattack-quess-paraya-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-mobile-suit-gundam-char-s-counterattack-quess-paraya-figure.webp"
   },
   {
     "id": "banpresto-my-hero-academia-the-amazing-heroes-plus-vol-3",
@@ -785,7 +840,8 @@
       1262
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+MY+HERO+ACADEMIA+THE+AMAZING+HEROES+PLUS+Vol.3%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-my-hero-academia-the-amazing-heroes-plus-vol-3.webp"
+    "image": "assets/figures/banpresto-my-hero-academia-the-amazing-heroes-plus-vol-3.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-my-hero-academia-the-amazing-heroes-plus-vol-3.webp"
   },
   {
     "id": "banpresto-my-hero-academia-the-amazing-heroes-vol-31-nejire-hado",
@@ -799,7 +855,8 @@
       1302
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+MY+HERO+ACADEMIA+THE+AMAZING+HEROES+vol.31+NEJIRE+HADO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-my-hero-academia-the-amazing-heroes-vol-31-nejire-hado.webp"
+    "image": "assets/figures/banpresto-my-hero-academia-the-amazing-heroes-vol-31-nejire-hado.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-my-hero-academia-the-amazing-heroes-vol-31-nejire-hado.webp"
   },
   {
     "id": "banpresto-my-hero-academia-the-movie-you-re-next-giulio-gandini",
@@ -813,7 +870,8 @@
       622
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+MY+HERO+ACADEMIA+THE+MOVIE+YOU%E2%80%99RE+NEXT+GIULIO+GANDINI%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-my-hero-academia-the-movie-you-re-next-giulio-gandini.webp"
+    "image": "assets/figures/banpresto-my-hero-academia-the-movie-you-re-next-giulio-gandini.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-my-hero-academia-the-movie-you-re-next-giulio-gandini.webp"
   },
   {
     "id": "banpresto-naruto-vibration-stars-yakushi-kabuto",
@@ -827,7 +885,8 @@
       1307
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+NARUTO+VIBRATION+STARS+YAKUSHI+KABUTO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-naruto-vibration-stars-yakushi-kabuto.webp"
+    "image": "assets/figures/banpresto-naruto-vibration-stars-yakushi-kabuto.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-naruto-vibration-stars-yakushi-kabuto.webp"
   },
   {
     "id": "banpresto-one-piece-film-red-dxf-the-grandline-series-koby-figure",
@@ -841,7 +900,8 @@
       402
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ONE+PIECE+FILM+RED+DXF+THE+GRANDLINE+SERIES+KOBY+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-film-red-dxf-the-grandline-series-koby-figure.webp"
+    "image": "assets/figures/banpresto-one-piece-film-red-dxf-the-grandline-series-koby-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-film-red-dxf-the-grandline-series-koby-figure.webp"
   },
   {
     "id": "banpresto-one-piece-maximatic-special-monkey-d-luffy-a",
@@ -855,7 +915,8 @@
       1364
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+One+Piece+MAXIMATIC+SPECIAL+Monkey.D.Luffy%EF%BC%88A%EF%BC%89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-maximatic-special-monkey-d-luffy-a.webp"
+    "image": "assets/figures/banpresto-one-piece-maximatic-special-monkey-d-luffy-a.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-maximatic-special-monkey-d-luffy-a.webp"
   },
   {
     "id": "banpresto-one-piece-senkouzekkei-roronoa-zoro-figure",
@@ -869,7 +930,8 @@
       504
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ONE+PIECE+SENKOUZEKKEI+RORONOA+ZORO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-senkouzekkei-roronoa-zoro-figure.webp"
+    "image": "assets/figures/banpresto-one-piece-senkouzekkei-roronoa-zoro-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-senkouzekkei-roronoa-zoro-figure.webp"
   },
   {
     "id": "banpresto-one-piece-the-benn-beckman",
@@ -883,7 +945,8 @@
       617
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ONE+PIECE+THE+%E5%87%BA%E8%88%AA+BENN.+BECKMAN%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-the-benn-beckman.webp"
+    "image": "assets/figures/banpresto-one-piece-the-benn-beckman.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-the-benn-beckman.webp"
   },
   {
     "id": "banpresto-one-piece-the-monkey-d-luffy-ver-egghead",
@@ -898,7 +961,8 @@
       401
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ONE+PIECE+THE+%E5%87%BA%E8%88%AA+MONKEY.+D.+LUFFY+ver.+EGGHEAD%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-the-monkey-d-luffy-ver-egghead.webp"
+    "image": "assets/figures/banpresto-one-piece-the-monkey-d-luffy-ver-egghead.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-the-monkey-d-luffy-ver-egghead.webp"
   },
   {
     "id": "banpresto-one-piece-treasure-cruise-world-journey-vol-3-dracule-mihawk",
@@ -912,7 +976,8 @@
       618
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ONE+PIECE+TREASURE+CRUISE+WORLD+JOURNEY+vol.3+DRACULE.+MIHAWK%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-treasure-cruise-world-journey-vol-3-dracule-mihawk.webp"
+    "image": "assets/figures/banpresto-one-piece-treasure-cruise-world-journey-vol-3-dracule-mihawk.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-treasure-cruise-world-journey-vol-3-dracule-mihawk.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-akane-kurokawa-figure-tokyo-blade-sayahime-ver",
@@ -926,7 +991,8 @@
       501
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88+%E6%8E%A8%E3%81%97%E3%81%AE%E5%AD%90+%E9%BB%92%E5%B7%9D%E3%81%82%E3%81%8B%E3%81%AD+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E8%88%9E%E5%8F%B0%E3%80%8C%E6%9D%B1%E4%BA%AC%E3%83%96%E3%83%AC%E3%82%A4%E3%83%89%E3%80%8D%E9%9E%98%E5%A7%AB%E5%BD%B9+ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-akane-kurokawa-figure-tokyo-blade-sayahime-ver.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-akane-kurokawa-figure-tokyo-blade-sayahime-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-akane-kurokawa-figure-tokyo-blade-sayahime-ver.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-aqua-hoshino-figure",
@@ -940,7 +1006,8 @@
       341
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+Aqua+Hoshino+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-aqua-hoshino-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-aqua-hoshino-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-aqua-hoshino-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-break-time-collection-aqua-hoshino-figure",
@@ -954,7 +1021,8 @@
       351
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+Break+time+collection+Aqua+Hoshino+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-break-time-collection-aqua-hoshino-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-break-time-collection-aqua-hoshino-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-break-time-collection-aqua-hoshino-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-kana-arima-figure",
@@ -968,7 +1036,8 @@
       177
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+Kana+Arima+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-kana-arima-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-kana-arima-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-kana-arima-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-kana-arima-figure-tokyo-blade-tsurugi-ver",
@@ -982,7 +1051,8 @@
       659
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88+%E6%8E%A8%E3%81%97%E3%81%AE%E5%AD%90+%E6%9C%89%E9%A6%AC%E3%81%8B%E3%81%AA+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E8%88%9E%E5%8F%B0%E3%80%8C%E6%9D%B1%E4%BA%AC%E3%83%96%E3%83%AC%E3%82%A4%E3%83%89%E3%80%8D%E3%83%84%E3%83%AB%E3%82%AE%E5%BD%B9ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-kana-arima-figure-tokyo-blade-tsurugi-ver.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-kana-arima-figure-tokyo-blade-tsurugi-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-kana-arima-figure-tokyo-blade-tsurugi-ver.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-mem-cho-figure",
@@ -999,7 +1069,8 @@
       1399
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+MEM-Cho+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-mem-cho-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-mem-cho-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-mem-cho-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-ruby-hoshino-figure",
@@ -1013,7 +1084,8 @@
       342
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+Ruby+Hoshino+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-ruby-hoshino-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-ruby-hoshino-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-ruby-hoshino-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-ruby-hoshino-wedding-dress-figure",
@@ -1027,7 +1099,8 @@
       1408
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+Ruby+HOSHINO+Wedding+dress+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-ruby-hoshino-wedding-dress-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-ruby-hoshino-wedding-dress-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-ruby-hoshino-wedding-dress-figure.webp"
   },
   {
     "id": "banpresto-overlord-glitter-glamours-albedo-wedding-ver",
@@ -1041,7 +1114,8 @@
       173
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%89+GLITTER%EF%BC%86GLAMOURS+%E3%82%A2%E3%83%AB%E3%83%99%E3%83%89+%E3%82%A6%E3%82%A7%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-overlord-glitter-glamours-albedo-wedding-ver.webp"
+    "image": "assets/figures/banpresto-overlord-glitter-glamours-albedo-wedding-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-overlord-glitter-glamours-albedo-wedding-ver.webp"
   },
   {
     "id": "banpresto-ranma1-2-glitter-glamours-shampoo",
@@ -1055,7 +1129,8 @@
       722
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+RANMA1%2F2+GLITTER%26GLAMOURS+SHAMPOO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-ranma1-2-glitter-glamours-shampoo.webp"
+    "image": "assets/figures/banpresto-ranma1-2-glitter-glamours-shampoo.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-ranma1-2-glitter-glamours-shampoo.webp"
   },
   {
     "id": "banpresto-ranma1-2-ryoga-hibiki-figure",
@@ -1069,7 +1144,8 @@
       846
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+RANMA1%2F2+RYOGA+HIBIKI+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-ranma1-2-ryoga-hibiki-figure.webp"
+    "image": "assets/figures/banpresto-ranma1-2-ryoga-hibiki-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-ranma1-2-ryoga-hibiki-figure.webp"
   },
   {
     "id": "banpresto-sakamoto-days-vibratio-stars-nagumo-figure",
@@ -1084,7 +1160,8 @@
       1671
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKAMOTO+DAYS+VIBRATIO+STARS+NAGUMO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakamoto-days-vibratio-stars-nagumo-figure.webp"
+    "image": "assets/figures/banpresto-sakamoto-days-vibratio-stars-nagumo-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakamoto-days-vibratio-stars-nagumo-figure.webp"
   },
   {
     "id": "banpresto-sakamoto-days-vibration-stars-akira-akao-figure",
@@ -1099,7 +1176,8 @@
       838
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKAMOTO+DAYS+VIBRATION+STARS+AKIRA+AKAO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-akira-akao-figure.webp"
+    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-akira-akao-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakamoto-days-vibration-stars-akira-akao-figure.webp"
   },
   {
     "id": "banpresto-sakamoto-days-vibration-stars-gaku",
@@ -1113,7 +1191,8 @@
       720
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKAMOTO+DAYS+VIBRATION+STARS+GAKU%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-gaku.webp"
+    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-gaku.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakamoto-days-vibration-stars-gaku.webp"
   },
   {
     "id": "banpresto-sakamoto-days-vibration-stars-nao-toramaru-figure",
@@ -1127,7 +1206,8 @@
       512
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKAMOTO+DAYS+VIBRATION+STARS+NAO+TORAMARU+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-nao-toramaru-figure.webp"
+    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-nao-toramaru-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakamoto-days-vibration-stars-nao-toramaru-figure.webp"
   },
   {
     "id": "banpresto-sakamoto-days-vibration-stars-natsuki-seba",
@@ -1142,7 +1222,8 @@
       502
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKAMOTO+DAYS+VIBRATION+STARS+NATSUKI+SEBA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-natsuki-seba.webp"
+    "image": "assets/figures/banpresto-sakamoto-days-vibration-stars-natsuki-seba.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakamoto-days-vibration-stars-natsuki-seba.webp"
   },
   {
     "id": "banpresto-sakura-miku-figure",
@@ -1156,7 +1237,8 @@
       1029
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKURA+MIKU+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakura-miku-figure.webp"
+    "image": "assets/figures/banpresto-sakura-miku-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakura-miku-figure.webp"
   },
   {
     "id": "banpresto-sanrio-characters-cosplay-figure-collection-my-melody",
@@ -1170,7 +1252,8 @@
       951
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Sanrio+Characters+Cosplay+Figure+Collection+MY+MELODY%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sanrio-characters-cosplay-figure-collection-my-melody.webp"
+    "image": "assets/figures/banpresto-sanrio-characters-cosplay-figure-collection-my-melody.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sanrio-characters-cosplay-figure-collection-my-melody.webp"
   },
   {
     "id": "banpresto-sanrio-characters-sofvimates",
@@ -1184,7 +1267,8 @@
       954
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Sanrio+Characters+SOFVIMATES%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sanrio-characters-sofvimates.webp"
+    "image": "assets/figures/banpresto-sanrio-characters-sofvimates.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sanrio-characters-sofvimates.webp"
   },
   {
     "id": "banpresto-sanrio-characters-sofvimates-kitty",
@@ -1198,7 +1282,8 @@
       1321
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Sanrio+Characters+SOFVIMATES+Kitty%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sanrio-characters-sofvimates-kitty.webp"
+    "image": "assets/figures/banpresto-sanrio-characters-sofvimates-kitty.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sanrio-characters-sofvimates-kitty.webp"
   },
   {
     "id": "banpresto-sanrio-characters-sofvimates-my-melody",
@@ -1212,7 +1297,8 @@
       1354
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Sanrio+Characters+SOFVIMATES+MY+MELODY%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sanrio-characters-sofvimates-my-melody.webp"
+    "image": "assets/figures/banpresto-sanrio-characters-sofvimates-my-melody.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sanrio-characters-sofvimates-my-melody.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-guy-elmesia-figure",
@@ -1226,7 +1312,8 @@
       1030
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+Guy+Elmesia+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-elmesia-figure.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-elmesia-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-elmesia-figure.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-guy-espresto-threefold-union-rimuru-tempest-figure",
@@ -1240,7 +1327,8 @@
       1397
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+Guy%3A+ESPRESTO+Threefold+union+Rimuru+Tempest+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-espresto-threefold-union-rimuru-tempest-figure.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-espresto-threefold-union-rimuru-tempest-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-espresto-threefold-union-rimuru-tempest-figure.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-guy-momiji-figure",
@@ -1254,7 +1342,8 @@
       1347
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22banpresto+That+Time+I+Got+Reincarnated+as+a+Slime+Guy%3A+Momiji+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-momiji-figure.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-momiji-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-momiji-figure.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-kleiman-figure",
@@ -1268,7 +1357,8 @@
       938
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+Kleiman+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-kleiman-figure.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-kleiman-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-kleiman-figure.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-movie-tears-of-the-azure-sea-glitter-glamours-yura",
@@ -1282,7 +1372,8 @@
       930
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+Movie%3A+Tears+of+the+Azure+Sea+GLITTER%EF%BC%86GLAMOURS+YURA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-movie-tears-of-the-azure-sea-glitter-glamours-yura.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-movie-tears-of-the-azure-sea-glitter-glamours-yura.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-movie-tears-of-the-azure-sea-glitter-glamours-yura.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest",
@@ -1296,7 +1387,8 @@
       932
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+Rimuru+Tempest%E2%85%A1%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-figure-special-color-ver",
@@ -1310,7 +1402,8 @@
       949
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88+%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%82%89%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%A0%E3%81%A0%E3%81%A3%E3%81%9F%E4%BB%B6+ESPRESTO+Clear+materials+%E9%AD%94%E7%8E%8B%E3%83%AA%E3%83%A0%E3%83%AB%3D%E3%83%86%E3%83%B3%E3%83%9A%E3%82%B9%E3%83%88+Special+color+ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-figure-special-color-ver.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-figure-special-color-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-figure-special-color-ver.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-hiiro-figure",
@@ -1324,7 +1417,8 @@
       1672
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime%EF%BC%9AHiiro+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-hiiro-figure.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-hiiro-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-hiiro-figure.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-otherworlder-figure-vol-18",
@@ -1338,7 +1432,8 @@
       1674
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime%EF%BC%9AOtherworlder+Figure+vol.18%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-otherworlder-figure-vol-18.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-otherworlder-figure-vol-18.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-otherworlder-figure-vol-18.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-shion-figure",
@@ -1352,7 +1447,8 @@
       1673
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime%EF%BC%9AShion+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-shion-figure.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-shion-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-shion-figure.webp"
   },
   {
     "id": "banpresto-the-apothecary-diaries-maomao-moon-fairy-figure",
@@ -1366,7 +1462,8 @@
       1662
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+The+Apothecary+Diaries%EF%BC%9AMaomao+Moon+Fairy+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-the-apothecary-diaries-maomao-moon-fairy-figure.webp"
+    "image": "assets/figures/banpresto-the-apothecary-diaries-maomao-moon-fairy-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-the-apothecary-diaries-maomao-moon-fairy-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby",
@@ -1380,7 +1477,8 @@
       1320
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-admire-vega-figure",
@@ -1394,7 +1492,8 @@
       1263
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Admire+Vega+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-admire-vega-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-admire-vega-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-admire-vega-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-boc-z",
@@ -1408,7 +1507,8 @@
       718
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+BoC%E2%80%99z%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-boc-z.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-daitaku-helios-figure",
@@ -1423,7 +1523,8 @@
       1395
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Daitaku+Helios+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-daitaku-helios-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-daitaku-helios-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-daitaku-helios-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-kitasan-black-figure",
@@ -1437,7 +1538,8 @@
       1306
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Kitasan+Black+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-kitasan-black-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-kitasan-black-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-kitasan-black-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-mayano-top-gun-figure",
@@ -1451,7 +1553,8 @@
       1363
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Mayano+Top+Gun+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-mayano-top-gun-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-mayano-top-gun-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-mayano-top-gun-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-mejiro-dober-figure",
@@ -1465,7 +1568,8 @@
       1665
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Mejiro+Dober+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-mejiro-dober-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-mejiro-dober-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-mejiro-dober-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-mejiro-mcqueen-figure",
@@ -1481,7 +1585,8 @@
       1403
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Mejiro+McQueen+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-mejiro-mcqueen-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-mejiro-mcqueen-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-mejiro-mcqueen-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-mihono-bourbon",
@@ -1496,7 +1601,8 @@
       1350
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Mihono+Bourbon%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-mihono-bourbon.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-mihono-bourbon.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-mihono-bourbon.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-narita-air-groove-figure",
@@ -1510,7 +1616,8 @@
       491
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Narita+Air+Groove+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-narita-air-groove-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-narita-air-groove-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-narita-air-groove-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-narita-top-road-figure",
@@ -1525,7 +1632,8 @@
       1384
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Narita+Top+Road+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-narita-top-road-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-narita-top-road-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-narita-top-road-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-nice-nature-figure",
@@ -1539,7 +1647,8 @@
       1303
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Nice+Nature+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-nice-nature-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-nice-nature-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-nice-nature-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-rice-shower-figure",
@@ -1553,7 +1662,8 @@
       1304
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Rice+Shower+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-rice-shower-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-rice-shower-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-rice-shower-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-satono-diamond-figure",
@@ -1568,7 +1678,8 @@
       953
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Satono+Diamond+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-satono-diamond-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-satono-diamond-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-satono-diamond-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-special-week-figure",
@@ -1583,7 +1694,8 @@
       1299
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Special+Week+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-special-week-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-special-week-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-special-week-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-tokai-teio-figure",
@@ -1597,7 +1709,8 @@
       1305
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Tokai+Teio+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-tokai-teio-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-tokai-teio-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-tokai-teio-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-twin-turbo-figure",
@@ -1611,7 +1724,8 @@
       1394
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Twin+Turbo+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-twin-turbo-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-twin-turbo-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-twin-turbo-figure.webp"
   },
   {
     "id": "coreful-overlord-albedo-figure-maid-ver-renewal",
@@ -1625,7 +1739,8 @@
       146
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Coreful+OVERLORD+Albedo+Figure+maid+ver.+Renewal%22+official+collectible+figure+product+image",
-    "image": "assets/figures/coreful-overlord-albedo-figure-maid-ver-renewal.webp"
+    "image": "assets/figures/coreful-overlord-albedo-figure-maid-ver-renewal.webp",
+    "thumbnail": "assets/thumbnails/figures/coreful-overlord-albedo-figure-maid-ver-renewal.webp"
   },
   {
     "id": "coreful-overlord-albedo-figure-sakura-kimono-ver",
@@ -1639,7 +1754,8 @@
       215
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Coreful+%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%89+%E3%82%A2%E3%83%AB%E3%83%99%E3%83%89+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E6%A1%9C%E5%92%8C%E8%A3%85+ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/coreful-overlord-albedo-figure-sakura-kimono-ver.webp"
+    "image": "assets/figures/coreful-overlord-albedo-figure-sakura-kimono-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/coreful-overlord-albedo-figure-sakura-kimono-ver.webp"
   },
   {
     "id": "epoch-sylvanian-families",
@@ -1659,7 +1775,8 @@
       1123
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families.webp"
+    "image": "assets/figures/epoch-sylvanian-families.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families.webp"
   },
   {
     "id": "epoch-sylvanian-families-b-41",
@@ -1673,7 +1790,8 @@
       1120
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+B-41%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-b-41.webp"
+    "image": "assets/figures/epoch-sylvanian-families-b-41.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-b-41.webp"
   },
   {
     "id": "epoch-sylvanian-families-n-89",
@@ -1687,7 +1805,8 @@
       793
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+N-89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-n-89.webp"
+    "image": "assets/figures/epoch-sylvanian-families-n-89.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-n-89.webp"
   },
   {
     "id": "epoch-sylvanian-families-n-97",
@@ -1701,7 +1820,8 @@
       168
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+N-97%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-n-97.webp"
+    "image": "assets/figures/epoch-sylvanian-families-n-97.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-n-97.webp"
   },
   {
     "id": "epoch-sylvanian-families-ne-107-baby-marshmallow-mouse",
@@ -1715,7 +1835,8 @@
       204
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+NE-107+Baby+Marshmallow+Mouse%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-ne-107-baby-marshmallow-mouse.webp"
+    "image": "assets/figures/epoch-sylvanian-families-ne-107-baby-marshmallow-mouse.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-ne-107-baby-marshmallow-mouse.webp"
   },
   {
     "id": "epoch-sylvanian-families-u-90",
@@ -1729,7 +1850,8 @@
       794
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+U-90%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-u-90.webp"
+    "image": "assets/figures/epoch-sylvanian-families-u-90.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-u-90.webp"
   },
   {
     "id": "epoch-sylvanian-families-422",
@@ -1743,7 +1865,8 @@
       1289
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+%E3%82%AB-422%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-422.webp"
+    "image": "assets/figures/epoch-sylvanian-families-422.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-422.webp"
   },
   {
     "id": "epoch-sylvanian-families-626",
@@ -1757,7 +1880,8 @@
       1290
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+%E3%82%AB-626%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-626.webp"
+    "image": "assets/figures/epoch-sylvanian-families-626.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-626.webp"
   },
   {
     "id": "fate-grand-order-servant-figure-archer-altria-pendragon-amu-prz8549",
@@ -1771,7 +1895,8 @@
       123
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Fate+Grand+Order+SERVANT+FIGURE+Archer+ALTRIA+PENDRAGON+AMU-PRZ8549%22+official+collectible+figure+product+image",
-    "image": "assets/figures/fate-grand-order-servant-figure-archer-altria-pendragon-amu-prz8549.webp"
+    "image": "assets/figures/fate-grand-order-servant-figure-archer-altria-pendragon-amu-prz8549.webp",
+    "thumbnail": "assets/thumbnails/figures/fate-grand-order-servant-figure-archer-altria-pendragon-amu-prz8549.webp"
   },
   {
     "id": "furyu-hunter-hunter-excood-creative-figure-amu-prz21100-hisoka",
@@ -1785,7 +1910,8 @@
       943
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22FuRyu+HUNTER%C3%97HUNTER+Excood+Creative+Figure+AMU-PRZ21100+Hisoka%22+official+collectible+figure+product+image",
-    "image": "assets/figures/furyu-hunter-hunter-excood-creative-figure-amu-prz21100-hisoka.webp"
+    "image": "assets/figures/furyu-hunter-hunter-excood-creative-figure-amu-prz21100-hisoka.webp",
+    "thumbnail": "assets/thumbnails/figures/furyu-hunter-hunter-excood-creative-figure-amu-prz21100-hisoka.webp"
   },
   {
     "id": "furyu-noodle-stopper-figure-akane-kurokawa-amu-prz18322",
@@ -1799,7 +1925,8 @@
       151
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22FuRyu+Noodle+Stopper+Figure+AKANE+KUROKAWA+AMU-PRZ18322%22+official+collectible+figure+product+image",
-    "image": "assets/figures/furyu-noodle-stopper-figure-akane-kurokawa-amu-prz18322.webp"
+    "image": "assets/figures/furyu-noodle-stopper-figure-akane-kurokawa-amu-prz18322.webp",
+    "thumbnail": "assets/thumbnails/figures/furyu-noodle-stopper-figure-akane-kurokawa-amu-prz18322.webp"
   },
   {
     "id": "furyu-re-zero-starting-life-in-another-world",
@@ -1813,7 +1940,8 @@
       927
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22FuRyu+Re%3AZero+Starting+Life+in+Another+World%22+official+collectible+figure+product+image",
-    "image": "assets/figures/furyu-re-zero-starting-life-in-another-world.webp"
+    "image": "assets/figures/furyu-re-zero-starting-life-in-another-world.webp",
+    "thumbnail": "assets/thumbnails/figures/furyu-re-zero-starting-life-in-another-world.webp"
   },
   {
     "id": "furyu-re-zero-starting-life-in-another-world-trio-try-it-rem-cherry-blossom",
@@ -1827,7 +1955,8 @@
       952
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22FuRyu+Re%3AZero+Starting+Life+in+Another+World+Trio-Try-iT+REM+Cherry+Blossom%22+official+collectible+figure+product+image",
-    "image": "assets/figures/furyu-re-zero-starting-life-in-another-world-trio-try-it-rem-cherry-blossom.webp"
+    "image": "assets/figures/furyu-re-zero-starting-life-in-another-world-trio-try-it-rem-cherry-blossom.webp",
+    "thumbnail": "assets/thumbnails/figures/furyu-re-zero-starting-life-in-another-world-trio-try-it-rem-cherry-blossom.webp"
   },
   {
     "id": "gundam-gquuuuuux-amate-yuzuriha-machu-figure-private-fashion",
@@ -1841,7 +1970,8 @@
       172
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Gundam+GquuuuuuX+Amate+Yuzuriha%EF%BC%88MACHU%EF%BC%89Figure+Private+Fashion%22+official+collectible+figure+product+image",
-    "image": "assets/figures/gundam-gquuuuuux-amate-yuzuriha-machu-figure-private-fashion.webp"
+    "image": "assets/figures/gundam-gquuuuuux-amate-yuzuriha-machu-figure-private-fashion.webp",
+    "thumbnail": "assets/thumbnails/figures/gundam-gquuuuuux-amate-yuzuriha-machu-figure-private-fashion.webp"
   },
   {
     "id": "gundam-gquuuuuux-nyaan-figure-private-fashion-ver",
@@ -1856,7 +1986,8 @@
       124
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%ABGundam+GquuuuuuX+%E3%83%8B%E3%83%A3%E3%82%A2%E3%83%B3+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E7%A7%81%E6%9C%8Dver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/gundam-gquuuuuux-nyaan-figure-private-fashion-ver.webp"
+    "image": "assets/figures/gundam-gquuuuuux-nyaan-figure-private-fashion-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/gundam-gquuuuuux-nyaan-figure-private-fashion-ver.webp"
   },
   {
     "id": "happy-kuji-sanrio-characters-holiday-collection-prize-a-pompompurin-figure",
@@ -1870,7 +2001,8 @@
       620
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Happy+Kuji+Sanrio+characters+Holiday+Collection+Prize+A.+Pompompurin+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/happy-kuji-sanrio-characters-holiday-collection-prize-a-pompompurin-figure.webp"
+    "image": "assets/figures/happy-kuji-sanrio-characters-holiday-collection-prize-a-pompompurin-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/happy-kuji-sanrio-characters-holiday-collection-prize-a-pompompurin-figure.webp"
   },
   {
     "id": "hatsune-miku-banpresto-evolve-clearluxe-emeraldgem-figure",
@@ -1884,7 +2016,8 @@
       106
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22HATSUNE+MIKU+BANPRESTO+EVOLVE+Clearluxe+EmeraldGem+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/hatsune-miku-banpresto-evolve-clearluxe-emeraldgem-figure.webp"
+    "image": "assets/figures/hatsune-miku-banpresto-evolve-clearluxe-emeraldgem-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/hatsune-miku-banpresto-evolve-clearluxe-emeraldgem-figure.webp"
   },
   {
     "id": "hunter-hunter-reorio-figure-amu-prz19670",
@@ -1898,7 +2031,8 @@
       68
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22HUNTER%C3%97HUNTER+Reorio+Figure+AMU-PRZ19670%22+official+collectible+figure+product+image",
-    "image": "assets/figures/hunter-hunter-reorio-figure-amu-prz19670.webp"
+    "image": "assets/figures/hunter-hunter-reorio-figure-amu-prz19670.webp",
+    "thumbnail": "assets/thumbnails/figures/hunter-hunter-reorio-figure-amu-prz19670.webp"
   },
   {
     "id": "ichibankuji-fate-grand-order-prize-a",
@@ -1912,7 +2046,8 @@
       806
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E4%B8%80%E7%95%AA%E3%81%8F%E3%81%98+%E3%83%95%E3%82%A7%E3%82%A4%E3%83%88+%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC+%E5%A4%9C%E7%A9%BA%E3%82%92%E9%A7%86%E3%81%91%E3%82%8B%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B9%E3%80%81%E3%81%B5%E3%82%8F%E3%81%A3%E3%81%A8%E7%99%BB%E5%A0%B4%EF%BC%81+A%E8%B3%9E+%E3%82%A2%E3%83%BC%E3%83%81%E3%83%A3%E3%83%BC+%E3%82%A2%E3%83%AB%E3%83%86%E3%83%A9%E3%83%BB%E3%82%B6%E3%83%BB%E3%82%B5%E3%83%B3%E3%80%94%E3%82%BF%E3%80%95%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-fate-grand-order-prize-a.webp"
+    "image": "assets/figures/ichibankuji-fate-grand-order-prize-a.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-fate-grand-order-prize-a.webp"
   },
   {
     "id": "ichibankuji-gundam-gquuuuuux-amate-yuzuriha-machu-halo-masterlise",
@@ -1926,7 +2061,8 @@
       108
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+Gundam+GquuuuuuX+Amate+Yuzuriha%EF%BC%88MACHU%EF%BC%89%26+Halo+MASTERLISE%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-gundam-gquuuuuux-amate-yuzuriha-machu-halo-masterlise.webp"
+    "image": "assets/figures/ichibankuji-gundam-gquuuuuux-amate-yuzuriha-machu-halo-masterlise.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-gundam-gquuuuuux-amate-yuzuriha-machu-halo-masterlise.webp"
   },
   {
     "id": "ichibankuji-jojo-s-bizarre-adventure-prize-e-steven-steel",
@@ -1940,7 +2076,8 @@
       1254
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+JOJO%E2%80%99s+Bizarre+Adventure%3A+Prize+E.+STEVEN+STEEL%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-jojo-s-bizarre-adventure-prize-e-steven-steel.webp"
+    "image": "assets/figures/ichibankuji-jojo-s-bizarre-adventure-prize-e-steven-steel.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-jojo-s-bizarre-adventure-prize-e-steven-steel.webp"
   },
   {
     "id": "ichibankuji-jojo-s-bizarre-adventure-stone-ocean-prize-b-ki-figure",
@@ -1954,7 +2091,8 @@
       1396
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+JOJO%E2%80%99s+Bizarre+Adventure%3A+Stone+Ocean+Prize+B.+Ki+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-jojo-s-bizarre-adventure-stone-ocean-prize-b-ki-figure.webp"
+    "image": "assets/figures/ichibankuji-jojo-s-bizarre-adventure-stone-ocean-prize-b-ki-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-jojo-s-bizarre-adventure-stone-ocean-prize-b-ki-figure.webp"
   },
   {
     "id": "ichibankuji-jujutsu-kaisen-5th-anniversary-prize-g-yuji-itadori-figure",
@@ -1968,7 +2106,8 @@
       282
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+Jujutsu+Kaisen+5th+anniversary+Prize+G.+YUJI+ITADORI+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-jujutsu-kaisen-5th-anniversary-prize-g-yuji-itadori-figure.webp"
+    "image": "assets/figures/ichibankuji-jujutsu-kaisen-5th-anniversary-prize-g-yuji-itadori-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-jujutsu-kaisen-5th-anniversary-prize-g-yuji-itadori-figure.webp"
   },
   {
     "id": "ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-a-chika-takami-kyunchara-figure",
@@ -1982,7 +2121,8 @@
       252
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Ichibankuji+LOVELIVE%EF%BC%81School+idol+project+SUNSHINE%E2%80%BC+5th+Prize+A.+Chika+Takami+Kyunchara+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-a-chika-takami-kyunchara-figure.webp"
+    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-a-chika-takami-kyunchara-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-a-chika-takami-kyunchara-figure.webp"
   },
   {
     "id": "ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-b-sakurauchi-riko-kyunchara-figure",
@@ -1996,7 +2136,8 @@
       251
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Ichibankuji+LOVELIVE%EF%BC%81School+idol+project+SUNSHINE%E2%80%BC+5th+Prize+B.+Sakurauchi+Riko+Kyunchara+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-b-sakurauchi-riko-kyunchara-figure.webp"
+    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-b-sakurauchi-riko-kyunchara-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-b-sakurauchi-riko-kyunchara-figure.webp"
   },
   {
     "id": "ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-e-you-watanabe-kyunchara-figure",
@@ -2010,7 +2151,8 @@
       250
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Ichibankuji+LOVELIVE%EF%BC%81School+idol+project+SUNSHINE%E2%80%BC+5th+Prize+E.+You+Watanabe+Kyunchara+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-e-you-watanabe-kyunchara-figure.webp"
+    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-e-you-watanabe-kyunchara-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-e-you-watanabe-kyunchara-figure.webp"
   },
   {
     "id": "ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-f-yoshiko-tsushima-kyunchara-figure",
@@ -2024,7 +2166,8 @@
       253
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Ichibankuji+LOVELIVE%EF%BC%81School+idol+project+SUNSHINE%E2%80%BC+5th+Prize+F.+Yoshiko+Tsushima+Kyunchara+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-f-yoshiko-tsushima-kyunchara-figure.webp"
+    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-f-yoshiko-tsushima-kyunchara-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-lovelive-school-idol-project-sunshine-5th-prize-f-yoshiko-tsushima-kyunchara-figure.webp"
   },
   {
     "id": "ichibankuji-lovelive-school-idol-project-sunshine-the-school-idol-movie-over-the-rainbow-prize-d-dai",
@@ -2038,7 +2181,8 @@
       143
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Ichibankuji+LOVELIVE%EF%BC%81School+idol+project+SUNSHINE%E2%80%BC+The+School+Idol+Movie+Over+the+Rainbow+Prize+D.+Daiya+Kurosawa+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-the-school-idol-movie-over-the-rainbow-prize-d-dai.webp"
+    "image": "assets/figures/ichibankuji-lovelive-school-idol-project-sunshine-the-school-idol-movie-over-the-rainbow-prize-d-dai.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-lovelive-school-idol-project-sunshine-the-school-idol-movie-over-the-rainbow-prize-d-dai.webp"
   },
   {
     "id": "ichibankuji-mobile-suit-gundam-the-witch-from-mercury-prize-a-suletta",
@@ -2052,7 +2196,8 @@
       133
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+Mobile+Suit+Gundam+THE+WITCH+FROM+MERCURY+Prize+A.+Suletta%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-mobile-suit-gundam-the-witch-from-mercury-prize-a-suletta.webp"
+    "image": "assets/figures/ichibankuji-mobile-suit-gundam-the-witch-from-mercury-prize-a-suletta.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-mobile-suit-gundam-the-witch-from-mercury-prize-a-suletta.webp"
   },
   {
     "id": "ichibankuji-one-piece",
@@ -2066,7 +2211,8 @@
       1249
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+One+Piece%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-one-piece.webp"
+    "image": "assets/figures/ichibankuji-one-piece.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-one-piece.webp"
   },
   {
     "id": "ichibankuji-oshi-no-ko-prize-b-akane-kurokawa",
@@ -2080,7 +2226,8 @@
       658
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+Oshi+no+Ko+Prize+B.+Akane+Kurokawa%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-oshi-no-ko-prize-b-akane-kurokawa.webp"
+    "image": "assets/figures/ichibankuji-oshi-no-ko-prize-b-akane-kurokawa.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-oshi-no-ko-prize-b-akane-kurokawa.webp"
   },
   {
     "id": "ichibankuji-spy-family-embark-on-a-mission-prize-a-anya-forger-figure",
@@ -2094,7 +2241,8 @@
       248
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+SPY%C3%97FAMILY+Embark+on+a+mission+Prize+A.+Anya+Forger+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-spy-family-embark-on-a-mission-prize-a-anya-forger-figure.webp"
+    "image": "assets/figures/ichibankuji-spy-family-embark-on-a-mission-prize-a-anya-forger-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-spy-family-embark-on-a-mission-prize-a-anya-forger-figure.webp"
   },
   {
     "id": "ichibankuji-spy-family-extra-mission-prize-a-loid-forger-figure",
@@ -2108,7 +2256,8 @@
       131
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+SPY%C3%97FAMILY+Extra+Mission+Prize+A.+LOID+FORGER+FIGURE%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-spy-family-extra-mission-prize-a-loid-forger-figure.webp"
+    "image": "assets/figures/ichibankuji-spy-family-extra-mission-prize-a-loid-forger-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-spy-family-extra-mission-prize-a-loid-forger-figure.webp"
   },
   {
     "id": "ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-a-rimuru-tempest-figure",
@@ -2122,7 +2271,8 @@
       625
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+That+Time+I+Got+Reincarnated+as+a+Slime+Guy+Prize+A.+Rimuru+Tempest+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-a-rimuru-tempest-figure.webp"
+    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-a-rimuru-tempest-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-a-rimuru-tempest-figure.webp"
   },
   {
     "id": "ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-b",
@@ -2136,7 +2286,8 @@
       1319
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E4%B8%80%E7%95%AA%E3%81%8F%E3%81%98+%E5%8A%87%E5%A0%B4%E7%89%88+%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%82%89%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%A0%E3%81%A0%E3%81%A3%E3%81%9F%E4%BB%B6+%E7%B4%85%E8%93%AE%E3%81%AE%E7%B5%86%E7%B7%A8+B%E8%B3%9E+%E3%83%99%E3%83%8B%E3%83%9E%E3%83%AB+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-b.webp"
+    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-b.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-prize-b.webp"
   },
   {
     "id": "ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-rimuru-tempest-figure",
@@ -2150,7 +2301,8 @@
       1664
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+That+Time+I+Got+Reincarnated+as+a+Slime+Guy%EF%BC%9ARimuru+Tempest+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-rimuru-tempest-figure.webp"
+    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-rimuru-tempest-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-guy-rimuru-tempest-figure.webp"
   },
   {
     "id": "ichibankuji-that-time-i-got-reincarnated-as-a-slime-the-movie-scarlet-bond-prize-c-hiiro-figure",
@@ -2164,7 +2316,8 @@
       1407
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+That+Time+I+Got+Reincarnated+as+a+Slime+the+Movie%3A+Scarlet+Bond+Prize+C.+Hiiro+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-the-movie-scarlet-bond-prize-c-hiiro-figure.webp"
+    "image": "assets/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-the-movie-scarlet-bond-prize-c-hiiro-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-that-time-i-got-reincarnated-as-a-slime-the-movie-scarlet-bond-prize-c-hiiro-figure.webp"
   },
   {
     "id": "ichibankuji-umamusume-pretty-derby-mr-c-b-figure",
@@ -2178,7 +2331,8 @@
       1362
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+UMAMUSUME%3A+PRETTY+DERBY+Mr.+C.B.+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-umamusume-pretty-derby-mr-c-b-figure.webp"
+    "image": "assets/figures/ichibankuji-umamusume-pretty-derby-mr-c-b-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-umamusume-pretty-derby-mr-c-b-figure.webp"
   },
   {
     "id": "ichibankuji-umamusume-pretty-derby-season-3-duramente",
@@ -2193,7 +2347,8 @@
       279
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Ichibankuji+UMAMUSUME%3A+PRETTY+DERBY+SEASON+3+DURAMENTE%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-umamusume-pretty-derby-season-3-duramente.webp"
+    "image": "assets/figures/ichibankuji-umamusume-pretty-derby-season-3-duramente.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-umamusume-pretty-derby-season-3-duramente.webp"
   },
   {
     "id": "konami-puniru-is-a-cute-slime-puniru-figure",
@@ -2207,7 +2362,8 @@
       1668
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+puniru+is+a+cute+slime%EF%BC%9APuniru+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-puniru-is-a-cute-slime-puniru-figure.webp"
+    "image": "assets/figures/konami-puniru-is-a-cute-slime-puniru-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-puniru-is-a-cute-slime-puniru-figure.webp"
   },
   {
     "id": "konami-witchwatch",
@@ -2221,7 +2377,8 @@
       934
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+WITCHWATCH%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-witchwatch.webp"
+    "image": "assets/figures/konami-witchwatch.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-witchwatch.webp"
   },
   {
     "id": "konami-yu-gi-oh-duel-monsters-equal-arts-blue-eyes-ultimate-dragon-figure",
@@ -2235,7 +2392,8 @@
       1404
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+YU-GI-OH+Duel+Monsters+Equal+Arts+Blue-Eyes+Ultimate+Dragon+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-yu-gi-oh-duel-monsters-equal-arts-blue-eyes-ultimate-dragon-figure.webp"
+    "image": "assets/figures/konami-yu-gi-oh-duel-monsters-equal-arts-blue-eyes-ultimate-dragon-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-yu-gi-oh-duel-monsters-equal-arts-blue-eyes-ultimate-dragon-figure.webp"
   },
   {
     "id": "konami-yu-gi-oh-equal-arts-black-magician-girl-figure",
@@ -2249,7 +2407,8 @@
       721
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+YU-GI-OH+Equal+Arts+Black+Magician+Girl+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-yu-gi-oh-equal-arts-black-magician-girl-figure.webp"
+    "image": "assets/figures/konami-yu-gi-oh-equal-arts-black-magician-girl-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-yu-gi-oh-equal-arts-black-magician-girl-figure.webp"
   },
   {
     "id": "konami-yu-gi-oh-equal-arts-chaos-soldier-figure",
@@ -2263,7 +2422,8 @@
       807
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+YU-GI-OH+Equal+Arts+Chaos+Soldier+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-yu-gi-oh-equal-arts-chaos-soldier-figure.webp"
+    "image": "assets/figures/konami-yu-gi-oh-equal-arts-chaos-soldier-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-yu-gi-oh-equal-arts-chaos-soldier-figure.webp"
   },
   {
     "id": "konami-yu-gi-oh-monsters-legion-black-rose-dragon-figure",
@@ -2277,7 +2437,8 @@
       845
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+YU-GI-OH+Monsters+LEGION+Black+Rose+Dragon+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-black-rose-dragon-figure.webp"
+    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-black-rose-dragon-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-yu-gi-oh-monsters-legion-black-rose-dragon-figure.webp"
   },
   {
     "id": "konami-yu-gi-oh-monsters-legion-dragon-figure",
@@ -2291,7 +2452,8 @@
       495
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+YU-GI-OH+Monsters+LEGION+Dragon+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-dragon-figure.webp"
+    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-dragon-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-yu-gi-oh-monsters-legion-dragon-figure.webp"
   },
   {
     "id": "konami-yu-gi-oh-monsters-legion-e-hero",
@@ -2306,7 +2468,8 @@
       724
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+YU-GI-OH+Monsters+LEGION+E%E3%83%BBHERO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-e-hero.webp"
+    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-e-hero.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-yu-gi-oh-monsters-legion-e-hero.webp"
   },
   {
     "id": "konami-yu-gi-oh-monsters-legion-red-demon-s-dragon-figure",
@@ -2320,7 +2483,8 @@
       494
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22KONAMI+YU-GI-OH+Monsters+LEGION+Red+Demon%E2%80%99s+Dragon+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-red-demon-s-dragon-figure.webp"
+    "image": "assets/figures/konami-yu-gi-oh-monsters-legion-red-demon-s-dragon-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/konami-yu-gi-oh-monsters-legion-red-demon-s-dragon-figure.webp"
   },
   {
     "id": "minna-no-kuji-furyu-haikyu-prize-a-karasuno-high-school-shoyo-hinata",
@@ -2334,7 +2498,8 @@
       136
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22MINNA+NO+KUJI+Furyu+Haikyu%E2%80%BC+Prize+A.+KARASUNO+HIGH+SCHOOL+SHOYO+HINATA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/minna-no-kuji-furyu-haikyu-prize-a-karasuno-high-school-shoyo-hinata.webp"
+    "image": "assets/figures/minna-no-kuji-furyu-haikyu-prize-a-karasuno-high-school-shoyo-hinata.webp",
+    "thumbnail": "assets/thumbnails/figures/minna-no-kuji-furyu-haikyu-prize-a-karasuno-high-school-shoyo-hinata.webp"
   },
   {
     "id": "nintendo-super-mario-standard-figure-2",
@@ -2348,7 +2513,8 @@
       616
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Nintendo+SUPER+MARIO+STANDARD+FIGURE+2%22+official+collectible+figure+product+image",
-    "image": "assets/figures/nintendo-super-mario-standard-figure-2.webp"
+    "image": "assets/figures/nintendo-super-mario-standard-figure-2.webp",
+    "thumbnail": "assets/thumbnails/figures/nintendo-super-mario-standard-figure-2.webp"
   },
   {
     "id": "noodle-stopper-figure-overlord-shalltear-sleepwear-ver",
@@ -2362,7 +2528,8 @@
       216
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%81%AC%E3%83%BC%E3%81%A9%E3%82%8B%E3%82%B9%E3%83%88%E3%83%83%E3%83%91%E3%83%BC%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%89+%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%86%E3%82%A3%E3%82%A2%E3%83%BB%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2+ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/noodle-stopper-figure-overlord-shalltear-sleepwear-ver.webp"
+    "image": "assets/figures/noodle-stopper-figure-overlord-shalltear-sleepwear-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/noodle-stopper-figure-overlord-shalltear-sleepwear-ver.webp"
   },
   {
     "id": "noodle-stopper-figure-sakamoto-days-shin-asakura",
@@ -2376,7 +2543,8 @@
       214
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Noodle+Stopper+Figure+SAKAMOTO+DAYS+SHIN+ASAKURA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/noodle-stopper-figure-sakamoto-days-shin-asakura.webp"
+    "image": "assets/figures/noodle-stopper-figure-sakamoto-days-shin-asakura.webp",
+    "thumbnail": "assets/thumbnails/figures/noodle-stopper-figure-sakamoto-days-shin-asakura.webp"
   },
   {
     "id": "rascal-does-not-dream-of-a-girl-with-a-leather-backpack-mai-sakurajima-figure",
@@ -2390,7 +2558,8 @@
       1341
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Rascal+Does+Not+Dream+of+a+Girl+with+a+Leather+Backpack%EF%BC%9AMai+Sakurajima+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/rascal-does-not-dream-of-a-girl-with-a-leather-backpack-mai-sakurajima-figure.webp"
+    "image": "assets/figures/rascal-does-not-dream-of-a-girl-with-a-leather-backpack-mai-sakurajima-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/rascal-does-not-dream-of-a-girl-with-a-leather-backpack-mai-sakurajima-figure.webp"
   },
   {
     "id": "re-zero-starting-life-in-another-world",
@@ -2406,7 +2575,8 @@
       1349
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Re%3A+Zero+Starting+Life+in+Another+World%22+official+collectible+figure+product+image",
-    "image": "assets/figures/re-zero-starting-life-in-another-world.webp"
+    "image": "assets/figures/re-zero-starting-life-in-another-world.webp",
+    "thumbnail": "assets/thumbnails/figures/re-zero-starting-life-in-another-world.webp"
   },
   {
     "id": "round1-re-zero-starting-life-in-another-world-exceed-creative-figure",
@@ -2420,7 +2590,8 @@
       804
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ROUND1+Re%3A+Zero+Starting+Life+in+Another+World+Exceed+Creative+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/round1-re-zero-starting-life-in-another-world-exceed-creative-figure.webp"
+    "image": "assets/figures/round1-re-zero-starting-life-in-another-world-exceed-creative-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/round1-re-zero-starting-life-in-another-world-exceed-creative-figure.webp"
   },
   {
     "id": "sanrio-characters-halloween-2025-my-melody",
@@ -2434,7 +2605,8 @@
       619
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Sanrio+characters+HALLOWEEN+2025+MY+MELODY%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sanrio-characters-halloween-2025-my-melody.webp"
+    "image": "assets/figures/sanrio-characters-halloween-2025-my-melody.webp",
+    "thumbnail": "assets/thumbnails/figures/sanrio-characters-halloween-2025-my-melody.webp"
   },
   {
     "id": "sanrio-characters-night-pool-hello-kitty",
@@ -2448,7 +2620,8 @@
       104
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Sanrio+characters+NIGHT+POOL+Hello+Kitty%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sanrio-characters-night-pool-hello-kitty.webp"
+    "image": "assets/figures/sanrio-characters-night-pool-hello-kitty.webp",
+    "thumbnail": "assets/thumbnails/figures/sanrio-characters-night-pool-hello-kitty.webp"
   },
   {
     "id": "sanrio-characters-night-pool-pompompurin",
@@ -2462,7 +2635,8 @@
       105
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Sanrio+characters+NIGHT+POOL+Pompompurin%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sanrio-characters-night-pool-pompompurin.webp"
+    "image": "assets/figures/sanrio-characters-night-pool-pompompurin.webp",
+    "thumbnail": "assets/thumbnails/figures/sanrio-characters-night-pool-pompompurin.webp"
   },
   {
     "id": "school-idol-project-love-live-beach-figure-2-umi-eli-summer-blue-ver",
@@ -2476,7 +2650,8 @@
       102
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%A9%E3%83%96%E3%83%A9%E3%82%A4%E3%83%96%21+School+idol+project+%E3%83%93%E3%83%BC%E3%83%81%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A22+%E6%B5%B7%E6%9C%AA%EF%BC%86%E7%B5%B5%E9%87%8C+%E3%82%B5%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB%E3%83%BCver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/school-idol-project-love-live-beach-figure-2-umi-eli-summer-blue-ver.webp"
+    "image": "assets/figures/school-idol-project-love-live-beach-figure-2-umi-eli-summer-blue-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/school-idol-project-love-live-beach-figure-2-umi-eli-summer-blue-ver.webp"
   },
   {
     "id": "sega",
@@ -2490,7 +2665,8 @@
       615
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%82%BB%E3%82%AC+%E3%82%B5%E3%82%AF%E3%83%A9%E5%A4%A7%E6%88%A6+%E6%B4%BB%E5%8B%95%E5%86%99%E7%9C%9F+%E3%83%8F%E3%82%A4%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega.webp"
+    "image": "assets/figures/sega.webp",
+    "thumbnail": "assets/thumbnails/figures/sega.webp"
   },
   {
     "id": "sega-chainsaw-man-makima-figure",
@@ -2504,7 +2680,8 @@
       356
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+CHAINSAW+MAN+Makima+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-chainsaw-man-makima-figure.webp"
+    "image": "assets/figures/sega-chainsaw-man-makima-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-chainsaw-man-makima-figure.webp"
   },
   {
     "id": "sega-chainsaw-man-the-movie-reze-arc-reze-figure",
@@ -2518,7 +2695,8 @@
       1345
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Chainsaw+Man+The+Movie%3A+Reze+Arc+Reze+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-chainsaw-man-the-movie-reze-arc-reze-figure.webp"
+    "image": "assets/figures/sega-chainsaw-man-the-movie-reze-arc-reze-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-chainsaw-man-the-movie-reze-arc-reze-figure.webp"
   },
   {
     "id": "sega-dandadan-momo-vol-2-ver-1-5",
@@ -2532,7 +2710,8 @@
       492
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+DANDADAN+MOMO+vol.2+Ver.1.5%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-dandadan-momo-vol-2-ver-1-5.webp"
+    "image": "assets/figures/sega-dandadan-momo-vol-2-ver-1-5.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-dandadan-momo-vol-2-ver-1-5.webp"
   },
   {
     "id": "sega-detective-conan-luminasta-shinichi-kudo-figure",
@@ -2546,7 +2725,8 @@
       355
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Detective+Conan+Luminasta+Shinichi+Kudo+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-detective-conan-luminasta-shinichi-kudo-figure.webp"
+    "image": "assets/figures/sega-detective-conan-luminasta-shinichi-kudo-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-detective-conan-luminasta-shinichi-kudo-figure.webp"
   },
   {
     "id": "sega-detective-conan-xrosslink-figure-conan-edogawa",
@@ -2560,7 +2740,8 @@
       844
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+DETECTIVE+CONAN+XrossLink+Figure+Conan+Edogawa%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-detective-conan-xrosslink-figure-conan-edogawa.webp"
+    "image": "assets/figures/sega-detective-conan-xrosslink-figure-conan-edogawa.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-detective-conan-xrosslink-figure-conan-edogawa.webp"
   },
   {
     "id": "sega-figurizm-dan-da-dan-okarun-transformed",
@@ -2574,7 +2755,8 @@
       255
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+FIGURIZM+DAN+DA+DAN+Okarun+Transformed%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-figurizm-dan-da-dan-okarun-transformed.webp"
+    "image": "assets/figures/sega-figurizm-dan-da-dan-okarun-transformed.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-figurizm-dan-da-dan-okarun-transformed.webp"
   },
   {
     "id": "sega-frieren-beyond-journey-s-end-fern-desktop-figure",
@@ -2588,7 +2770,8 @@
       450
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Frieren%3A+Beyond+Journey%E2%80%99s+End+Fern+Desktop+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-frieren-beyond-journey-s-end-fern-desktop-figure.webp"
+    "image": "assets/figures/sega-frieren-beyond-journey-s-end-fern-desktop-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-frieren-beyond-journey-s-end-fern-desktop-figure.webp"
   },
   {
     "id": "sega-hatsune-miku-luminasta-classical-maid",
@@ -2603,7 +2786,8 @@
       1300
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Hatsune+Miku+Luminasta+Classical+Maid%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-hatsune-miku-luminasta-classical-maid.webp"
+    "image": "assets/figures/sega-hatsune-miku-luminasta-classical-maid.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-hatsune-miku-luminasta-classical-maid.webp"
   },
   {
     "id": "sega-jujutsu-kaisen-graffiti-battle-re-yuji-itadori-figure",
@@ -2617,7 +2801,8 @@
       500
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Jujutsu+Kaisen+GRAFFITI%C3%97BATTLE+Re%3A+YUJI+ITADORI+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-jujutsu-kaisen-graffiti-battle-re-yuji-itadori-figure.webp"
+    "image": "assets/figures/sega-jujutsu-kaisen-graffiti-battle-re-yuji-itadori-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-jujutsu-kaisen-graffiti-battle-re-yuji-itadori-figure.webp"
   },
   {
     "id": "sega-lovelive-school-idol-project-super-premium-figure-nozomi-tojo-snow-halation",
@@ -2631,7 +2816,8 @@
       128
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+LOVELIVE%EF%BC%81School+idol+project+SUPER+PREMIUM+FIGURE+Nozomi+Tojo+Snow+halation%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-lovelive-school-idol-project-super-premium-figure-nozomi-tojo-snow-halation.webp"
+    "image": "assets/figures/sega-lovelive-school-idol-project-super-premium-figure-nozomi-tojo-snow-halation.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-lovelive-school-idol-project-super-premium-figure-nozomi-tojo-snow-halation.webp"
   },
   {
     "id": "sega-luminasta-alya-sometimes-hides-her-feelings-in-russian-figure",
@@ -2645,7 +2831,8 @@
       1344
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Alya+Sometimes+Hides+Her+Feelings+in+Russian+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-alya-sometimes-hides-her-feelings-in-russian-figure.webp"
+    "image": "assets/figures/sega-luminasta-alya-sometimes-hides-her-feelings-in-russian-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-alya-sometimes-hides-her-feelings-in-russian-figure.webp"
   },
   {
     "id": "sega-luminasta-bocchi-the-rock-hitori-gotoh-figure",
@@ -2659,7 +2846,8 @@
       1402
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Bocchi+The+Rock%21+HITORI+GOTOH+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-bocchi-the-rock-hitori-gotoh-figure.webp"
+    "image": "assets/figures/sega-luminasta-bocchi-the-rock-hitori-gotoh-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-bocchi-the-rock-hitori-gotoh-figure.webp"
   },
   {
     "id": "sega-luminasta-evangelion-3-0-1-0-thrice-upon-a-time",
@@ -2673,7 +2861,8 @@
       1409
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+EVANGELION%3A3.0%2B1.0+THRICE+UPON+A+TIME%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-evangelion-3-0-1-0-thrice-upon-a-time.webp"
+    "image": "assets/figures/sega-luminasta-evangelion-3-0-1-0-thrice-upon-a-time.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-evangelion-3-0-1-0-thrice-upon-a-time.webp"
   },
   {
     "id": "sega-luminasta-frieren-beyond-journey-s-end-fern",
@@ -2688,7 +2877,8 @@
       178
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Frieren%3A+Beyond+Journey%E2%80%99s+End+FERN%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-frieren-beyond-journey-s-end-fern.webp"
+    "image": "assets/figures/sega-luminasta-frieren-beyond-journey-s-end-fern.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-frieren-beyond-journey-s-end-fern.webp"
   },
   {
     "id": "sega-luminasta-frieren-beyond-journey-s-end-frieren-summer-dress",
@@ -2702,7 +2892,8 @@
       1661
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Frieren%3A+Beyond+Journey%E2%80%99s+End+Frieren+SUMMER+DRESS%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-frieren-beyond-journey-s-end-frieren-summer-dress.webp"
+    "image": "assets/figures/sega-luminasta-frieren-beyond-journey-s-end-frieren-summer-dress.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-frieren-beyond-journey-s-end-frieren-summer-dress.webp"
   },
   {
     "id": "sega-luminasta-hatsune-miku-conceptual-series-vol-2",
@@ -2717,7 +2908,8 @@
       1301
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Hatsune+Miku+Conceptual+series+Vol.2%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-hatsune-miku-conceptual-series-vol-2.webp"
+    "image": "assets/figures/sega-luminasta-hatsune-miku-conceptual-series-vol-2.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-hatsune-miku-conceptual-series-vol-2.webp"
   },
   {
     "id": "sega-luminasta-jujutsu-kaisen-5th-anniversary-yuji-itadori",
@@ -2731,7 +2923,8 @@
       842
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Jujutsu+Kaisen+5th+anniversary+Yuji+Itadori%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-jujutsu-kaisen-5th-anniversary-yuji-itadori.webp"
+    "image": "assets/figures/sega-luminasta-jujutsu-kaisen-5th-anniversary-yuji-itadori.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-jujutsu-kaisen-5th-anniversary-yuji-itadori.webp"
   },
   {
     "id": "sega-luminasta-neon-genesis-evangelion-kaworu-nagisa-figure",
@@ -2745,7 +2938,8 @@
       1663
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Neon+Genesis+Evangelion+KAWORU+NAGISA+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-neon-genesis-evangelion-kaworu-nagisa-figure.webp"
+    "image": "assets/figures/sega-luminasta-neon-genesis-evangelion-kaworu-nagisa-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-neon-genesis-evangelion-kaworu-nagisa-figure.webp"
   },
   {
     "id": "sega-luminasta-re-zero-starting-life-in-another-world-rem-day-after-rain",
@@ -2759,7 +2953,8 @@
       629
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Re%3A+Zero+Starting+Life+in+Another+World+REM+Day+After+Rain%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-re-zero-starting-life-in-another-world-rem-day-after-rain.webp"
+    "image": "assets/figures/sega-luminasta-re-zero-starting-life-in-another-world-rem-day-after-rain.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-re-zero-starting-life-in-another-world-rem-day-after-rain.webp"
   },
   {
     "id": "sega-luminasta-samurai-x-saito-hajime-figure",
@@ -2773,7 +2968,8 @@
       449
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+SAMURAI+X+Saito+Hajime+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-samurai-x-saito-hajime-figure.webp"
+    "image": "assets/figures/sega-luminasta-samurai-x-saito-hajime-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-samurai-x-saito-hajime-figure.webp"
   },
   {
     "id": "sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-fuji-kiseki-figure",
@@ -2787,7 +2983,8 @@
       488
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+UMAMUSUME%3A+PRETTY+DERBY+BEGINNING+OF+NEW+ERA+Fuji+Kiseki+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-fuji-kiseki-figure.webp"
+    "image": "assets/figures/sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-fuji-kiseki-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-fuji-kiseki-figure.webp"
   },
   {
     "id": "sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-jungle-pocket-figure",
@@ -2802,7 +2999,8 @@
       747
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+UMAMUSUME%3A+PRETTY+DERBY+BEGINNING+OF+NEW+ERA+Jungle+Pocket+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-jungle-pocket-figure.webp"
+    "image": "assets/figures/sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-jungle-pocket-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-umamusume-pretty-derby-beginning-of-new-era-jungle-pocket-figure.webp"
   },
   {
     "id": "sega-luminasta-witchwatch-nemu-miyao-figure",
@@ -2816,7 +3014,8 @@
       1031
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+WITCHWATCH+Nemu+Miyao+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-witchwatch-nemu-miyao-figure.webp"
+    "image": "assets/figures/sega-luminasta-witchwatch-nemu-miyao-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-witchwatch-nemu-miyao-figure.webp"
   },
   {
     "id": "sega-luminastasakamoto-days-taro-sakamoto-ver-figure",
@@ -2830,7 +3029,8 @@
       1398
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+LuminastaSAKAMOTO+DAYS+TARO+SAKAMOTO+%E6%9C%AC%E6%B0%97Ver.+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminastasakamoto-days-taro-sakamoto-ver-figure.webp"
+    "image": "assets/figures/sega-luminastasakamoto-days-taro-sakamoto-ver-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminastasakamoto-days-taro-sakamoto-ver-figure.webp"
   },
   {
     "id": "sega-oshi-no-ko-ruby-chokonose-premium-figure",
@@ -2844,7 +3044,8 @@
       287
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Oshi+no+Ko+RUBY+CHOKONOSE+PREMIUM+FIGURE%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-oshi-no-ko-ruby-chokonose-premium-figure.webp"
+    "image": "assets/figures/sega-oshi-no-ko-ruby-chokonose-premium-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-oshi-no-ko-ruby-chokonose-premium-figure.webp"
   },
   {
     "id": "sega-re-zero-starting-life-in-another-world-super-premium-spm-emilia-octoberfest-ver",
@@ -2858,7 +3059,8 @@
       260
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Re%3A+Zero+Starting+Life+in+Another+World+Super+Premium%EF%BC%88SPM%EF%BC%89Emilia+Octoberfest+ver%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-re-zero-starting-life-in-another-world-super-premium-spm-emilia-octoberfest-ver.webp"
+    "image": "assets/figures/sega-re-zero-starting-life-in-another-world-super-premium-spm-emilia-octoberfest-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-re-zero-starting-life-in-another-world-super-premium-spm-emilia-octoberfest-ver.webp"
   },
   {
     "id": "sega-re-zero-starting-life-in-another-world",
@@ -2872,7 +3074,8 @@
       929
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Re%3AZero+Starting+Life+in+Another+World%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-re-zero-starting-life-in-another-world.webp"
+    "image": "assets/figures/sega-re-zero-starting-life-in-another-world.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-re-zero-starting-life-in-another-world.webp"
   },
   {
     "id": "sega-spy-family-luminasta-fiona-frost",
@@ -2886,7 +3089,8 @@
       506
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+SPY%C3%97FAMILY+Luminasta+FIONA+FROST%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-spy-family-luminasta-fiona-frost.webp"
+    "image": "assets/figures/sega-spy-family-luminasta-fiona-frost.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-spy-family-luminasta-fiona-frost.webp"
   },
   {
     "id": "sega-sword-art-online-alternative-gun-gale-online-ii-luminasta-pitohui-figure",
@@ -2900,7 +3104,8 @@
       259
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Sword+Art+Online+Alternative%3A+Gun+Gale+Online+II+Luminasta+Pitohui+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-sword-art-online-alternative-gun-gale-online-ii-luminasta-pitohui-figure.webp"
+    "image": "assets/figures/sega-sword-art-online-alternative-gun-gale-online-ii-luminasta-pitohui-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-sword-art-online-alternative-gun-gale-online-ii-luminasta-pitohui-figure.webp"
   },
   {
     "id": "sega-tip-n-pop-zenitsu-agatsuma-figure",
@@ -2914,7 +3119,8 @@
       65
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Tip%27n%27Pop+Zenitsu+Agatsuma+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-tip-n-pop-zenitsu-agatsuma-figure.webp"
+    "image": "assets/figures/sega-tip-n-pop-zenitsu-agatsuma-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-tip-n-pop-zenitsu-agatsuma-figure.webp"
   },
   {
     "id": "sega-umamusume-pretty-derby-yumemirize-figure",
@@ -2928,7 +3134,8 @@
       1666
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+UMAMUSUME%3A+PRETTY+DERBY+Yumemirize+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-umamusume-pretty-derby-yumemirize-figure.webp"
+    "image": "assets/figures/sega-umamusume-pretty-derby-yumemirize-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-umamusume-pretty-derby-yumemirize-figure.webp"
   },
   {
     "id": "sega-witch-watch-nemu-miyao-figure",
@@ -2942,7 +3149,8 @@
       935
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+WITCH+WATCH+NEMU+MIYAO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-witch-watch-nemu-miyao-figure.webp"
+    "image": "assets/figures/sega-witch-watch-nemu-miyao-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-witch-watch-nemu-miyao-figure.webp"
   },
   {
     "id": "sega-witch-watch-nico-wakatsuki-figure",
@@ -2956,7 +3164,8 @@
       936
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+WITCH+WATCH+NICO+WAKATSUKI+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-witch-watch-nico-wakatsuki-figure.webp"
+    "image": "assets/figures/sega-witch-watch-nico-wakatsuki-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-witch-watch-nico-wakatsuki-figure.webp"
   },
   {
     "id": "sega-xstellar-beyond-journey-s-end-fern-figure",
@@ -2971,7 +3180,8 @@
       614
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Xstellar+Beyond+Journey%E2%80%99s+End+FERN+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-xstellar-beyond-journey-s-end-fern-figure.webp"
+    "image": "assets/figures/sega-xstellar-beyond-journey-s-end-fern-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-xstellar-beyond-journey-s-end-fern-figure.webp"
   },
   {
     "id": "sega-xstellar-beyond-journey-s-end-frieren-figure",
@@ -2986,7 +3196,8 @@
       1255
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Xstellar+Beyond+Journey%E2%80%99s+End+FRIEREN+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-xstellar-beyond-journey-s-end-frieren-figure.webp"
+    "image": "assets/figures/sega-xstellar-beyond-journey-s-end-frieren-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-xstellar-beyond-journey-s-end-frieren-figure.webp"
   },
   {
     "id": "sega-xstellar-frieren-beyond-journey-s-end-stark",
@@ -3000,7 +3211,8 @@
       613
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Xstellar+Frieren%3A+Beyond+Journey%E2%80%99s+End+Stark%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-xstellar-frieren-beyond-journey-s-end-stark.webp"
+    "image": "assets/figures/sega-xstellar-frieren-beyond-journey-s-end-stark.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-xstellar-frieren-beyond-journey-s-end-stark.webp"
   },
   {
     "id": "sega-xstellar-my-youth-romantic-comedy-is-wrong-as-i-expected-yui-yuigahama-figure",
@@ -3014,7 +3226,8 @@
       1670
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Xstellar+My+Youth+Romantic+Comedy+Is+Wrong%2C+as+I+Expected%EF%BC%9AYui+Yuigahama+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-xstellar-my-youth-romantic-comedy-is-wrong-as-i-expected-yui-yuigahama-figure.webp"
+    "image": "assets/figures/sega-xstellar-my-youth-romantic-comedy-is-wrong-as-i-expected-yui-yuigahama-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-xstellar-my-youth-romantic-comedy-is-wrong-as-i-expected-yui-yuigahama-figure.webp"
   },
   {
     "id": "star-wars-the-power-of-the-force-emperor-s-royal-guard",
@@ -3028,7 +3241,8 @@
       1244
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22STAR+WARS+THE+POWER+OF+THE+FORCE+EMPEROR%E2%80%99S+ROYAL+GUARD%22+official+collectible+figure+product+image",
-    "image": "assets/figures/star-wars-the-power-of-the-force-emperor-s-royal-guard.webp"
+    "image": "assets/figures/star-wars-the-power-of-the-force-emperor-s-royal-guard.webp",
+    "thumbnail": "assets/thumbnails/figures/star-wars-the-power-of-the-force-emperor-s-royal-guard.webp"
   },
   {
     "id": "star-wars-the-power-of-the-force-garindan-long-snoot-hold-out-pistol",
@@ -3042,7 +3256,8 @@
       1243
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22STAR+WARS+THE+POWER+OF+THE+FORCE+GARINDAN%EF%BC%88LONG+SNOOT%EF%BC%89HOLD-OUT+PISTOL%22+official+collectible+figure+product+image",
-    "image": "assets/figures/star-wars-the-power-of-the-force-garindan-long-snoot-hold-out-pistol.webp"
+    "image": "assets/figures/star-wars-the-power-of-the-force-garindan-long-snoot-hold-out-pistol.webp",
+    "thumbnail": "assets/thumbnails/figures/star-wars-the-power-of-the-force-garindan-long-snoot-hold-out-pistol.webp"
   },
   {
     "id": "star-wars-the-power-of-the-force-greedo-with-blaster-pistol",
@@ -3056,7 +3271,8 @@
       1246
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22STAR+WARS+THE+POWER+OF+THE+FORCE+GREEDO+with+BLASTER+PISTOL%22+official+collectible+figure+product+image",
-    "image": "assets/figures/star-wars-the-power-of-the-force-greedo-with-blaster-pistol.webp"
+    "image": "assets/figures/star-wars-the-power-of-the-force-greedo-with-blaster-pistol.webp",
+    "thumbnail": "assets/thumbnails/figures/star-wars-the-power-of-the-force-greedo-with-blaster-pistol.webp"
   },
   {
     "id": "star-wars-the-power-of-the-force-malakili-rancor-keeper-with-long-handled-vibro-blade",
@@ -3070,7 +3286,8 @@
       1245
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22STAR+WARS+THE+POWER+OF+THE+FORCE+MALAKILI%EF%BC%88RANCOR+KEEPER%EF%BC%89with+LONG-HANDLED+VIBRO-BLADE%22+official+collectible+figure+product+image",
-    "image": "assets/figures/star-wars-the-power-of-the-force-malakili-rancor-keeper-with-long-handled-vibro-blade.webp"
+    "image": "assets/figures/star-wars-the-power-of-the-force-malakili-rancor-keeper-with-long-handled-vibro-blade.webp",
+    "thumbnail": "assets/thumbnails/figures/star-wars-the-power-of-the-force-malakili-rancor-keeper-with-long-handled-vibro-blade.webp"
   },
   {
     "id": "star-wars-the-power-of-the-force-momaw-nadon-hammerhead-with-double-barreled-blaster-rifle",
@@ -3084,7 +3301,8 @@
       1247
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22STAR+WARS+THE+POWER+OF+THE+FORCE+MOMAW+NADON+HAMMERHEAD+with+DOUBLE-BARRELED+BLASTER+RIFLE%22+official+collectible+figure+product+image",
-    "image": "assets/figures/star-wars-the-power-of-the-force-momaw-nadon-hammerhead-with-double-barreled-blaster-rifle.webp"
+    "image": "assets/figures/star-wars-the-power-of-the-force-momaw-nadon-hammerhead-with-double-barreled-blaster-rifle.webp",
+    "thumbnail": "assets/thumbnails/figures/star-wars-the-power-of-the-force-momaw-nadon-hammerhead-with-double-barreled-blaster-rifle.webp"
   },
   {
     "id": "taito-frieren-beyond-journey-s-amp-frieren-figure",
@@ -3098,7 +3316,8 @@
       1342
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22TAITO+Frieren%3A+Beyond+Journey%E2%80%99s+AMP%2BFrieren+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/taito-frieren-beyond-journey-s-amp-frieren-figure.webp"
+    "image": "assets/figures/taito-frieren-beyond-journey-s-amp-frieren-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/taito-frieren-beyond-journey-s-amp-frieren-figure.webp"
   },
   {
     "id": "taito-oshi-no-ko-sweet-sailor-style-prize-a-kana-arima-figure",
@@ -3112,7 +3331,8 @@
       154
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22TAITO+Oshi+no+Ko+Sweet+Sailor+Style+Prize+A.+KANA+ARIMA+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/taito-oshi-no-ko-sweet-sailor-style-prize-a-kana-arima-figure.webp"
+    "image": "assets/figures/taito-oshi-no-ko-sweet-sailor-style-prize-a-kana-arima-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/taito-oshi-no-ko-sweet-sailor-style-prize-a-kana-arima-figure.webp"
   },
   {
     "id": "tato-aerial-chainsaw-man-power-figure",
@@ -3126,7 +3346,8 @@
       1355
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22TATO+Aerial+Chainsaw+Man+Power+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/tato-aerial-chainsaw-man-power-figure.webp"
+    "image": "assets/figures/tato-aerial-chainsaw-man-power-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/tato-aerial-chainsaw-man-power-figure.webp"
   },
   {
     "id": "that-time-i-got-reincarnated-as-a-slime",
@@ -3140,7 +3361,8 @@
       976
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22That+Time+I+Got+Reincarnated+as+a+Slime%3A%22+official+collectible+figure+product+image",
-    "image": "assets/figures/that-time-i-got-reincarnated-as-a-slime.webp"
+    "image": "assets/figures/that-time-i-got-reincarnated-as-a-slime.webp",
+    "thumbnail": "assets/thumbnails/figures/that-time-i-got-reincarnated-as-a-slime.webp"
   },
   {
     "id": "the-promised-neverland-super-premium-figure-emma",
@@ -3154,7 +3376,8 @@
       1046
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22THE+PROMISED+NEVERLAND+SUPER+PREMIUM+FIGURE+EMMA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/the-promised-neverland-super-premium-figure-emma.webp"
+    "image": "assets/figures/the-promised-neverland-super-premium-figure-emma.webp",
+    "thumbnail": "assets/thumbnails/figures/the-promised-neverland-super-premium-figure-emma.webp"
   },
   {
     "id": "trio-try-it-umamusume-pretty-derby-narita-top-road-figure",
@@ -3168,7 +3391,8 @@
       627
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Trio-Try-iT+UMAMUSUME%3A+PRETTY+DERBY+Narita+Top+Road+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/trio-try-it-umamusume-pretty-derby-narita-top-road-figure.webp"
+    "image": "assets/figures/trio-try-it-umamusume-pretty-derby-narita-top-road-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/trio-try-it-umamusume-pretty-derby-narita-top-road-figure.webp"
   },
   {
     "id": "bandai-prize-b-evangelion-asuka-shikinami-langley-figure",
@@ -3182,7 +3406,8 @@
       129
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANDAI+Prize+B.+EVANGELION+ASUKA+SHIKINAMI+LANGLEY+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/bandai-prize-b-evangelion-asuka-shikinami-langley-figure.webp"
+    "image": "assets/figures/bandai-prize-b-evangelion-asuka-shikinami-langley-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/bandai-prize-b-evangelion-asuka-shikinami-langley-figure.webp"
   },
   {
     "id": "bandai-sanrio-characters-sofmallow-cinnamoroll",
@@ -3196,7 +3421,8 @@
       569
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANDAI+Sanrio+Characters+SOFMALLOW+Cinnamoroll%22+official+collectible+figure+product+image",
-    "image": "assets/figures/bandai-sanrio-characters-sofmallow-cinnamoroll.webp"
+    "image": "assets/figures/bandai-sanrio-characters-sofmallow-cinnamoroll.webp",
+    "thumbnail": "assets/thumbnails/figures/bandai-sanrio-characters-sofmallow-cinnamoroll.webp"
   },
   {
     "id": "banpresto-chainsaw-man-reze-chapter-vibration-stars-angel-devil",
@@ -3210,7 +3436,8 @@
       717
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Chainsaw+Man+Reze+Chapter+VIBRATION+STARS+ANGEL+DEVIL%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-chainsaw-man-reze-chapter-vibration-stars-angel-devil.webp"
+    "image": "assets/figures/banpresto-chainsaw-man-reze-chapter-vibration-stars-angel-devil.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-chainsaw-man-reze-chapter-vibration-stars-angel-devil.webp"
   },
   {
     "id": "banpresto-chainsaw-man-vibration-stars-power-special-figure",
@@ -3224,7 +3451,8 @@
       66
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Chainsaw+Man+VIBRATION+STARS+Power+Special+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-chainsaw-man-vibration-stars-power-special-figure.webp"
+    "image": "assets/figures/banpresto-chainsaw-man-vibration-stars-power-special-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-chainsaw-man-vibration-stars-power-special-figure.webp"
   },
   {
     "id": "banpresto-demon-slayer-aoi-kanzaki-figure",
@@ -3238,7 +3466,8 @@
       64
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+Aoi+Kanzaki+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-aoi-kanzaki-figure.webp"
+    "image": "assets/figures/banpresto-demon-slayer-aoi-kanzaki-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-aoi-kanzaki-figure.webp"
   },
   {
     "id": "banpresto-demon-slayer-glitter-glamours-kanao-tsuyuri-figure",
@@ -3252,7 +3481,8 @@
       67
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+GLITTER%26GLAMOURS+KANAO+TSUYURI+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-glitter-glamours-kanao-tsuyuri-figure.webp"
+    "image": "assets/figures/banpresto-demon-slayer-glitter-glamours-kanao-tsuyuri-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-glitter-glamours-kanao-tsuyuri-figure.webp"
   },
   {
     "id": "banpresto-demon-slayer-grandista-rengoku-kyojuro",
@@ -3266,7 +3496,8 @@
       116
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+GRANDISTA+RENGOKU+KYOJURO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-grandista-rengoku-kyojuro.webp"
+    "image": "assets/figures/banpresto-demon-slayer-grandista-rengoku-kyojuro.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-grandista-rengoku-kyojuro.webp"
   },
   {
     "id": "banpresto-demon-slayer-grandista-tanjiro-kamado",
@@ -3281,7 +3512,8 @@
       171
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+GRANDISTA+TANJIRO+KAMADO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-grandista-tanjiro-kamado.webp"
+    "image": "assets/figures/banpresto-demon-slayer-grandista-tanjiro-kamado.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-grandista-tanjiro-kamado.webp"
   },
   {
     "id": "banpresto-demon-slayer-grandista-tomioka-giyu",
@@ -3295,7 +3527,8 @@
       117
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+GRANDISTA+TOMIOKA+GIYU%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-grandista-tomioka-giyu.webp"
+    "image": "assets/figures/banpresto-demon-slayer-grandista-tomioka-giyu.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-grandista-tomioka-giyu.webp"
   },
   {
     "id": "banpresto-demon-slayer-vibration-stars-kyojuro-rengoku",
@@ -3309,7 +3542,8 @@
       71
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Demon+Slayer+VIBRATION+STARS+KYOJURO+RENGOKU%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-demon-slayer-vibration-stars-kyojuro-rengoku.webp"
+    "image": "assets/figures/banpresto-demon-slayer-vibration-stars-kyojuro-rengoku.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-demon-slayer-vibration-stars-kyojuro-rengoku.webp"
   },
   {
     "id": "banpresto-dragon-ball-super-son-goku-ultra-instinct-sign",
@@ -3323,7 +3557,8 @@
       170
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+SUPER+SON+GOKU+Ultra+Instinct+SIGN%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-super-son-goku-ultra-instinct-sign.webp"
+    "image": "assets/figures/banpresto-dragon-ball-super-son-goku-ultra-instinct-sign.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-super-son-goku-ultra-instinct-sign.webp"
   },
   {
     "id": "banpresto-dragon-ball-z-history-box-vegito-figure",
@@ -3337,7 +3572,8 @@
       357
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+DRAGON+BALL+Z+HISTORY+BOX+VEGITO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-dragon-ball-z-history-box-vegito-figure.webp"
+    "image": "assets/figures/banpresto-dragon-ball-z-history-box-vegito-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-dragon-ball-z-history-box-vegito-figure.webp"
   },
   {
     "id": "banpresto-hololive-relax-time-yozora-mel-figure",
@@ -3351,7 +3587,8 @@
       841
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+hololive+Relax+time+Yozora+Mel+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-hololive-relax-time-yozora-mel-figure.webp"
+    "image": "assets/figures/banpresto-hololive-relax-time-yozora-mel-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-hololive-relax-time-yozora-mel-figure.webp"
   },
   {
     "id": "banpresto-jujutsu-kaisen-king-of-artist-gojo-geto-special-ver-figure",
@@ -3365,7 +3602,8 @@
       446
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Jujutsu+Kaisen+KING+OF+ARTIST+GOJO%E3%83%BBGETO+%E6%87%90%E7%8E%89%E3%83%BB%E7%8E%89%E6%8A%98+SPECIAL+ver.+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-jujutsu-kaisen-king-of-artist-gojo-geto-special-ver-figure.webp"
+    "image": "assets/figures/banpresto-jujutsu-kaisen-king-of-artist-gojo-geto-special-ver-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-jujutsu-kaisen-king-of-artist-gojo-geto-special-ver-figure.webp"
   },
   {
     "id": "banpresto-maximatic-frieren-beyond-journey-s-end-frieren-figure",
@@ -3379,7 +3617,8 @@
       497
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+MAXIMATIC+Frieren%3A+Beyond+Journey%E2%80%99s+End+FRIEREN+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-maximatic-frieren-beyond-journey-s-end-frieren-figure.webp"
+    "image": "assets/figures/banpresto-maximatic-frieren-beyond-journey-s-end-frieren-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-maximatic-frieren-beyond-journey-s-end-frieren-figure.webp"
   },
   {
     "id": "banpresto-monsters-roar-attack-godzilla-2001",
@@ -3393,7 +3632,8 @@
       719
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Monsters+Roar+Attack+GODZILLA%EF%BC%882001%EF%BC%89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-monsters-roar-attack-godzilla-2001.webp"
+    "image": "assets/figures/banpresto-monsters-roar-attack-godzilla-2001.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-monsters-roar-attack-godzilla-2001.webp"
   },
   {
     "id": "banpresto-my-hero-academia-age-of-heroes-deku",
@@ -3407,7 +3647,8 @@
       219
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+MY+HERO+ACADEMIA+AGE+OF+HEROES+DEKU-%E2%85%A1%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-my-hero-academia-age-of-heroes-deku.webp"
+    "image": "assets/figures/banpresto-my-hero-academia-age-of-heroes-deku.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-my-hero-academia-age-of-heroes-deku.webp"
   },
   {
     "id": "banpresto-my-hero-academia-the-amazing-heroes-plus-vol-1-izuku-midoriya",
@@ -3421,7 +3662,8 @@
       218
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+MY+HERO+ACADEMIA+THE+AMAZING+HEROES+PLUS+vol.1+IZUKU+MIDORIYA%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-my-hero-academia-the-amazing-heroes-plus-vol-1-izuku-midoriya.webp"
+    "image": "assets/figures/banpresto-my-hero-academia-the-amazing-heroes-plus-vol-1-izuku-midoriya.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-my-hero-academia-the-amazing-heroes-plus-vol-1-izuku-midoriya.webp"
   },
   {
     "id": "banpresto-my-hero-academia-the-movie-you-re-next-all-might",
@@ -3435,7 +3677,8 @@
       217
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+MY+HERO+ACADEMIA+THE+MOVIE+YOU%E2%80%99RE+NEXT+ALL+MIGHT%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-my-hero-academia-the-movie-you-re-next-all-might.webp"
+    "image": "assets/figures/banpresto-my-hero-academia-the-movie-you-re-next-all-might.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-my-hero-academia-the-movie-you-re-next-all-might.webp"
   },
   {
     "id": "banpresto-netflix-fluffy-puffy-my-melody",
@@ -3450,7 +3693,8 @@
       176
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+NETFLIX+Fluffy+Puffy+MY+MELODY%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-netflix-fluffy-puffy-my-melody.webp"
+    "image": "assets/figures/banpresto-netflix-fluffy-puffy-my-melody.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-netflix-fluffy-puffy-my-melody.webp"
   },
   {
     "id": "banpresto-one-piece-25th-one-piece-battle-record-collection-monkey-d-luffy-special",
@@ -3464,7 +3708,8 @@
       451
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ONE+PIECE+25th+ONE+PIECE+BATTLE+RECORD+COLLECTION+MONKEY.+D.+LUFFY+%E2%85%A1+SPECIAL%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-25th-one-piece-battle-record-collection-monkey-d-luffy-special.webp"
+    "image": "assets/figures/banpresto-one-piece-25th-one-piece-battle-record-collection-monkey-d-luffy-special.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-25th-one-piece-battle-record-collection-monkey-d-luffy-special.webp"
   },
   {
     "id": "banpresto-one-piece-dx-figure",
@@ -3478,7 +3723,8 @@
       374
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+ONE+PIECE+DX+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-one-piece-dx-figure.webp"
+    "image": "assets/figures/banpresto-one-piece-dx-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-one-piece-dx-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-ai-hoshino-sign-is-b-figure",
@@ -3492,7 +3738,8 @@
       150
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+AI+HOSHINO+Sign+is+B+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-ai-hoshino-sign-is-b-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-ai-hoshino-sign-is-b-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-ai-hoshino-sign-is-b-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-ai-hoshino-wedding-dress-figure",
@@ -3506,7 +3753,8 @@
       340
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+AI+HOSHINO+Wedding+dress+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-ai-hoshino-wedding-dress-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-ai-hoshino-wedding-dress-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-ai-hoshino-wedding-dress-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-break-time-collection-akane-kurokawa-figure",
@@ -3520,7 +3768,8 @@
       286
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Oshi+no+Ko+Break+time+collection+Akane+Kurokawa+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-break-time-collection-akane-kurokawa-figure.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-break-time-collection-akane-kurokawa-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-break-time-collection-akane-kurokawa-figure.webp"
   },
   {
     "id": "banpresto-oshi-no-ko-ruby-figure-pop-in-2-ver",
@@ -3534,7 +3783,8 @@
       397
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%83%90%E3%83%B3%E3%83%97%E3%83%AC%E3%82%B9%E3%83%88+%E6%8E%A8%E3%81%97%E3%81%AE%E5%AD%90+%E3%83%AB%E3%83%93%E3%83%BC+%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E3%80%8CPOP+IN+2%E3%80%8Dver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-oshi-no-ko-ruby-figure-pop-in-2-ver.webp"
+    "image": "assets/figures/banpresto-oshi-no-ko-ruby-figure-pop-in-2-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-oshi-no-ko-ruby-figure-pop-in-2-ver.webp"
   },
   {
     "id": "banpresto-re-zero-starting-life-in-another-world-relax-time-elsa-granhilte-figure",
@@ -3548,7 +3798,8 @@
       937
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Re%3AZero+Starting+Life+in+Another+World+Relax+time+Elsa+Granhilte+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-re-zero-starting-life-in-another-world-relax-time-elsa-granhilte-figure.webp"
+    "image": "assets/figures/banpresto-re-zero-starting-life-in-another-world-relax-time-elsa-granhilte-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-re-zero-starting-life-in-another-world-relax-time-elsa-granhilte-figure.webp"
   },
   {
     "id": "banpresto-re-zero-starting-life-in-another-world-glitter-glamours-rem-maid-ver",
@@ -3562,7 +3813,8 @@
       928
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Re%3A%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E7%95%B0%E4%B8%96%E7%95%8C%E7%94%9F%E6%B4%BB+GLITTER%EF%BC%86GLAMOURS+REM+maid+ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-re-zero-starting-life-in-another-world-glitter-glamours-rem-maid-ver.webp"
+    "image": "assets/figures/banpresto-re-zero-starting-life-in-another-world-glitter-glamours-rem-maid-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-re-zero-starting-life-in-another-world-glitter-glamours-rem-maid-ver.webp"
   },
   {
     "id": "banpresto-sakamoto-days-sakamoto-taro-figure",
@@ -3576,7 +3828,8 @@
       283
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKAMOTO+DAYS+SAKAMOTO+TARO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakamoto-days-sakamoto-taro-figure.webp"
+    "image": "assets/figures/banpresto-sakamoto-days-sakamoto-taro-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakamoto-days-sakamoto-taro-figure.webp"
   },
   {
     "id": "banpresto-sakamoto-days-vibratio-stars-osaragi",
@@ -3590,7 +3843,8 @@
       212
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+SAKAMOTO+DAYS+VIBRATIO+STARS+OSARAGI%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sakamoto-days-vibratio-stars-osaragi.webp"
+    "image": "assets/figures/banpresto-sakamoto-days-vibratio-stars-osaragi.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sakamoto-days-vibratio-stars-osaragi.webp"
   },
   {
     "id": "banpresto-sanrio-fluffy-puffy-kuromi-figure",
@@ -3604,7 +3858,8 @@
       950
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+Sanrio+Fluffy+Puffy+Kuromi+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-sanrio-fluffy-puffy-kuromi-figure.webp"
+    "image": "assets/figures/banpresto-sanrio-fluffy-puffy-kuromi-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-sanrio-fluffy-puffy-kuromi-figure.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-espresto-majestic-wings-rimuru-tempest",
@@ -3618,7 +3873,8 @@
       931
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+ESPRESTO+Majestic+Wings+Rimuru+Tempest%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-espresto-majestic-wings-rimuru-tempest.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-espresto-majestic-wings-rimuru-tempest.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-espresto-majestic-wings-rimuru-tempest.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-guy-figure-vol-19",
@@ -3632,7 +3888,8 @@
       624
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+Guy+Figure+vol.19%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-figure-vol-19.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-figure-vol-19.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-guy-figure-vol-19.webp"
   },
   {
     "id": "banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-jura-tempest-federation",
@@ -3646,7 +3903,8 @@
       933
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+That+Time+I+Got+Reincarnated+as+a+Slime+Rimuru+Tempest+Jura+Tempest+Federation%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-jura-tempest-federation.webp"
+    "image": "assets/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-jura-tempest-federation.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-that-time-i-got-reincarnated-as-a-slime-rimuru-tempest-jura-tempest-federation.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-boc-z-mr-c-b-as-cap-b",
@@ -3660,7 +3918,8 @@
       138
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+BoC%E2%80%99z+Mr.+C.B.+as+CAP.+B%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z-mr-c-b-as-cap-b.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z-mr-c-b-as-cap-b.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-boc-z-mr-c-b-as-cap-b.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-boc-z-we-n-cheval-grand-as-marine-c-figure",
@@ -3674,7 +3933,8 @@
       511
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+BoC%E2%80%99z+we%5Cn+Cheval+Grand+as+MARINE%E3%83%BBC+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z-we-n-cheval-grand-as-marine-c-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z-we-n-cheval-grand-as-marine-c-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-boc-z-we-n-cheval-grand-as-marine-c-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-boc-z-we-n-verxina-as-queen-v-figure",
@@ -3688,7 +3948,8 @@
       510
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+BoC%E2%80%99z+we%5Cn+Verxina+as+Queen+V+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z-we-n-verxina-as-queen-v-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-boc-z-we-n-verxina-as-queen-v-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-boc-z-we-n-verxina-as-queen-v-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-fine-motion-figure",
@@ -3703,7 +3964,8 @@
       802
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Fine+Motion+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-fine-motion-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-fine-motion-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-fine-motion-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-gold-ship-figure",
@@ -3717,7 +3979,8 @@
       141
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Gold+Ship+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-gold-ship-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-gold-ship-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-gold-ship-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-mejiro-ryan-figure",
@@ -3731,7 +3994,8 @@
       840
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Mejiro+Ryan+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-mejiro-ryan-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-mejiro-ryan-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-mejiro-ryan-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-silence-suzuka-figure",
@@ -3745,7 +4009,8 @@
       354
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Silence+Suzuka+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-silence-suzuka-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-silence-suzuka-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-silence-suzuka-figure.webp"
   },
   {
     "id": "banpresto-umamusume-pretty-derby-tamamo-cross-figure",
@@ -3759,7 +4024,8 @@
       839
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22BANPRESTO+UMAMUSUME%3A+PRETTY+DERBY+Tamamo+Cross+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/banpresto-umamusume-pretty-derby-tamamo-cross-figure.webp"
+    "image": "assets/figures/banpresto-umamusume-pretty-derby-tamamo-cross-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/banpresto-umamusume-pretty-derby-tamamo-cross-figure.webp"
   },
   {
     "id": "epoch-sylvanian-families-b-31",
@@ -3773,7 +4039,8 @@
       1121
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+B-31%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-b-31.webp"
+    "image": "assets/figures/epoch-sylvanian-families-b-31.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-b-31.webp"
   },
   {
     "id": "epoch-sylvanian-families-chocolate-rabbit-family-fs-46-dollhouse-figures",
@@ -3787,7 +4054,8 @@
       145
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+Chocolate+Rabbit+Family+FS-46+Dollhouse+Figures%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-chocolate-rabbit-family-fs-46-dollhouse-figures.webp"
+    "image": "assets/figures/epoch-sylvanian-families-chocolate-rabbit-family-fs-46-dollhouse-figures.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-chocolate-rabbit-family-fs-46-dollhouse-figures.webp"
   },
   {
     "id": "epoch-sylvanian-families-i-113",
@@ -3801,7 +4069,8 @@
       206
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+I-113%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-i-113.webp"
+    "image": "assets/figures/epoch-sylvanian-families-i-113.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-i-113.webp"
   },
   {
     "id": "epoch-sylvanian-families-i-115",
@@ -3815,7 +4084,8 @@
       202
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+I-115%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-i-115.webp"
+    "image": "assets/figures/epoch-sylvanian-families-i-115.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-i-115.webp"
   },
   {
     "id": "epoch-sylvanian-families-ki-13",
@@ -3829,7 +4099,8 @@
       203
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+KI-13%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-ki-13.webp"
+    "image": "assets/figures/epoch-sylvanian-families-ki-13.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-ki-13.webp"
   },
   {
     "id": "epoch-sylvanian-families-persian-cat-mitsugo-chan-n-109",
@@ -3844,7 +4115,8 @@
       477
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+Persian+Cat+Mitsugo-chan+N-109%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-persian-cat-mitsugo-chan-n-109.webp"
+    "image": "assets/figures/epoch-sylvanian-families-persian-cat-mitsugo-chan-n-109.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-persian-cat-mitsugo-chan-n-109.webp"
   },
   {
     "id": "epoch-sylvanian-families-u-89",
@@ -3858,7 +4130,8 @@
       205
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22EPOCH+Sylvanian+Families+U-89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/epoch-sylvanian-families-u-89.webp"
+    "image": "assets/figures/epoch-sylvanian-families-u-89.webp",
+    "thumbnail": "assets/thumbnails/figures/epoch-sylvanian-families-u-89.webp"
   },
   {
     "id": "happy-kuji-haikyuu-shoyo-hinata-figure",
@@ -3872,7 +4145,8 @@
       277
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Happy+Kuji+Haikyuu%21%21+Shoyo+Hinata+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/happy-kuji-haikyuu-shoyo-hinata-figure.webp"
+    "image": "assets/figures/happy-kuji-haikyuu-shoyo-hinata-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/happy-kuji-haikyuu-shoyo-hinata-figure.webp"
   },
   {
     "id": "hatsune-miku-exceed-creative-figure-sweetsweets",
@@ -3886,7 +4160,8 @@
       396
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22HATSUNE+MIKU+Exceed+Creative+Figure+SweetSweets%22+official+collectible+figure+product+image",
-    "image": "assets/figures/hatsune-miku-exceed-creative-figure-sweetsweets.webp"
+    "image": "assets/figures/hatsune-miku-exceed-creative-figure-sweetsweets.webp",
+    "thumbnail": "assets/thumbnails/figures/hatsune-miku-exceed-creative-figure-sweetsweets.webp"
   },
   {
     "id": "here-ditail-oshi-no-ko-akane-kurokawa-figure",
@@ -3900,7 +4175,8 @@
       344
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Here+Ditail+Oshi+no+Ko+Akane+Kurokawa+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/here-ditail-oshi-no-ko-akane-kurokawa-figure.webp"
+    "image": "assets/figures/here-ditail-oshi-no-ko-akane-kurokawa-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/here-ditail-oshi-no-ko-akane-kurokawa-figure.webp"
   },
   {
     "id": "hg-1-144-o-gundam-type-a-c-o",
@@ -3914,7 +4190,8 @@
       948
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22HG+1%2F144+O+GUNDAM%EF%BC%88Type+A.C.O.%EF%BC%89%22+official+collectible+figure+product+image",
-    "image": "assets/figures/hg-1-144-o-gundam-type-a-c-o.webp"
+    "image": "assets/figures/hg-1-144-o-gundam-type-a-c-o.webp",
+    "thumbnail": "assets/thumbnails/figures/hg-1-144-o-gundam-type-a-c-o.webp"
   },
   {
     "id": "ichibankuji-demon-slayer-prize-a-tanjiro-kamado-figure",
@@ -3928,7 +4205,8 @@
       62
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+Demon+Slayer+Prize.A+TANJIRO+KAMADO+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-demon-slayer-prize-a-tanjiro-kamado-figure.webp"
+    "image": "assets/figures/ichibankuji-demon-slayer-prize-a-tanjiro-kamado-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-demon-slayer-prize-a-tanjiro-kamado-figure.webp"
   },
   {
     "id": "ichibankuji-demon-slayer-uzui-tengen",
@@ -3942,7 +4220,8 @@
       61
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+Demon+Slayer+UZUI+TENGEN%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-demon-slayer-uzui-tengen.webp"
+    "image": "assets/figures/ichibankuji-demon-slayer-uzui-tengen.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-demon-slayer-uzui-tengen.webp"
   },
   {
     "id": "ichibankuji-spy-family-extra-mission-prize-c-yor-forger-figure",
@@ -3956,7 +4235,8 @@
       132
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22ichibankuji+SPY%C3%97FAMILY+Extra+Mission+Prize+C.+YOR+FORGER+FIGURE%22+official+collectible+figure+product+image",
-    "image": "assets/figures/ichibankuji-spy-family-extra-mission-prize-c-yor-forger-figure.webp"
+    "image": "assets/figures/ichibankuji-spy-family-extra-mission-prize-c-yor-forger-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/ichibankuji-spy-family-extra-mission-prize-c-yor-forger-figure.webp"
   },
   {
     "id": "noodle-stopper-figure-overlord-albedo-sleepwear-ver",
@@ -3970,7 +4250,8 @@
       147
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E3%81%AC%E3%83%BC%E3%81%A9%E3%82%8B%E3%82%B9%E3%83%88%E3%83%83%E3%83%91%E3%83%BC%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E3%82%A2%E3%83%AB%E3%83%99%E3%83%89%E3%83%BB%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%A6%E3%82%A7%E3%82%A2ver.%22+official+collectible+figure+product+image",
-    "image": "assets/figures/noodle-stopper-figure-overlord-albedo-sleepwear-ver.webp"
+    "image": "assets/figures/noodle-stopper-figure-overlord-albedo-sleepwear-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/noodle-stopper-figure-overlord-albedo-sleepwear-ver.webp"
   },
   {
     "id": "re-zero-starting-life-in-another-world-sss-figure-emilia-another-color-ver",
@@ -3984,7 +4265,8 @@
       395
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Re%3A%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E7%95%B0%E4%B8%96%E7%95%8C%E7%94%9F%E6%B4%BB+SSS%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2+%E7%AB%A5%E8%A9%B1%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%BB%E3%82%A8%E3%83%9F%E3%83%AA%E3%82%A2%E3%83%BB%E7%9C%A0%E3%82%8A%E5%A7%AB+%E3%82%A2%E3%83%8A%E3%82%B6%E3%83%BC%E3%82%AB%E3%83%A9%E3%83%BCver.+%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%AF%E3%83%B3%E9%99%90%E5%AE%9A%E3%82%AB%E3%83%A9%E3%83%BC+AMU-PRZ18190%22+official+collectible+figure+product+image",
-    "image": "assets/figures/re-zero-starting-life-in-another-world-sss-figure-emilia-another-color-ver.webp"
+    "image": "assets/figures/re-zero-starting-life-in-another-world-sss-figure-emilia-another-color-ver.webp",
+    "thumbnail": "assets/thumbnails/figures/re-zero-starting-life-in-another-world-sss-figure-emilia-another-color-ver.webp"
   },
   {
     "id": "sanrio-characters-halloween-2025-bad-badtz-maru",
@@ -3998,7 +4280,8 @@
       153
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Sanrio+characters+HALLOWEEN+2025+BAD+BADTZ-MARU%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sanrio-characters-halloween-2025-bad-badtz-maru.webp"
+    "image": "assets/figures/sanrio-characters-halloween-2025-bad-badtz-maru.webp",
+    "thumbnail": "assets/thumbnails/figures/sanrio-characters-halloween-2025-bad-badtz-maru.webp"
   },
   {
     "id": "sega-demon-slayer-super-premium-figure-kamado-nezuko",
@@ -4012,7 +4295,8 @@
       118
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Demon+Slayer+SUPER+PREMIUM+FIGURE+KAMADO+NEZUKO%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-demon-slayer-super-premium-figure-kamado-nezuko.webp"
+    "image": "assets/figures/sega-demon-slayer-super-premium-figure-kamado-nezuko.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-demon-slayer-super-premium-figure-kamado-nezuko.webp"
   },
   {
     "id": "sega-luminasta-jujutsu-kaisen-suguru-geto-figure",
@@ -4026,7 +4310,8 @@
       843
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+Jujutsu+Kaisen+Suguru+Geto+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-jujutsu-kaisen-suguru-geto-figure.webp"
+    "image": "assets/figures/sega-luminasta-jujutsu-kaisen-suguru-geto-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-jujutsu-kaisen-suguru-geto-figure.webp"
   },
   {
     "id": "sega-luminasta-samurai-x-kenshin-himura",
@@ -4040,7 +4325,8 @@
       139
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Luminasta+SAMURAI+X+Kenshin+Himura%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-luminasta-samurai-x-kenshin-himura.webp"
+    "image": "assets/figures/sega-luminasta-samurai-x-kenshin-himura.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-luminasta-samurai-x-kenshin-himura.webp"
   },
   {
     "id": "sega-rascal-does-not-dream-of-bunny-girl-senpai-mai-sakurajima-casual-clothes",
@@ -4054,7 +4340,8 @@
       623
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Rascal+Does+Not+Dream+of+Bunny+Girl+Senpai+Mai+Sakurajima+casual+clothes%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-rascal-does-not-dream-of-bunny-girl-senpai-mai-sakurajima-casual-clothes.webp"
+    "image": "assets/figures/sega-rascal-does-not-dream-of-bunny-girl-senpai-mai-sakurajima-casual-clothes.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-rascal-does-not-dream-of-bunny-girl-senpai-mai-sakurajima-casual-clothes.webp"
   },
   {
     "id": "sega-re-zero-starting-life-in-another-world-super-premium-spm-rem",
@@ -4068,7 +4355,8 @@
       628
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+Re%3A+Zero+Starting+Life+in+Another+World+Super+Premium%EF%BC%88SPM%EF%BC%89REM%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-re-zero-starting-life-in-another-world-super-premium-spm-rem.webp"
+    "image": "assets/figures/sega-re-zero-starting-life-in-another-world-super-premium-spm-rem.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-re-zero-starting-life-in-another-world-super-premium-spm-rem.webp"
   },
   {
     "id": "sega-sword-art-online-high-grade-figure-asuna",
@@ -4082,7 +4370,8 @@
       126
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22SEGA+SWORD+ART+ONLINE+High-Grade+Figure+Asuna%22+official+collectible+figure+product+image",
-    "image": "assets/figures/sega-sword-art-online-high-grade-figure-asuna.webp"
+    "image": "assets/figures/sega-sword-art-online-high-grade-figure-asuna.webp",
+    "thumbnail": "assets/thumbnails/figures/sega-sword-art-online-high-grade-figure-asuna.webp"
   },
   {
     "id": "taito-frieren-beyond-journey-s-end-coreful-figure-frieren",
@@ -4096,7 +4385,8 @@
       148
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22TAITO+Frieren%3A+Beyond+Journey%E2%80%99s+End+Coreful+Figure+FRIEREN%22+official+collectible+figure+product+image",
-    "image": "assets/figures/taito-frieren-beyond-journey-s-end-coreful-figure-frieren.webp"
+    "image": "assets/figures/taito-frieren-beyond-journey-s-end-coreful-figure-frieren.webp",
+    "thumbnail": "assets/thumbnails/figures/taito-frieren-beyond-journey-s-end-coreful-figure-frieren.webp"
   },
   {
     "id": "trio-try-it-figure-hatsune-miku-amu-prz17296",
@@ -4110,7 +4400,8 @@
       125
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Trio-Try-iT+Figure+HATSUNE+MIKU+AMU-PRZ17296%22+official+collectible+figure+product+image",
-    "image": "assets/figures/trio-try-it-figure-hatsune-miku-amu-prz17296.webp"
+    "image": "assets/figures/trio-try-it-figure-hatsune-miku-amu-prz17296.webp",
+    "thumbnail": "assets/thumbnails/figures/trio-try-it-figure-hatsune-miku-amu-prz17296.webp"
   },
   {
     "id": "trio-try-it-oshi-no-ko-ai-hoshino-figure",
@@ -4124,7 +4415,8 @@
       352
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Trio-Try-iT+Oshi+no+Ko+Ai+Hoshino+Figure%22+official+collectible+figure+product+image",
-    "image": "assets/figures/trio-try-it-oshi-no-ko-ai-hoshino-figure.webp"
+    "image": "assets/figures/trio-try-it-oshi-no-ko-ai-hoshino-figure.webp",
+    "thumbnail": "assets/thumbnails/figures/trio-try-it-oshi-no-ko-ai-hoshino-figure.webp"
   },
   {
     "id": "trio-try-it-umamusume-pretty-derby-admire-vega-figure-amu-prz20091",
@@ -4138,7 +4430,8 @@
       726
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22Trio-Try-iT+UMAMUSUME%3A+PRETTY+DERBY+Admire+Vega+Figure+AMU-PRZ20091%22+official+collectible+figure+product+image",
-    "image": "assets/figures/trio-try-it-umamusume-pretty-derby-admire-vega-figure-amu-prz20091.webp"
+    "image": "assets/figures/trio-try-it-umamusume-pretty-derby-admire-vega-figure-amu-prz20091.webp",
+    "thumbnail": "assets/thumbnails/figures/trio-try-it-umamusume-pretty-derby-admire-vega-figure-amu-prz20091.webp"
   },
   {
     "id": "prize-f",
@@ -4152,6 +4445,7 @@
       1248
     ],
     "imageSource": "https://www.bing.com/images/search?q=%22%E2%91%AC+F%E8%B3%9E+%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88%EF%BC%88%E3%83%8F%E3%83%81%E3%83%AF%E3%83%AC%EF%BC%89%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%22+official+collectible+figure+product+image",
-    "image": "assets/figures/prize-f.webp"
+    "image": "assets/figures/prize-f.webp",
+    "thumbnail": "assets/thumbnails/figures/prize-f.webp"
   }
 ]

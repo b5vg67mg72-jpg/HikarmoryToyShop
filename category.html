@@ -188,7 +188,7 @@
         title:'Gunpla Kits',
         intro:'Authentic Japanese model kits selected for builders and collectors, from accessible builds to display-grade releases.',
         heading:'Plastic Model Kits',
-        data:'gunpla-products.json?v=20261215',
+        data:'gunpla-products.json?v=photos20261231',
         searchPlaceholder:'Search model kits',
         searchLabel:'Search model kits',
         emptyTitle:'No matching model kits.'
@@ -197,7 +197,7 @@
         title:'Tamiya',
         intro:'Authentic Tamiya scale model kits for builders and collectors.',
         heading:'Tamiya Model Kits',
-        data:'tamiya-products.json',
+        data:'tamiya-products.json?v=photos20261231',
         searchPlaceholder:'Search Tamiya',
         searchLabel:'Search Tamiya',
         emptyTitle:'No matching Tamiya products.'
@@ -206,7 +206,7 @@
         title:'Figures',
         intro:'Japanese character figures selected for sculpt, finish and shelf presence.',
         heading:'Collectible Figures',
-        data:'figure-products.json',
+        data:'figure-products.json?v=photos20261231',
         searchPlaceholder:'Search figures',
         searchLabel:'Search figures',
         emptyTitle:'No matching figures.'
@@ -215,7 +215,7 @@
         title:'Others',
         intro:'More collectibles from Hikarmory.',
         heading:'Other Collectibles',
-        data:'others-products.json?v=others2',
+        data:'others-products.json?v=photos20261231',
         searchPlaceholder:'Search other collectibles',
         searchLabel:'Search other collectibles',
         emptyTitle:'No products here yet.',
@@ -225,7 +225,7 @@
         title:'Beyblade',
         intro:'Authentic Takara Tomy Beyblade X releases across the Unique, Basic and Custom Lines. Prices are shown in USD.',
         heading:'Beyblade X Catalog',
-        data:'beyblade-products.json',
+        data:'beyblade-products.json?v=photos20261231',
         searchPlaceholder:'Search Beyblade',
         searchLabel:'Search Beyblade',
         emptyTitle:'No matching Beyblade products.',
@@ -313,7 +313,7 @@
         const stockClass = product.stock === 0 ? 'sold' : '';
         const price = product.price == null ? 'Price unavailable' : formatPrice(product.price);
         const action = hasStock && !product.stock ? `<button class="restock-request" type="button" data-restock-request="${escapeHTML(product.id)}">Request restock</button>` : `<button class="add-to-cart" type="button" data-add-to-cart="${escapeHTML(product.id)}">Add to cart</button>`;
-        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.image)}?v=20261123c" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div><span class="price">${price}</span>${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
+        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.thumbnail || product.image)}?v=20261231" data-original="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div><span class="price">${price}</span>${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
       }).join('');
     };
     stockOnly.checked = new URLSearchParams(location.search).get('stock') === '1';
@@ -387,6 +387,6 @@
     });
     fetch(current.data).then(response => { if (!response.ok) throw new Error('Product data unavailable'); return response.json(); }).then(data => { products = data; render(); renderCart(); }).catch(() => { count.textContent = 'Products unavailable'; grid.innerHTML = '<div class="empty"><div><div class="empty-mark">◇</div><h2>Catalog unavailable.</h2><p>Please try again shortly.</p></div></div>'; renderCart(); });
   </script>
-<script src="image-viewer.js"></script>
+<script src="image-viewer.js?v=20261231"></script>
 </body>
 </html>

@@ -9,7 +9,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-20%22+Beyblade+X+Starter+Glory+Valkyrie+LF+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-20.webp"
+    "image": "assets/beyblade/ux-20.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-20.webp"
   },
   {
     "id": "ux-19",
@@ -21,7 +22,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-19%22+Beyblade+X+Starter+Bullet+Griffin+H+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-19.webp"
+    "image": "assets/beyblade/ux-19.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-19.webp"
   },
   {
     "id": "ux-01",
@@ -33,7 +35,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-01%22+Beyblade+X+Starter+Dran+Buster+1-60A+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-01.webp"
+    "image": "assets/beyblade/ux-01.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-01.webp"
   },
   {
     "id": "ux-03",
@@ -45,7 +48,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-03%22+Beyblade+X+Booster+Wizard+Rod+5-70DB+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-03.webp"
+    "image": "assets/beyblade/ux-03.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-03.webp"
   },
   {
     "id": "ux-08",
@@ -57,7 +61,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-08%22+Beyblade+X+Starter+Silver+Wolf+3-80FB+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-08.webp"
+    "image": "assets/beyblade/ux-08.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-08.webp"
   },
   {
     "id": "ux-11",
@@ -69,7 +74,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-11%22+Beyblade+X+Starter+Impact+Drake+9-60LR+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-11.webp"
+    "image": "assets/beyblade/ux-11.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-11.webp"
   },
   {
     "id": "ux-14",
@@ -81,7 +87,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-14%22+Beyblade+X+Starter+Scorpio+Spear+0-70Z+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-14.webp"
+    "image": "assets/beyblade/ux-14.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-14.webp"
   },
   {
     "id": "ux-17",
@@ -93,7 +100,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=%22UX-17%22+Beyblade+X+Starter+Meteo+Dragoon+3-70J+Takara+Tomy+official+product",
-    "image": "assets/beyblade/ux-17.webp"
+    "image": "assets/beyblade/ux-17.webp",
+    "thumbnail": "assets/thumbnails/beyblade/ux-17.webp"
   },
   {
     "id": "bx-49",
@@ -105,7 +113,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=BX-49+Dran+Strike+4-50FF+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/bx-49.webp"
+    "image": "assets/beyblade/bx-49.webp",
+    "thumbnail": "assets/thumbnails/beyblade/bx-49.webp"
   },
   {
     "id": "bx-50",
@@ -117,7 +126,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=BX-50+Heaven%27s+Ring+0-8DS+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/bx-50.webp"
+    "image": "assets/beyblade/bx-50.webp",
+    "thumbnail": "assets/thumbnails/beyblade/bx-50.webp"
   },
   {
     "id": "bx-34",
@@ -129,7 +139,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=BX-34+Cobalt+Dragoon+2-60C+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/bx-34.webp"
+    "image": "assets/beyblade/bx-34.webp",
+    "thumbnail": "assets/thumbnails/beyblade/bx-34.webp"
   },
   {
     "id": "bx-23",
@@ -141,7 +152,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=BX-23+Phoenix+Wing+9-60GF+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/bx-23.webp"
+    "image": "assets/beyblade/bx-23.webp",
+    "thumbnail": "assets/thumbnails/beyblade/bx-23.webp"
   },
   {
     "id": "bx-44",
@@ -153,7 +165,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=BX-44+Tricera+Press+M-85BS+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/bx-44.webp"
+    "image": "assets/beyblade/bx-44.webp",
+    "thumbnail": "assets/thumbnails/beyblade/bx-44.webp"
   },
   {
     "id": "bx-45",
@@ -165,7 +178,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=BX-45+Samurai+Calibur+6-70M+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/bx-45.webp"
+    "image": "assets/beyblade/bx-45.webp",
+    "thumbnail": "assets/thumbnails/beyblade/bx-45.webp"
   },
   {
     "id": "cx-13",
@@ -177,7 +191,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-13+Bahamut+Blitz+BK1-50I+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-13.webp"
+    "image": "assets/beyblade/cx-13.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-13.webp"
   },
   {
     "id": "cx-14",
@@ -189,7 +204,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-14+Knight+Fortress+GV8-70UN+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-14.webp"
+    "image": "assets/beyblade/cx-14.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-14.webp"
   },
   {
     "id": "cx-15",
@@ -201,7 +217,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-15+Ragna+Rage+FE4-55Y+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-15.webp"
+    "image": "assets/beyblade/cx-15.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-15.webp"
   },
   {
     "id": "cx-16",
@@ -213,7 +230,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-16+Start+Dash+Set+C+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-16.webp"
+    "image": "assets/beyblade/cx-16.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-16.webp"
   },
   {
     "id": "cx-17",
@@ -225,7 +243,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-17+Unicorn+Delta+PO3-60GU+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-17.webp"
+    "image": "assets/beyblade/cx-17.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-17.webp"
   },
   {
     "id": "cx-18",
@@ -237,7 +256,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-18+Brachio+Whip+OW5-70Nr+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-18.webp"
+    "image": "assets/beyblade/cx-18.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-18.webp"
   },
   {
     "id": "cx-01",
@@ -249,7 +269,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-01+Dran+Brave+S6-60V+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-01.webp"
+    "image": "assets/beyblade/cx-01.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-01.webp"
   },
   {
     "id": "cx-02",
@@ -261,7 +282,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-02+Wizard+Arc+R4-55LO+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-02.webp"
+    "image": "assets/beyblade/cx-02.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-02.webp"
   },
   {
     "id": "cx-07",
@@ -273,7 +295,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-07+Pegasus+Blast+ATr+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-07.webp"
+    "image": "assets/beyblade/cx-07.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-07.webp"
   },
   {
     "id": "cx-09",
@@ -285,7 +308,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-09+Sol+Eclipse+D5-70TK+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-09.webp"
+    "image": "assets/beyblade/cx-09.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-09.webp"
   },
   {
     "id": "cx-10",
@@ -297,7 +321,8 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-10+Wolf+Hunt+F0-60DB+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-10.webp"
+    "image": "assets/beyblade/cx-10.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-10.webp"
   },
   {
     "id": "cx-12",
@@ -309,6 +334,7 @@
     "priceMultiplier": 2,
     "exchangeRateJPYToUSD": 0.0062501,
     "imageSource": "https://www.bing.com/images/search?q=CX-12+Phoenix+Flare+Z9-80WW+Beyblade+X+Takara+Tomy",
-    "image": "assets/beyblade/cx-12.webp"
+    "image": "assets/beyblade/cx-12.webp",
+    "thumbnail": "assets/thumbnails/beyblade/cx-12.webp"
   }
 ]

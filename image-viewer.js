@@ -15,7 +15,7 @@
     const source = button.querySelector('img');
     if (!source) return;
     trigger = button;
-    photo.src = source.currentSrc || source.src;
+    photo.src = source.dataset.original || source.currentSrc || source.src;
     photo.alt = source.alt;
     photo.classList.remove('zoomed');
     viewer.querySelector('h2').textContent = source.alt;

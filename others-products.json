@@ -12,7 +12,8 @@
       1448
     ],
     "imageSource": "https://www.bing.com/images/search?q=30MM+ARMORED+CORE+%E2%85%A5+FIRES+OF+RUBICON+NIGHTFALL+%2F+Raven+plastic+model+kit+product+image",
-    "image": "assets/products/30mm-armored-core-fires-of-rubicon-nightfall-raven.webp"
+    "image": "assets/products/30mm-armored-core-fires-of-rubicon-nightfall-raven.webp",
+    "thumbnail": "assets/thumbnails/products/30mm-armored-core-fires-of-rubicon-nightfall-raven.webp"
   },
   {
     "id": "aoshima-1-24-terrano",
@@ -26,7 +27,8 @@
       1506
     ],
     "imageSource": "https://www.bing.com/images/search?q=AOSHIMA+1%2F24+TERRANO+plastic+model+kit+product+image",
-    "image": "assets/products/aoshima-1-24-terrano.webp"
+    "image": "assets/products/aoshima-1-24-terrano.webp",
+    "thumbnail": "assets/thumbnails/products/aoshima-1-24-terrano.webp"
   },
   {
     "id": "aoshima-1-32-snap-kit-suzuki-ja11-jimny-custom-wheel-olive-green",
@@ -40,7 +42,8 @@
       1505
     ],
     "imageSource": "https://www.bing.com/images/search?q=AOSHIMA+1%2F32+SNAP+KIT+SUZUKI+JA11+Jimny+Custom+Wheel%EF%BC%88Olive+Green%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/aoshima-1-32-snap-kit-suzuki-ja11-jimny-custom-wheel-olive-green.webp"
+    "image": "assets/products/aoshima-1-32-snap-kit-suzuki-ja11-jimny-custom-wheel-olive-green.webp",
+    "thumbnail": "assets/thumbnails/products/aoshima-1-32-snap-kit-suzuki-ja11-jimny-custom-wheel-olive-green.webp"
   },
   {
     "id": "bandai-30mf-liber-priest",
@@ -54,7 +57,8 @@
       162
     ],
     "imageSource": "https://www.bing.com/images/search?q=BANDAI+30MF+LIBER+PRIEST+plastic+model+kit+product+image",
-    "image": "assets/products/bandai-30mf-liber-priest.webp"
+    "image": "assets/products/bandai-30mf-liber-priest.webp",
+    "thumbnail": "assets/thumbnails/products/bandai-30mf-liber-priest.webp"
   },
   {
     "id": "hasegawa-hobby-kits-1-72-f-14a-tomcat-atlantic-fleet-squadrons-u-s-navy-carrier-borne-fighter",
@@ -68,6 +72,7 @@
       1531
     ],
     "imageSource": "https://www.bing.com/images/search?q=HASEGAWA+Hobby+kits+1%2F72+F-14A+TOMCAT+Atlantic+Fleet+Squadrons%EF%BC%88U.S.+NAVY+CARRIER-BORNE+FIGHTER%EF%BC%89+plastic+model+kit+product+image",
-    "image": "assets/products/hasegawa-hobby-kits-1-72-f-14a-tomcat-atlantic-fleet-squadrons-u-s-navy-carrier-borne-fighter.webp"
+    "image": "assets/products/hasegawa-hobby-kits-1-72-f-14a-tomcat-atlantic-fleet-squadrons-u-s-navy-carrier-borne-fighter.webp",
+    "thumbnail": "assets/thumbnails/products/hasegawa-hobby-kits-1-72-f-14a-tomcat-atlantic-fleet-squadrons-u-s-navy-carrier-borne-fighter.webp"
   }
 ]
