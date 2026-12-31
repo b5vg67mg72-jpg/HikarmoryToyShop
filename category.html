@@ -140,7 +140,7 @@
       <div class="catalog-head"><h2 id="catalogTitle">Plastic Model Kits</h2><span class="count" id="productCount">Loading products</span></div>
       <p><a href="search.html">Search all collections →</a></p>
       <div class="toolbar"><input class="search" id="productSearch" type="search" placeholder="Search model kits" aria-label="Search model kits"><label class="stock-filter"><input id="stockOnly" type="checkbox"> In stock only</label></div>
-      <div class="figure-filters" id="figureFilters" hidden aria-label="Figure categories"><button class="figure-filter active" type="button" data-figure-group="all">All Figures</button><button class="figure-filter" type="button" data-figure-group="spy-family">Spy×Family</button><button class="figure-filter" type="button" data-figure-group="sanrio">Sanrio</button><button class="figure-filter" type="button" data-figure-group="other">Other Figures</button></div>
+      <div class="figure-filters" id="figureFilters" hidden aria-label="Figure categories"><button class="figure-filter active" type="button" data-figure-group="all">All Figures</button><button class="figure-filter" type="button" data-figure-group="spy-family">Spy×Family</button><button class="figure-filter" type="button" data-figure-group="sanrio">Sanrio</button><button class="figure-filter" type="button" data-figure-group="gundam">Gundam</button><button class="figure-filter" type="button" data-figure-group="demon-slayer">Demon Slayer</button><button class="figure-filter" type="button" data-figure-group="one-piece">One Piece</button><button class="figure-filter" type="button" data-figure-group="oshi-no-ko">Oshi no Ko</button><button class="figure-filter" type="button" data-figure-group="uma-musume">Uma Musume</button><button class="figure-filter" type="button" data-figure-group="sylvanian">Sylvanian Families</button><button class="figure-filter" type="button" data-figure-group="jujutsu-kaisen">Jujutsu Kaisen</button><button class="figure-filter" type="button" data-figure-group="re-zero">Re:Zero</button><button class="figure-filter" type="button" data-figure-group="hatsune-miku">Hatsune Miku</button><button class="figure-filter" type="button" data-figure-group="hololive">Hololive</button><button class="figure-filter" type="button" data-figure-group="jojo">JOJO’s Bizarre Adventure</button><button class="figure-filter" type="button" data-figure-group="sakamoto-days">SAKAMOTO DAYS</button><button class="figure-filter" type="button" data-figure-group="other">Other Figures</button></div>
       <div class="products" id="productGrid"></div>
       <nav class="pagination" id="pagination" aria-label="Product pages" hidden></nav>
     </section>
@@ -193,7 +193,7 @@
         title:'Gunpla Kits',
         intro:'Authentic Japanese model kits selected for builders and collectors, from accessible builds to display-grade releases.',
         heading:'Plastic Model Kits',
-        data:'gunpla-products.json?v=photos20261231k',
+        data:'gunpla-products.json?v=photos20261231l',
         searchPlaceholder:'Search model kits',
         searchLabel:'Search model kits',
         emptyTitle:'No matching model kits.'
@@ -202,7 +202,7 @@
         title:'Tamiya',
         intro:'Authentic Tamiya scale model kits for builders and collectors.',
         heading:'Tamiya Model Kits',
-        data:'tamiya-products.json?v=photos20261231k',
+        data:'tamiya-products.json?v=photos20261231l',
         searchPlaceholder:'Search Tamiya',
         searchLabel:'Search Tamiya',
         emptyTitle:'No matching Tamiya products.'
@@ -211,7 +211,7 @@
         title:'Figures',
         intro:'Japanese character figures selected for sculpt, finish and shelf presence.',
         heading:'Collectible Figures',
-        data:'figure-products.json?v=photos20261231k',
+        data:'figure-products.json?v=photos20261231l',
         searchPlaceholder:'Search figures',
         searchLabel:'Search figures',
         emptyTitle:'No matching figures.'
@@ -220,7 +220,7 @@
         title:'Others',
         intro:'More collectibles from Hikarmory.',
         heading:'Other Collectibles',
-        data:'others-products.json?v=photos20261231k',
+        data:'others-products.json?v=photos20261231l',
         searchPlaceholder:'Search other collectibles',
         searchLabel:'Search other collectibles',
         emptyTitle:'No products here yet.',
@@ -230,7 +230,7 @@
         title:'Beyblade',
         intro:'Authentic Takara Tomy Beyblade X releases across the Unique, Basic and Custom Lines. Prices are shown in USD.',
         heading:'Beyblade X Catalog',
-        data:'beyblade-products.json?v=photos20261231k',
+        data:'beyblade-products.json?v=photos20261231l',
         searchPlaceholder:'Search Beyblade',
         searchLabel:'Search Beyblade',
         emptyTitle:'No matching Beyblade products.',
@@ -314,11 +314,24 @@
       const matchesFigureGroup = product => {
         if (catalogKey !== 'figure' || figureGroup === 'all') return true;
         const text = `${product.name} ${product.series || ''} ${product.japaneseName || ''} ${product.japaneseSeries || ''}`.toLocaleLowerCase();
-        const spy = text.includes('spy') || text.includes('\u30b9\u30d1\u30a4\u30d5\u30a1\u30df\u30ea\u30fc');
-        const sanrio = text.includes('sanrio') || text.includes('\u30b5\u30f3\u30ea\u30aa') || /hello kitty|kuromi|my melody|pompompurin|cinnamoroll|bad badtz|\u30cf\u30ed\u30fc\u30ad\u30c6\u30a3|\u30af\u30ed\u30df|\u30de\u30a4\u30e1\u30ed\u30c7\u30a3|\u30dd\u30e0\u30dd\u30e0\u30d7\u30ea\u30f3|\u30b7\u30ca\u30e2\u30ed\u30fc\u30eb|\u30d0\u30c3\u30c9\u3070\u3064\u4e38/.test(text);
-        if (figureGroup === 'spy-family') return spy;
-        if (figureGroup === 'sanrio') return sanrio;
-        return !spy && !sanrio;
+        const groups = {
+          'spy-family': ['spy', '\u30b9\u30d1\u30a4\u30d5\u30a1\u30df\u30ea\u30fc'],
+          sanrio: ['sanrio', '\u30b5\u30f3\u30ea\u30aa', 'hello kitty', 'kuromi', 'my melody', 'pompompurin', 'cinnamoroll', '\u30cf\u30ed\u30fc\u30ad\u30c6\u30a3', '\u30af\u30ed\u30df', '\u30de\u30a4\u30e1\u30ed\u30c7\u30a3', '\u30dd\u30e0\u30dd\u30e0\u30d7\u30ea\u30f3', '\u30b7\u30ca\u30e2\u30ed\u30fc\u30eb'],
+          gundam: ['gundam', '\u30ac\u30f3\u30c0\u30e0'],
+          'demon-slayer': ['demon slayer', '\u9b3c\u6ec5\u306e\u5203'],
+          'one-piece': ['one piece', '\u30ef\u30f3\u30d4\u30fc\u30b9'],
+          'oshi-no-ko': ['oshi no ko', '\u63a8\u3057\u306e\u5b50'],
+          'uma-musume': ['uma musume', '\u30a6\u30de\u5a18'],
+          sylvanian: ['sylvanian', '\u30b7\u30eb\u30d0\u30cb\u30a2'],
+          'jujutsu-kaisen': ['jujutsu kaisen', '\u546a\u8853\u5efb\u6226'],
+          're-zero': ['re:zero', 're: zero', '\u30ea\u30bc\u30ed'],
+          'hatsune-miku': ['hatsune miku', '\u521d\u97f3\u30df\u30af'],
+          hololive: ['hololive', '\u30db\u30ed\u30e9\u30a4\u30d6'],
+          jojo: ['jojo', 'jojo’s', 'jojo\u2019s', '\u30b8\u30e7\u30b8\u30e7'],
+          'sakamoto-days': ['sakamoto days', '\u30b5\u30ab\u30e2\u30c8\u30c7\u30a4\u30ba']
+        };
+        if (figureGroup === 'other') return !Object.values(groups).some(needles => needles.some(needle => text.includes(needle)));
+        return (groups[figureGroup] || []).some(needle => text.includes(needle));
       };
       const visible = products.filter(product => matchesFigureGroup(product) && (current.showStock === false || !stockOnly.checked || product.stock > 0) && (!term || `${product.name} ${product.japaneseName || ''} ${product.series || ''} ${product.japaneseSeries || ''} ${product.sku || ''}`.toLocaleLowerCase().includes(term)));
       const paged = pagination.render(visible);
@@ -330,7 +343,7 @@
         const stockClass = product.stock === 0 ? 'sold' : '';
         const price = product.catalogOnly ? '' : product.price == null ? 'Price unavailable' : formatPrice(product.price);
         const action = product.catalogOnly ? '' : hasStock && !product.stock ? `<button class="restock-request" type="button" data-restock-request="${escapeHTML(product.id)}">Request restock</button>` : `<button class="add-to-cart" type="button" data-add-to-cart="${escapeHTML(product.id)}">Add to cart</button>`;
-        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.thumbnail || product.image)}?v=20261231k" data-original="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div>${price ? `<span class="price">${price}</span>` : ''}${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
+        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.thumbnail || product.image)}?v=20261231l" data-original="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div>${price ? `<span class="price">${price}</span>` : ''}${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
       }).join('');
     };
     stockOnly.checked = new URLSearchParams(location.search).get('stock') === '1';
