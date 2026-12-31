@@ -41,6 +41,10 @@
     .stock-filter { display:flex; align-items:center; gap:9px; color:#918d92; font-size:10px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; white-space:nowrap; cursor:pointer; }
     .stock-filter[hidden] { display:none; }
     .stock-filter input { accent-color:var(--red); }
+    .figure-filters { display:flex; flex-wrap:wrap; gap:9px; margin-top:22px; }
+    .figure-filters[hidden] { display:none; }
+    .figure-filter { min-height:34px; padding:0 13px; border:1px solid #454348; background:transparent; color:#aaa6aa; font:inherit; font-size:10px; font-weight:700; letter-spacing:1px; text-transform:uppercase; cursor:pointer; }
+    .figure-filter:hover,.figure-filter.active { border-color:var(--red); background:var(--red); color:#fff; }
     .products { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:42px 24px; margin-top:38px; }
     .product { min-width:0; position:relative; }
     .product-image { width:100%; aspect-ratio:1 / 1; position:relative; overflow:hidden; display:block; background:#f2f0eb; border:1px solid #d8d4cd; }
@@ -136,6 +140,7 @@
       <div class="catalog-head"><h2 id="catalogTitle">Plastic Model Kits</h2><span class="count" id="productCount">Loading products</span></div>
       <p><a href="search.html">Search all collections →</a></p>
       <div class="toolbar"><input class="search" id="productSearch" type="search" placeholder="Search model kits" aria-label="Search model kits"><label class="stock-filter"><input id="stockOnly" type="checkbox"> In stock only</label></div>
+      <div class="figure-filters" id="figureFilters" hidden aria-label="Figure categories"><button class="figure-filter active" type="button" data-figure-group="all">All Figures</button><button class="figure-filter" type="button" data-figure-group="spy-family">Spy×Family</button><button class="figure-filter" type="button" data-figure-group="sanrio">Sanrio</button><button class="figure-filter" type="button" data-figure-group="other">Other Figures</button></div>
       <div class="products" id="productGrid"></div>
       <nav class="pagination" id="pagination" aria-label="Product pages" hidden></nav>
     </section>
@@ -188,7 +193,7 @@
         title:'Gunpla Kits',
         intro:'Authentic Japanese model kits selected for builders and collectors, from accessible builds to display-grade releases.',
         heading:'Plastic Model Kits',
-        data:'gunpla-products.json?v=photos20261231j',
+        data:'gunpla-products.json?v=photos20261231k',
         searchPlaceholder:'Search model kits',
         searchLabel:'Search model kits',
         emptyTitle:'No matching model kits.'
@@ -197,7 +202,7 @@
         title:'Tamiya',
         intro:'Authentic Tamiya scale model kits for builders and collectors.',
         heading:'Tamiya Model Kits',
-        data:'tamiya-products.json?v=photos20261231j',
+        data:'tamiya-products.json?v=photos20261231k',
         searchPlaceholder:'Search Tamiya',
         searchLabel:'Search Tamiya',
         emptyTitle:'No matching Tamiya products.'
@@ -206,7 +211,7 @@
         title:'Figures',
         intro:'Japanese character figures selected for sculpt, finish and shelf presence.',
         heading:'Collectible Figures',
-        data:'figure-products.json?v=photos20261231j',
+        data:'figure-products.json?v=photos20261231k',
         searchPlaceholder:'Search figures',
         searchLabel:'Search figures',
         emptyTitle:'No matching figures.'
@@ -215,7 +220,7 @@
         title:'Others',
         intro:'More collectibles from Hikarmory.',
         heading:'Other Collectibles',
-        data:'others-products.json?v=photos20261231j',
+        data:'others-products.json?v=photos20261231k',
         searchPlaceholder:'Search other collectibles',
         searchLabel:'Search other collectibles',
         emptyTitle:'No products here yet.',
@@ -225,7 +230,7 @@
         title:'Beyblade',
         intro:'Authentic Takara Tomy Beyblade X releases across the Unique, Basic and Custom Lines. Prices are shown in USD.',
         heading:'Beyblade X Catalog',
-        data:'beyblade-products.json?v=photos20261231j',
+        data:'beyblade-products.json?v=photos20261231k',
         searchPlaceholder:'Search Beyblade',
         searchLabel:'Search Beyblade',
         emptyTitle:'No matching Beyblade products.',
@@ -251,6 +256,9 @@
     const search = document.querySelector('#productSearch');
     search.value = new URLSearchParams(location.search).get('q') || '';
     const stockOnly = document.querySelector('#stockOnly');
+    const figureFilters = document.querySelector('#figureFilters');
+    let figureGroup = new URLSearchParams(location.search).get('figureGroup') || 'all';
+    if (catalogKey === 'figure') figureFilters.hidden = false;
     const cartDrawer = document.querySelector('#cartDrawer');
     const cartOverlay = document.querySelector('#cartOverlay');
     const cartItems = document.querySelector('#cartItems');
@@ -303,7 +311,16 @@
     const pagination = createProductPagination(document.querySelector('#pagination'), () => render());
     const render = () => {
       const term = search.value.trim().toLocaleLowerCase();
-      const visible = products.filter(product => (current.showStock === false || !stockOnly.checked || product.stock > 0) && (!term || `${product.name} ${product.japaneseName || ''} ${product.series || ''} ${product.japaneseSeries || ''} ${product.sku || ''}`.toLocaleLowerCase().includes(term)));
+      const matchesFigureGroup = product => {
+        if (catalogKey !== 'figure' || figureGroup === 'all') return true;
+        const text = `${product.name} ${product.series || ''} ${product.japaneseName || ''} ${product.japaneseSeries || ''}`.toLocaleLowerCase();
+        const spy = text.includes('spy') || text.includes('\u30b9\u30d1\u30a4\u30d5\u30a1\u30df\u30ea\u30fc');
+        const sanrio = text.includes('sanrio') || text.includes('\u30b5\u30f3\u30ea\u30aa') || /hello kitty|kuromi|my melody|pompompurin|cinnamoroll|bad badtz|\u30cf\u30ed\u30fc\u30ad\u30c6\u30a3|\u30af\u30ed\u30df|\u30de\u30a4\u30e1\u30ed\u30c7\u30a3|\u30dd\u30e0\u30dd\u30e0\u30d7\u30ea\u30f3|\u30b7\u30ca\u30e2\u30ed\u30fc\u30eb|\u30d0\u30c3\u30c9\u3070\u3064\u4e38/.test(text);
+        if (figureGroup === 'spy-family') return spy;
+        if (figureGroup === 'sanrio') return sanrio;
+        return !spy && !sanrio;
+      };
+      const visible = products.filter(product => matchesFigureGroup(product) && (current.showStock === false || !stockOnly.checked || product.stock > 0) && (!term || `${product.name} ${product.japaneseName || ''} ${product.series || ''} ${product.japaneseSeries || ''} ${product.sku || ''}`.toLocaleLowerCase().includes(term)));
       const paged = pagination.render(visible);
       count.textContent = visible.length ? `${paged.start}–${paged.end} of ${visible.length} products` : '0 products';
       if (!visible.length) { grid.innerHTML = `<div class="empty"><div><div class="empty-mark">◇</div><h2>${current.emptyTitle}</h2><p>${current.emptyMessage || 'Try a different search term or show sold-out products.'}</p></div></div>`; return; }
@@ -313,7 +330,7 @@
         const stockClass = product.stock === 0 ? 'sold' : '';
         const price = product.catalogOnly ? '' : product.price == null ? 'Price unavailable' : formatPrice(product.price);
         const action = product.catalogOnly ? '' : hasStock && !product.stock ? `<button class="restock-request" type="button" data-restock-request="${escapeHTML(product.id)}">Request restock</button>` : `<button class="add-to-cart" type="button" data-add-to-cart="${escapeHTML(product.id)}">Add to cart</button>`;
-        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.thumbnail || product.image)}?v=20261231j" data-original="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div>${price ? `<span class="price">${price}</span>` : ''}${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
+        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.thumbnail || product.image)}?v=20261231k" data-original="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div>${price ? `<span class="price">${price}</span>` : ''}${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
       }).join('');
     };
     stockOnly.checked = new URLSearchParams(location.search).get('stock') === '1';
@@ -324,11 +341,22 @@
       else url.searchParams.delete('q');
       if (stockOnly.checked) url.searchParams.set('stock', '1');
       else url.searchParams.delete('stock');
+      if (catalogKey === 'figure' && figureGroup !== 'all') url.searchParams.set('figureGroup', figureGroup);
+      else url.searchParams.delete('figureGroup');
       history.replaceState(null, '', url);
       render();
     };
     search.addEventListener('input', filterChanged);
     stockOnly.addEventListener('change', filterChanged);
+    figureFilters.addEventListener('click', event => {
+      const button = event.target.closest('[data-figure-group]');
+      if (!button) return;
+      figureGroup = button.dataset.figureGroup;
+      figureFilters.querySelectorAll('.figure-filter').forEach(item => item.classList.toggle('active', item === button));
+      pagination.reset();
+      filterChanged();
+    });
+    if (catalogKey === 'figure') figureFilters.querySelectorAll('.figure-filter').forEach(button => button.classList.toggle('active', button.dataset.figureGroup === figureGroup));
     grid.addEventListener('click', event => {
       const restockButton = event.target.closest('[data-restock-request]');
       if (restockButton) { restockTrigger = restockButton; const product = products.find(item => item.id === restockButton.dataset.restockRequest); if (product) openRestock(product); return; }
