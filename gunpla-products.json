@@ -1813,5 +1813,15 @@
     "imageSource": "https://www.bing.com/images/search?q=RG+1%2F144+MSM-07S+Z%E2%80%99GOK+PRINCIPALITY+OF+ZEON+CHAR+AZNABLE%E2%80%99S+USE+MOBILE+SUIT+plastic+model+kit+product+image",
     "image": "assets/products/rg-1-144-msm-07s-z-gok-principality-of-zeon-char-aznable-s-use-mobile-suit.webp",
     "thumbnail": "assets/thumbnails/products/rg-1-144-msm-07s-z-gok-principality-of-zeon-char-aznable-s-use-mobile-suit.webp"
+  },
+  {
+    "id": "mg-1-100-crossbone-gundam-x-1-full-cloth",
+    "name": "MG 1/100 CROSSBONE GUNDAM X-1 Full Cloth",
+    "series": "Mobile Suit Crossbone Gundam",
+    "price": null,
+    "stock": null,
+    "catalogOnly": true,
+    "image": "assets/products/mg-1-100-crossbone-gundam-x-1-full-cloth-20261231.jpg",
+    "thumbnail": "assets/thumbnails/products/mg-1-100-crossbone-gundam-x-1-full-cloth-20261231.webp"
   }
 ]

@@ -188,7 +188,7 @@
         title:'Gunpla Kits',
         intro:'Authentic Japanese model kits selected for builders and collectors, from accessible builds to display-grade releases.',
         heading:'Plastic Model Kits',
-        data:'gunpla-products.json?v=photos20261231i',
+        data:'gunpla-products.json?v=photos20261231j',
         searchPlaceholder:'Search model kits',
         searchLabel:'Search model kits',
         emptyTitle:'No matching model kits.'
@@ -197,7 +197,7 @@
         title:'Tamiya',
         intro:'Authentic Tamiya scale model kits for builders and collectors.',
         heading:'Tamiya Model Kits',
-        data:'tamiya-products.json?v=photos20261231i',
+        data:'tamiya-products.json?v=photos20261231j',
         searchPlaceholder:'Search Tamiya',
         searchLabel:'Search Tamiya',
         emptyTitle:'No matching Tamiya products.'
@@ -206,7 +206,7 @@
         title:'Figures',
         intro:'Japanese character figures selected for sculpt, finish and shelf presence.',
         heading:'Collectible Figures',
-        data:'figure-products.json?v=photos20261231i',
+        data:'figure-products.json?v=photos20261231j',
         searchPlaceholder:'Search figures',
         searchLabel:'Search figures',
         emptyTitle:'No matching figures.'
@@ -215,7 +215,7 @@
         title:'Others',
         intro:'More collectibles from Hikarmory.',
         heading:'Other Collectibles',
-        data:'others-products.json?v=photos20261231i',
+        data:'others-products.json?v=photos20261231j',
         searchPlaceholder:'Search other collectibles',
         searchLabel:'Search other collectibles',
         emptyTitle:'No products here yet.',
@@ -225,7 +225,7 @@
         title:'Beyblade',
         intro:'Authentic Takara Tomy Beyblade X releases across the Unique, Basic and Custom Lines. Prices are shown in USD.',
         heading:'Beyblade X Catalog',
-        data:'beyblade-products.json?v=photos20261231i',
+        data:'beyblade-products.json?v=photos20261231j',
         searchPlaceholder:'Search Beyblade',
         searchLabel:'Search Beyblade',
         emptyTitle:'No matching Beyblade products.',
@@ -308,12 +308,12 @@
       count.textContent = visible.length ? `${paged.start}–${paged.end} of ${visible.length} products` : '0 products';
       if (!visible.length) { grid.innerHTML = `<div class="empty"><div><div class="empty-mark">◇</div><h2>${current.emptyTitle}</h2><p>${current.emptyMessage || 'Try a different search term or show sold-out products.'}</p></div></div>`; return; }
       grid.innerHTML = paged.items.map(product => {
-        const hasStock = current.showStock !== false;
+        const hasStock = current.showStock !== false && !product.catalogOnly;
         const stockText = product.stock > 0 ? 'In stock' : 'Sold out';
         const stockClass = product.stock === 0 ? 'sold' : '';
-        const price = product.price == null ? 'Price unavailable' : formatPrice(product.price);
-        const action = hasStock && !product.stock ? `<button class="restock-request" type="button" data-restock-request="${escapeHTML(product.id)}">Request restock</button>` : `<button class="add-to-cart" type="button" data-add-to-cart="${escapeHTML(product.id)}">Add to cart</button>`;
-        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.thumbnail || product.image)}?v=20261231i" data-original="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div><span class="price">${price}</span>${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
+        const price = product.catalogOnly ? '' : product.price == null ? 'Price unavailable' : formatPrice(product.price);
+        const action = product.catalogOnly ? '' : hasStock && !product.stock ? `<button class="restock-request" type="button" data-restock-request="${escapeHTML(product.id)}">Request restock</button>` : `<button class="add-to-cart" type="button" data-add-to-cart="${escapeHTML(product.id)}">Add to cart</button>`;
+        return `<article class="product ${hasStock && !product.stock ? 'sold-out' : ''}">${product.imageSource ? `<a class="source-link" href="${escapeHTML(product.imageSource)}" target="_blank" rel="noreferrer" aria-label="View image source for ${escapeHTML(product.name)}">↗</a>` : ''}<button type="button" class="product-image" data-enlarge aria-label="Enlarge ${escapeHTML(product.name)}"><img src="${escapeHTML(product.thumbnail || product.image)}?v=20261231j" data-original="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy"></button><div class="product-info"><div><h3>${escapeHTML(product.name)}</h3><p class="product-brand">${escapeHTML(product.series)}</p></div>${price ? `<span class="price">${price}</span>` : ''}${hasStock ? `<div class="stock ${stockClass}">${stockText}</div>` : ''}${action}</div></article>`;
       }).join('');
     };
     stockOnly.checked = new URLSearchParams(location.search).get('stock') === '1';
